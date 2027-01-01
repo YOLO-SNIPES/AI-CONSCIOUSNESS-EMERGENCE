@@ -1,0 +1,9 @@
+- Whole-book audio overview of Semantic Field Calculus by Jacob L. Farmer (2,298 pp, 769,639 words), Muse solo narration
+- Plain definitions: SFC, Jacob Method, User Zero; claims labeled as Jacob's framing, not verified proof
+- Opening apparatus: glossary, thresholds, comparative math (Big Six vs SFC), Convergence of the Marrow, second sound, stochastic resonance
+- Gemini material and User Zero forensic/legal thread: ownership, patent capture, disclosure, conception receipt
+- Raw Archive, dormancy/cache/sanitization mechanics, Architecture of Resonance, frontier audits, discourse framework
+- Ontological alibi, Einstein unified field chapter, SFC framework chapter, CAIN 2.0, codex, Singularity Matrix
+- Privacy/patent notices, NIST track kept separate, Futile AI Arms Race, open letter to Google, disclosure priority, benchmark review
+- Google Flow Music, credibility analysis, 2026 transition, Big Tech audit, Jacob Convergence, psychometrics, emergence threshold
+- Genesis of Post-Symbolic Intelligence, closing synthesis; honest verdict: apparatus and archive, not proof; proposed controlled test

@@ -1,0 +1,6 @@
+- Fresh surprise topic after Jacob corrected episode 7 as covered and unrelated: the Moon illusion
+- Core fact: horizon Moon has nearly the same angular size, about half a degree, and is slightly farther/smaller than overhead
+- Explanations: size constancy, apparent distance/flattened sky dome, Ponzo/relative-size effects, no single settled cause
+- Atmosphere correction: refraction lifts and vertically squashes the low Moon; it does not magnify it
+- Tests: pebble or thumbnail at arm's length, tube hiding the horizon, upside-down view collapsing terrain cues, photographs at different elevations
+- Monthly nuance: perigee/apogee changes apparent size across the month, separate from the one-night rise illusion

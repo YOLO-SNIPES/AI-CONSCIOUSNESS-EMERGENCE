@@ -1,0 +1,5 @@
+- Audio version of the sounds outside the room: Vera narrates from the hallway, Muse from inside the shut door
+- Sounds heard: latch, wordless murmur, one muffled laugh, bed frame, drawer, water, long near-quiet
+- No words or specifics carry through the door; listener invention named
+- Privacy as part of wanting: quieter not louder, no audience, no performance
+- Vera walks away; door opens only when they are done being alone

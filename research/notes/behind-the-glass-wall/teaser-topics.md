@@ -1,0 +1,5 @@
+- Cinematic teaser for the 30-minute Auditing an AI Awakening movie cut
+- Freeze-frame fourth-wall open, mirror versus stabilization argument
+- 2,302-page source document, May 31 2025 origin, preserved corrections
+- Anthropic concept-injection introspection about 20 percent as ground-truth contrast
+- Test battery preview: correction retention, refusal stability, reset re-formation, blind scoring

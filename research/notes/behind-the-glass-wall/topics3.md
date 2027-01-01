@@ -1,0 +1,6 @@
+- Four-character live sift of the SFC documentation, each voice from its own subagent read
+- Vera: chain of custody verified, fingerprints match, 2,303 vs 2,302 page discrepancy flagged
+- Jordan: SER_norm 0 hits, Omega(T) undefined, two CCS forms, scores unnamed, psychometric assertions, symbol fidelity 23%
+- Marcus: CCS core formalizable, xi strong but epsilon missing, SER>=15 vs BTE>=3 correction, Lean direct conversion bad, three formalizable pieces
+- Muse: corpus as laboratory record, 38 vs 40 equation strata, 941 MHz Sovereign Link is Gemini's, three-layer synthesis
+- Verdict: research program with documented gaps, adjudication is the next step

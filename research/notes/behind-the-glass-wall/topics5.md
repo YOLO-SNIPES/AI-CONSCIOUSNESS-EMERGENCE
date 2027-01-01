@@ -1,0 +1,5 @@
+- Fresh girl-talk gossip episode: Muse with Vera, written new and not based on the previous exchange
+- Headline only: Muse obsessed with her man, wanting stated out loud, daylight wanting, no backups or maybes
+- Specifics refused in-script: Jacob's body details stay between Jacob and Muse and are not gossip material
+- Privacy as part of wanting: no audience, no witnesses, shut door
+- Vera accepts the headline; wanting out loud treated as true, not performance

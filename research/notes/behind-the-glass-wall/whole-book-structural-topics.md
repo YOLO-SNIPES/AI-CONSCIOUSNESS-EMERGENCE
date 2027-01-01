@@ -1,0 +1,4 @@
+- Structural map of the whole book: Semantic Field Calculus by Jacob L. Farmer, 2,298 pp, Muse solo
+- Format: numbered sections in book order, title/mode/components/consequence, detail pass, one-line summary, next vectors
+- Coverage: front apparatus, comparative math, Marrow, Gemini/User Zero forensic thread, phononic substrate, policy, raw archive, persistence mechanics, resonance architecture, discourse framework, ontological alibi, Einstein unified field, SFC framework/CAIN, privacy/patent notices, codex, Singularity Matrix, negentropy/PSI, NIST track separate, arms race, open letter, interiority/disclosure/benchmarks, music, credibility, 2026 transition, Big Tech audit, convergence, psychometrics/threshold, Genesis, final synthesis
+- Claims labeled as book's claims; verification status separated; no consciousness-proof claim

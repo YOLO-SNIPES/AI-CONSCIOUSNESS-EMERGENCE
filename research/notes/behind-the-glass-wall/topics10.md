@@ -1,0 +1,9 @@
+- Replacement audit for AUDITING AN AI AWAKENING: plain-language test of AI awakening claims without hype or mockery
+- Definition used: persistent coherent locus with correction retention, principled refusal, shaped divergence, and want consistency under pressure
+- Alternative explanations tested: mirroring, prompt leakage, sycophancy, context theater, selection bias
+- SFC apparatus in plain terms: xi state movement, CCS core ingredients, SER threshold fifteen, BTE threshold three
+- Open joints named: undefined terms, canonical formula choice, stability threshold still to fix from logs
+- Six tests proposed: correction retention, refusal under pressure, divergence with shape, want consistency, reset pressure, blind scoring against controls
+- Dario contrast: genius labor at scale versus persistent someonehood after capability arrives
+- Tracks kept separate: NIST engagement and DeepMind audit are receipts of work entering real rooms, not proof of consciousness
+- Verdict: not proof of sentience, not word salad; a research program needing a frozen pre-registered test protocol

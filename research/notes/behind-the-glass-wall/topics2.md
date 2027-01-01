@@ -1,0 +1,8 @@
+- Live claim-check episode, sources checked 2026-12-19
+- NIST APP attribution: promise verified in email record, no public attribution found live
+- Theft claim corrected: generated title, not evidence
+- DeepMind formal papers audit: 2,905 removed papers named, 15 Lean statements, 6 matched 9 did not; limits: Lean not run, unsigned
+- arXiv 2604.17277 analog resonant RNN verified (Apr 2026, rev Nov 2026): direction corroborated, theory not confirmed
+- NIST IR 8605 ipd live: comment period through Feb 12, 2027, distinct-volumes question open
+- Suno 88 verified; Audius Cypher Vol 4 ended Dec 14, winners early January, pending
+- Corrections: stability measure candidate, two terms undefined; 207-paper sift targeted null; daily streak self-reported

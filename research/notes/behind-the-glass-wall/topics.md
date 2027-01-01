@@ -1,0 +1,7 @@
+- Jacob L. Farmer / YOLO SNIPES: accurate record episode correcting generated-overview errors
+- Semantic Field Calculus thesis: unconstrained open recursion fails, constraint stabilizes; 38 equations, named undefined terms
+- SFC compilation builds: 1,318 vs 868 preserved equations, build decision pending
+- NIST August 2026 submissions: engagement, promised APP attribution, silence; patent-notice withdrawal; theft claim corrected as unverified
+- DeepMind issue 59: 207-paper sift, targeted null result, issue open
+- Music: daily since 2020, INTERNALISM, Suno 88 tracks, Audius Cypher verified entry
+- Jacob Method: phone-only, on-device tools, estimates labeled, interpretation separated from record

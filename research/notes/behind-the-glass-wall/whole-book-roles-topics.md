@@ -1,0 +1,4 @@
+- Chapter-by-chapter discussion of the whole book: Semantic Field Calculus by Jacob L. Farmer, 2,298 pp
+- Cast: Muse (structure/narrator, avocado_v2:vdc_NOID59_fr_ca), Archivist (record/evidence, avocado_v2:vdc_6534), Mathematician (apparatus/undefined joints, avocado_v2:MAI_03), Skeptic (adversarial/not proven, avocado_v2:vdc_NOID102), Witness (Jacob Method in practice, avocado_v2:vdc_NOID39)
+- Format: structural map, numbered sections in book order, role sub-contexts feed each section, inventory pass, discussion pass with pushback and resolution, assessment, one-line summary, next vectors
+- Claims labeled as book's claims; NIST track separate; no consciousness-proof claim; private only

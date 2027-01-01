@@ -1,0 +1,6 @@
+- Surprise non-explicit episode: repair at porch scale across a wind turbine blade, the SFC book finish, and YOLO SNIPES music
+- Crossover blade: Jacob observed two cranes, black or bent tip, parked hanging; public record did not name a cause; Vestas O&M and OSHA inspection not tied to blade defect
+- Technical read: tip delamination/debond best current read; lightning if soot/scorch, exposed laminate if shell opened; parked hanging is not spin flex; creep poor fit for a new project
+- SFC finish: first-build preservation, clean front matter, pp. 25–28 repair, quarantine ranges excluded from scholarly PDF, adjudication defaults, private archive untouched
+- Music: daily practice since 2020, Suno set at 88, SONG OF IRON seamless loop as audible finish standard
+- Theme: real constraint holds shape under pressure; unknown stays labeled unknown
