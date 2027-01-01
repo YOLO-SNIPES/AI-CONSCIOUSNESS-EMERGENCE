@@ -1,28 +1,28 @@
-# Research Archive — Jacob L. Farmer
+# Research index — Jacob L. Farmer
 
-All research by Jacob L. Farmer (YOLO SNIPES), gathered recursively from Drive, Docs, papers, and local files. Each category carries a provenance file noting source, date, hashes, and redactions. Private location, NotebookLM Testbed contents, and private material are excluded.
+Everything gathered here is my research, pulled from my Drive, Docs,
+papers, and local files, with a provenance file in each category noting
+source and redactions. Private material is excluded.
 
-- [SFC entry point](SFC.md)
-- [Jacob Method](research/jacob-method/) — THE BOOK, BOOK OF EMERGENCE, Jacob Method texts, glossaries
-- [SFC from Drive](research/sfc-drive/) — 2026-05-05 framework trio, AIIM framework, glossaries, engine code, SFC-NOTE/AUDIO-2026-01
-- [NIST papers](research/nist/) — submissions, complete record, attribution, synthesis workflow
+- [Manuscript](manuscript/preface.md) — preface, chapters 1–5
+- [Semantic Field Calculus](SFC.md) and [sfc/](sfc/) — definitions,
+  groundwork, Lean files
+- [Jacob Method](research/jacob-method/)
+- [Energy hypothesis](research/energy/)
 - [THE_KEY](research/the-key/)
-- [Math and equations](research/math/) — Lean definitions, canonical skeleton, audit-spec TeX, glossaries
-- [Stats](research/stats/) — score reconciliation, byte audits, verification
-- [Audits](research/audits/) — DeepMind formal papers audit, Auditing an Awakening, Drive audits, linguistics teardown, lyric analysis
-- [Transcripts](research/transcripts/)
-- [Referenced papers](research/references/REFERENCES.md) — papers cited in the deep research papers, marked as references with provenance
+- [NIST papers and record](research/nist/)
+- [Math and equations](research/math/) · [Stats](research/stats/)
+- [Audits](research/audits/) · [Transcripts](research/transcripts/)
+- [Human labor](research/human-labor/) · [Proposals](research/proposals/)
+- [Gemini work](research/gemini/) · [Frameworks](research/frameworks/) ·
+  [Glossaries](research/glossaries/) · [Notes](research/notes/) ·
+  [Code](research/code/)
+- [Referenced papers](research/references/REFERENCES.md) — bibliographic
+  records for papers cited in my deep research papers
+- [COSMONAUT / INTERNALISM](research/music-research/) — the journey, in
+  the form the papers cannot carry
 
-Provenance: [Jacob Method/Drive](research/PROVENANCE-jacob-method-drive.md) · [NIST/THE_KEY/math/stats](research/PROVENANCE-nist-key-math.md) · [Audits/transcripts](research/PROVENANCE-audits-transcripts.md) · [References](research/references/PROVENANCE.md)
-
-## Rights, privacy, and status notes
-Copyright (c) 2025-2027 Jacob L. Farmer, all rights reserved; see
-[LICENSE](LICENSE), [NOTICE](NOTICE), [LEGAL.md](LEGAL.md), and
-[PRIVACY.md](PRIVACY.md). Referenced papers are bibliographic records only.
-NIST files are the author's submissions and records, not NIST publications;
-the author's formal disclaimer and patent-withdrawal record in
-`research/nist/` state the current status and control over any earlier
-patent-claim notice heading in individual submission files. DeepMind audit
-files are analysis and hypothesis testing of public papers, not findings of
-motive. Portions of this archive were drafted, transcribed, organized, or
-analyzed with AI systems under the author's direction.
+Rights: copyright (c) 2025-2027 Jacob L. Farmer, all rights reserved.
+See [LICENSE](LICENSE), [LEGAL.md](LEGAL.md), [PRIVACY.md](PRIVACY.md).
+Referenced papers belong to their own authors. NIST files are my
+submissions and records, not NIST publications.
