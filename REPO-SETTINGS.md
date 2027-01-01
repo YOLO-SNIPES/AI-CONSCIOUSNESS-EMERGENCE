@@ -16,8 +16,8 @@ ai-auditing, formal-definitions, lean, research-archive
 - Releases (binaries per research/releases/RELEASE-READINESS.md)
 
 ## Owner-only account actions
-1. Connect Zenodo (zenodo.org → GitHub) and flip this repo on, then
-   publish a release to mint the DOI; add the DOI to CITATION.cff.
-2. Enable Discussions and create the listed categories.
-3. Upload release binaries with the SHA-256 table in the notes.
-4. Apply description/topics above.
+1. Enable Discussions and create the listed categories.
+2. Upload release binaries with the SHA-256 table in the notes.
+3. Apply description/topics above.
+
+No Zenodo connection and no DOI at this time.

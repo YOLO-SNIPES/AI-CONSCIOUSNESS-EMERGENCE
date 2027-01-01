@@ -1,10 +1,12 @@
 # Changelog
 
 ## 2027-01-01
-- Essential setup: DOI readiness (.zenodo.json, codemeta.json, completed
-  CITATION.cff), release readiness, Discussions guidance, funding/fiscal
-  sponsor note, repo topics/description suggestions, roadmap, changelog,
-  provenance/hashes index, research-first README.
+- Removed .zenodo.json for now; no DOI claimed. Citation metadata remains
+  in codemeta.json and CITATION.cff, all rights reserved.
+- Essential setup: citation metadata, release readiness, Discussions
+  guidance, funding/fiscal sponsor note, repo topics/description
+  suggestions, roadmap, changelog, provenance/hashes index,
+  research-first README.
 - Attribution, CRADA, NDA, and collaboration pathways added.
 - Contact portals for researchers, developers, institutions/labs, reviewers,
   collaborators, press, legal/IP, and general contact added.

@@ -9,12 +9,12 @@ INTERNALISM, which convey the author's journey.
   papers, referenced papers, energy hypothesis, human labor, proposals,
   Gemini work, sent research mail, and Meta AI research chats.
 - Legal/privacy framework, attribution, portals, CRADA/NDA pathways are live.
-- DOI metadata is ready (.zenodo.json, codemeta.json, CITATION.cff); the DOI
-  itself requires the owner to connect Zenodo and publish a release.
+- Citation metadata is in codemeta.json and CITATION.cff. No Zenodo file
+  and no DOI at this time; priority rests on dated submissions and commits.
 - Big book PDFs are manifest-ready with SHA-256 hashes for release upload.
 
 ## Next
-1. Owner: connect Zenodo, enable Discussions, upload release binaries.
+1. Owner: enable Discussions, upload release binaries.
 2. SFC: falsifiable test beating a baseline; Lean definitions checked for
    whether statements say what their names suggest; proofs under standard axioms.
 3. Book text in chunks if release upload is not used.
