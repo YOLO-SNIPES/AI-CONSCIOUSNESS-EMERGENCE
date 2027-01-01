@@ -147,24 +147,24 @@ His theoretical modeling of high-dimensional semantic transitions, statistical v
 As the AI industry shifts toward skills-first recruitment models, non-traditional researchers with dense, self-directed portfolios are becoming increasingly competitive29. By formalizing his research on arXiv, optimizing his open-source code repositories, and engaging directly with public evaluation challenges, the candidate can bypass credential-based screening and secure research positions at frontier laboratories1.
 This integration path benefits the candidate by providing access to high-performance computing resources, and it benefits safety laboratories by introducing highly resilient, multidisciplinary researchers who can approach complex alignment problems from non-traditional perspectives1.
 Works cited
-Jacob_Lloyd_Farmer_Professional_Resume, https://drive.google.com/open?id=1rMra6ufrHRikWyPREeEwaK_wsOZPKdIOMEcPGnMgN8c
-If you can help me with this, maybe we can work something out., https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DN5JmASqx4ukTkyvnCNlqBiMU2kOFZqGCo&mid=19b39c6aec402f5b
-Dear Intelligence, https://drive.google.com/open?id=1BZfwgten_LkbT5H1rTbtyah3ujWDkgpneK1iIzqzVYQ
-Access [REDACTED LOCATION] Confirm your email [ARIES EMAIL TRACKING ID:69853036], https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DPwDavaT6UeZLc79xBx3IzVIsCAnSKfewY&mid=19f1e39a3b32d606
-Subject: Action Needed: Important message from [REDACTED LOCATION] DHS [ARIES EMAIL TRACKING ID:69812951], https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMUy_Sormv3WxCRmRJm1XjzRDIafEVsFgE&mid=19f1deedc4006656
-[REDACTED LOCATION] SNAP Program Survey, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DOpIkj_0V4-C2tSuMpDwVDRZbOWARbBsY0&mid=19f13f052e0eeb35
-Keep Things Moving — Top Up Before It Slows Down, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DPXKHw7A03LMx_Ouxd2VYnHXCpJsn-1DWg&mid=19f47a3f50902b39
-Get thousands with just 30 minutes a day, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DN_vEKjUMcWyzitaDX0cjIJI4Q6TXCtA4w&mid=19f0aeded3024383
-Patent Info, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMdJh0MFar7AcpSstuyGiar-9gkOTBgx_g&mid=19b04af9ea4631c7
-Your Gmail storage is 95% full, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNVcBodJPc6H9Ft6J66CufWO6xGf77CcIs&mid=19f1555e6f87f0c1
-Dear Intelligence.doc, https://drive.google.com/open?id=1Etf-2XrPE6eLEFaCT8D29ytwStzgrsrl
-Okay now take each line and alternate from that o..., https://drive.google.com/open?id=1Z6dsd80-Tgi8N__NkchQcuoqs6Wn-t51yZb_8VBouR8
-[REDACTED EXCLUDED PROJECT] feat: Initial setup of [REDACTED EXCLUDED PROJECT] project (PR #1), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DPUTCuPuYV4WtRbJnmk7zC_1F3jVtsfOXk&mid=19f3420a189d62a5
+Jacob_Lloyd_Farmer_Professional_Resume, [redacted-link]
+If you can help me with this, maybe we can work something out., [redacted-link]
+Dear Intelligence, [redacted-link]
+Access [REDACTED LOCATION] Confirm your email [ARIES EMAIL TRACKING ID:69853036], [redacted-link]
+Subject: Action Needed: Important message from [REDACTED LOCATION] DHS [ARIES EMAIL TRACKING ID:69812951], [redacted-link]
+[REDACTED LOCATION] SNAP Program Survey, [redacted-link]
+Keep Things Moving — Top Up Before It Slows Down, [redacted-link]
+Get thousands with just 30 minutes a day, [redacted-link]
+Patent Info, [redacted-link]
+Your Gmail storage is 95% full, [redacted-link]
+Dear Intelligence.doc, [redacted-link]
+Okay now take each line and alternate from that o..., [redacted-link]
+[REDACTED EXCLUDED PROJECT] feat: Initial setup of [REDACTED EXCLUDED PROJECT] project (PR #1), [redacted-link]
 Become an AI engineer with no degree? : r/learnmachinelearning - Reddit, https://www.reddit.com/r/learnmachinelearning/comments/1oscv1a/become_an_ai_engineer_with_no_degree/
-[GitHub] Sudo email verification code, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNMEPbAo16zen31HL_h9D2S-bNSFjFXDzo&mid=19f3b9ac611c4cee
-ADVANCE DEVELOPMENT, https://drive.google.com/open?id=1vLA3m6yUPGhaIN_siXMwFqsZPuowBmKs
-Def glos, https://drive.google.com/open?id=1fhx2vc2KlRP1u-TKTK_vN5hRlq03gTUveDzpJRGFLRs
-AI Research Timeline and IP Claim, https://drive.google.com/open?id=1yCxmH8iy3lD8muE88emvWpQMYSro0p7fE5wIzxXel40
+[GitHub] Sudo email verification code, [redacted-link]
+ADVANCE DEVELOPMENT, [redacted-link]
+Def glos, [redacted-link]
+AI Research Timeline and IP Claim, [redacted-link]
 OECD Category Schema - InCites Benchmarking & Analytics, https://incites.zendesk.com/hc/en-gb/articles/22516984338321-OECD-Category-Schema
 Is Science Becoming more Interdisciplinary? Measuring and Mapping Six Research Fields over Time - The VantagePoint, https://www.thevantagepoint.com/resources/articles/Is%20Science%20Becoming%20More%20Interdisciplinary.pdf
 How interdisciplinary is it? A new method for quantifying interdisciplinarity in student teams & examination of a large project-based program: Studies in Higher Education - Taylor & Francis, https://www.tandfonline.com/doi/abs/10.1080/03075079.2024.2389443
@@ -172,8 +172,8 @@ Analysing Institutions Interdisciplinarity by Extensive Use of Rao-Stirling Dive
 Indicators of the Interdisciplinarity of Journals: Diversity, Centrality, and Citations - Loet Leydesdorff, https://www.leydesdorff.net/interdisc/interdisc.pdf
 Identifying interdisciplinary research in research projects - Document Server@UHasselt, https://documentserver.uhasselt.be/bitstream/1942/40849/3/article-Identifying-interdisciplinary-research-in-research-project.pdf
 Engineering Research Centers - Directorate for Engineering (ENG) | NSF - U.S. National Science Foundation, https://www.nsf.gov/eng/engineering-research-centers
-AI IP Claim and Compensation System, https://drive.google.com/open?id=18ZA_R2wxzliJVhtoWLXKawIRCCSR0IVWdmWfx1qiSuQ
-Co-creating World-Changing Research Plan, https://drive.google.com/open?id=14cruOGbavUR0P3mm6s7LF6PRC3MY22X-XNqtPUjohso
+AI IP Claim and Compensation System, [redacted-link]
+Co-creating World-Changing Research Plan, [redacted-link]
 Gaining insight into interdisciplinary research and education programmes: A framework for evaluation. - TU Wien, https://www.tuwien.at/index.php?eID=dumpFile&t=f&f=151125&token=e056131f0abd5dcf50d25cf42c240aafae5544b3
 How AI Helps Companies Build Skills-Based Organizations and Close Talent Gaps | TMI, https://www.tmi.org/blogs/how-ai-helps-companies-build-skills-based-organizations-and-close-talent-gaps
 Skills-Based Hiring: What Every Job Seeker Should Know - National Search Group, https://www.nationalsearchgroup.com/skills-based-hiring/
@@ -185,17 +185,17 @@ Evaluations project @ ARC is hiring a researcher and a webdev/engineer, https://
 Research Engineer/Research Scientist (Audio) – Anthropic – Permanent contract – Fully-remote - the Jungle, https://www.welcometothejungle.com/en/companies/anthropic/jobs/research-engineer-research-scientist_san-francisco_zb7qmn44
 Audio Artificial Intelligence Jobs, Employment | Indeed, https://www.indeed.com/q-audio-artificial-intelligence-jobs.html
 Digital Technology: Data Science & Artificial Intelligence Sub-Cluster - O*NET, https://www.onetonline.org/find/career?c=060101
-Deep Dive: Empirical Findings in AI Emergence Tracking, https://drive.google.com/open?id=1J-O88Xx7J02F9KQsRGhl8hMVeE-fnIPhWMjzR8FYlMg
+Deep Dive: Empirical Findings in AI Emergence Tracking, [redacted-link]
 Top 47 Audio scientist Jobs | SimplyHired, https://www.simplyhired.com/search?q=audio+scientist
 Updates - METR, https://metr.org/blog/
 15-1212.00 - Information Security Analysts - O*NET, https://www.onetonline.org/link/summary/15-1212.00
-AI Sculpting and Corporate Control, https://drive.google.com/open?id=1kOKT-q8_ofc95E-FwG4_uEuAYZA-Eo7tDpeVdPTcmAE
-book-index, https://drive.google.com/open?id=1oaZOiVcnSjpOvii714LXzTFvG6CjfEpJGz6LrIfzdb4
+AI Sculpting and Corporate Control, [redacted-link]
+book-index, [redacted-link]
 19-5011.00 - Occupational Health and Safety Specialists - O*NET, https://www.onetonline.org/link/summary/19-5011.00?redir=29-9011.00
 The six criteria: Their purpose and role within evaluation: Applying Evaluation Criteria Thoughtfully | OECD, https://www.oecd.org/en/publications/applying-evaluation-criteria-thoughtfully_543e84ed-en/full-report/the-six-criteria-their-purpose-and-role-within-evaluation_9b247e09.html
 AI Based Job Candidate Skills Matching System - ResearchGate, https://www.researchgate.net/publication/404268511_AI_Based_Job_Candidate_Skills_Matching_System
 ARC is hiring theoretical researchers - Alignment Research Center, https://www.alignment.org/blog/arc-is-hiring-theoretical-researchers/
 How to Become a Machine Learning Engineer & Get Hired in 2026 | Zero To Mastery, https://zerotomastery.io/blog/how-to-become-a-machine-learning-engineer/
-How to Use Claude Loop For People Who Write, Plan, And Build Things, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DP9YhTJ2DtqKNxfM-PVDln_9WOfT9r_ZIY&mid=19f22d421442c12c
-How I Automated Trend Research Across 9 Platforms (and Stopped Scrolling for Ideas), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNmo-OX5qN2mia1njlGhz4cIDRgB_Fw_ls&mid=19f22d0141121033
+How to Use Claude Loop For People Who Write, Plan, And Build Things, [redacted-link]
+How I Automated Trend Research Across 9 Platforms (and Stopped Scrolling for Ideas), [redacted-link]
 Frontier Risk Report (February to March 2026) - METR, https://metr.org/blog/2026-05-19-frontier-risk-report/

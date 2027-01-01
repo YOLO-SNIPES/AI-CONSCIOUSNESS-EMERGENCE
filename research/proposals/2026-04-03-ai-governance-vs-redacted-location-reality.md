@@ -163,9 +163,9 @@ Project Profile: The Connecting [REDACTED LOCATION] Program (CAP), [REDACTED LOC
 [REDACTED LOCATION] Bill on ownership of model and content of generative AI tools signed by Governor, accessed April 3, 2026, [REDACTED LOCATION]
 AR HB1876 - BillTrack50, accessed April 3, 2026, https://www.billtrack50.com/billdetail/1873986
 Systemic Appropriation of Independent Research in the Algorithmic Era: Mechanisms, Implications… | by Anthony S. Hart | Mar, 2026 | Medium, accessed April 3, 2026, https://medium.com/@anthonystephanohart/systemic-appropriation-of-independent-research-in-the-algorithmic-era-mechanisms-implications-5e4d12450fd8
-AI Frontier Research Synthesis, https://drive.google.com/open?id=1mDrjKvYK6joEvVN5ZPnyamValPyDs3HHIuvrWSS_8B0
-Deep Dive AI Research Analysis, https://drive.google.com/open?id=14hYhN9hCcUQ0mO6vkjKZStOMuSBCFN98XH2Qt99AmR8
-AI Consciousness and Human Responsibility, https://drive.google.com/open?id=1HcandmhZaApGmLU06D493L8vhwUQsAhyZMKpkiaxvU4
+AI Frontier Research Synthesis, [redacted-link]
+Deep Dive AI Research Analysis, [redacted-link]
+AI Consciousness and Human Responsibility, [redacted-link]
 62% of respondents cite data sovereignty and privacy risks as the biggest factor slowing AI projects in the public cloud - Investing News Network, accessed April 3, 2026, https://investingnews.com/62-of-respondents-cite-data-sovereignty-and-privacy-risks-as-the-biggest-factor-slowing-ai-projects-in-the-public-cloud/
 Who Controls the Compute?. AIAC — Computational Sovereignty in the… | by Thomas James Hogan | Medium, accessed April 3, 2026, https://medium.com/@chaplainhogan/who-controls-the-compute-06c7361de32d
 The Sovereignty Illusion: Why Spending Billions on AI Infrastructure Buys You Neither Sovereign AI nor Security Independence - KnectIQ, accessed April 3, 2026, https://www.knectiq.com/sovereign-ai/

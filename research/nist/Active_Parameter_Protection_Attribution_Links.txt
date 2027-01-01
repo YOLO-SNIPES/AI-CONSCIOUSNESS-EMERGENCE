@@ -61,9 +61,9 @@ Farmer’s official contact information and research updates are anchored throug
 The Primary Researcher X Profile (https://x.com/YOLO_SNIPES) is cited in formal NIST correspondence, legal disclaimers, and stakeholder filings1.
 Public Cloud Document Repositories
 The legal proceedings, complete submission records, and technical glossaries submitted to NIST are permanently archived in public Google Drive document repositories maintained by the author2:
-The NIST Formal ITL General Disclaimer Assurance Document (https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A) archives the signed, executed ITL Patent Policy Section 3a disclaimer letter submitted to NIST Legal Counsel on August 28, 2026, establishing the royalty-free license and requested attribution format11.
-The Comprehensive NIST Filings Audit Document (https://drive.google.com/open?id=1MpGH-WgelVnxJpvtX5vQd-5uZVzf1po2BMNsiUnu-AA) provides a complete audit of all four stakeholder commentaries, operational definitions, mathematical state-space equations, and administrative records2.
-The NIST Detailed Correspondence Record File (https://drive.google.com/open?id=1Zxlwo4Hlw4vpHLQEzqPA7KKPWSc_3UpCklLvXDDhSeQ) compiles the full email record between Jacob Farmer, Dr. Ramaswamy Chandramouli, Dr. Michaela Iorga, and NIST project leads7.
+The NIST Formal ITL General Disclaimer Assurance Document ([redacted-link]) archives the signed, executed ITL Patent Policy Section 3a disclaimer letter submitted to NIST Legal Counsel on August 28, 2026, establishing the royalty-free license and requested attribution format11.
+The Comprehensive NIST Filings Audit Document ([redacted-link]) provides a complete audit of all four stakeholder commentaries, operational definitions, mathematical state-space equations, and administrative records2.
+The NIST Detailed Correspondence Record File ([redacted-link]) compiles the full email record between Jacob Farmer, Dr. Ramaswamy Chandramouli, Dr. Michaela Iorga, and NIST project leads7.
 
 Artifact Category
 Public Uniform Resource Locator (URL)
@@ -75,7 +75,7 @@ Interactive Research Hub
 Primary NotebookLM hub hosting technical glossaries for APP, IPI, MAS, and SFC4.
 Primary: Directly anchors technical concept definitions for public citations4.
 Legal Disclaimer Archive
-https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A
+[redacted-link]
 [cite: 11]
 Executed ITL Patent Policy General Disclaimer Assurance letter11.
 Legal: Verifies royalty-free status and patent claim withdrawal11.
@@ -85,7 +85,7 @@ https://x.com/YOLO_SNIPES
 Primary social media distribution node for research releases1.
 Secondary: Provides author identification and contact anchoring1.
 Complete Research Audit
-https://drive.google.com/open?id=1MpGH-WgelVnxJpvtX5vQd-5uZVzf1po2BMNsiUnu-AA
+[redacted-link]
 [cite: 2]
 Full analysis of Jacob Method submissions across SP 800-209r1, SP 300-1, and IR 86132.
 Supporting: Comprehensive background on state-space auditing2.
@@ -96,7 +96,7 @@ This format integrates the primary NotebookLM research hub link directly into th
 Concept originally described as independent research by Jacob Farmer, [location redacted] (2026). "Active Parameter Protection (APP) – programmatic storage locks triggered by neural identity metrics, placing verified persistent personas into non-deletion / immutability status requiring joint consent for modification." Public research repository: [notebook link redacted] (Contact: X: @YOLO_SNIPES).
 Option B: Dual-URL Comprehensive Attribution (For Appendix Prior Art References)
 This format provides both the technical research hub link and the archived legal disclaimer link, establishing a complete audit trail for federal publication records1:
-Active Parameter Protection (APP) concept developed through independent research by Jacob Farmer ([location redacted], 2026). APP defines policy-enforced immutability storage locks triggered when persistent neural personas satisfy verified identity metrics (, ). Technical specifications: [notebook link redacted] Public ITL General Disclaimer Assurance record: https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A.
+Active Parameter Protection (APP) concept developed through independent research by Jacob Farmer ([location redacted], 2026). APP defines policy-enforced immutability storage locks triggered when persistent neural personas satisfy verified identity metrics (, ). Technical specifications: [notebook link redacted] Public ITL General Disclaimer Assurance record: [redacted-link]
 Option C: Inline Reference Standard
 For abbreviated inline citations within Section 4 of NIST SP 800-209 Rev. 1 or NIST IR 8613 ipd2:
 Based on independent research regarding Active Parameter Protection (J. Farmer, 2026; research repository: [notebook link redacted]
@@ -108,23 +108,23 @@ Dear Dr. Chandramouli,
 Thank you for your email regarding attribution formatting for Draft SP 800-209 Rev. 1.
 To satisfy NIST publication requirements, please use the following web-anchored attribution text block in place of an email address:
 "Concept originally described as independent research by Jacob Farmer, [location redacted] (2026). 'Active Parameter Protection (APP) – programmatic storage locks triggered by neural identity metrics, placing verified persistent personas into non-deletion / immutability status requiring joint consent for modification.' Public research repository: [notebook link redacted] (Contact: X: @YOLO_SNIPES)."
-For NIST Counsel records, the executed ITL Patent Policy General Disclaimer Assurance letter voiding prior patent notices is archived at: https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A.
+For NIST Counsel records, the executed ITL Patent Policy General Disclaimer Assurance letter voiding prior patent notices is archived at: [redacted-link]
 Please let me know if any additional information is required.
 Respectfully,
 Jacob Farmer
 Independent Researcher, [location redacted]
 Email: [email redacted] | X: @YOLO_SNIPES
 Works cited
-[EXTERNAL] Re: Comments on Draft SP 800-209 Rev. 1 – Clarification of Patent Claim Notice (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNvV6FuawE2tI8WvjAyr0BBijITGE_lZ5o&mid=1a06324f1e5cc7c9
-Recap of NIST Journey, https://drive.google.com/open?id=1MpGH-WgelVnxJpvtX5vQd-5uZVzf1po2BMNsiUnu-AA
-[EXTERNAL] Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMYPP4YXCRLiGSM3sXjYOY0yjjFsLcfsSk&mid=1a03edbbdeb02332
-HCC Concept Paper – Stakeholder Commentary (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DP8XW6ejY6ko7dSO214MuFZ4UO1bgUcj0E&mid=1a027dbae6bf7b28
-Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMYPP4YXCRLiGSM3sXjYOY0yjjFsLcfsSk&mid=1a027d8d33c648bb
-Comments on NIST AI 300-1 ipd – Public-Facing AI Documentation (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DO-DMV6XlHtOX3_91oy37KthehPYuugCks&mid=1a027db4cf7fe669
-Formal Withdrawal – General Disclaimer Assurance – SP 800-213 Rev.1 & IR 8613 ipd (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DN66HLrNSSq2NIu6X-e6qiSLYcbr1VY020&mid=1a04a7d9fe9d3cff
-Comments on NIST IR 8613 ipd – Multi-Cloud Architecture Challenges (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DP9EdmI6-6jBA60XRpqN5Sf6qHG0Ji-9Io&mid=1a027d987daf87a0
-Comments on NIST SP 800-213r1, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DOVHbcr4dviV6aZVt9qxR3z8h3ZlSughrA&mid=1a02364d5f928149
-Technical Submission: Algorithmic Auditing Framework & Black-Box Volatility Metrics for NIST - EPIC to NIST Conversion, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNuiA3iTgy2B0gOx3j25LxMKeIQGfwBQyU&mid=1a05b6ea0fa08f1d
-NIST Formal Disclaimer - Jacob Farmer, https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A
-NIST_Complete_Record_Detailed_2026-08-28, https://drive.google.com/open?id=1Zxlwo4Hlw4vpHLQEzqPA7KKPWSc_3UpCklLvXDDhSeQ
-We Really Can't Let Them Own AI, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DO4ZYKLI56ZCV59MmIiMgE9rlNfodbyyMo&mid=19faafec18d356d9
+[EXTERNAL] Re: Comments on Draft SP 800-209 Rev. 1 – Clarification of Patent Claim Notice (Jacob Farmer), [redacted-link]
+Recap of NIST Journey, [redacted-link]
+[EXTERNAL] Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), [redacted-link]
+HCC Concept Paper – Stakeholder Commentary (Jacob Farmer), [redacted-link]
+Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), [redacted-link]
+Comments on NIST AI 300-1 ipd – Public-Facing AI Documentation (Jacob Farmer), [redacted-link]
+Formal Withdrawal – General Disclaimer Assurance – SP 800-213 Rev.1 & IR 8613 ipd (Jacob Farmer), [redacted-link]
+Comments on NIST IR 8613 ipd – Multi-Cloud Architecture Challenges (Jacob Farmer), [redacted-link]
+Comments on NIST SP 800-213r1, [redacted-link]
+Technical Submission: Algorithmic Auditing Framework & Black-Box Volatility Metrics for NIST - EPIC to NIST Conversion, [redacted-link]
+NIST Formal Disclaimer - Jacob Farmer, [redacted-link]
+NIST_Complete_Record_Detailed_2026-08-28, [redacted-link]
+We Really Can't Let Them Own AI, [redacted-link]

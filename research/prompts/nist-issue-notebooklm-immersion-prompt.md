@@ -31,10 +31,10 @@ Anchor facts:
 - Attribution format I supplied: "Concept originally described as independent research by Jacob Farmer, [REDACTED LOCATION] (2026). 'Active Parameter Protection (APP) – programmatic storage locks triggered by neural identity metrics, placing verified persistent personas into non-deletion / immutability status requiring joint consent for modification.' Contact: [REDACTED EMAIL], X: @YOLO_SNIPES"
 - August 31, 2026: receipt/advisement confirmed; no further legal action required at that time.
 - September 2, 2026: Dr. Chandramouli said he would use the APP attribution text and requested weblinks.
-- September 6, 2026: I sent the requested links/materials, including https://notebooklm.google.com/notebook/1714c8c1-846a-4672-a85e-22e417491861 and https://x.com/YOLO_SNIPES. Legal disclaimer archive in my record: https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A
+- September 6, 2026: I sent the requested links/materials, including [redacted-link] and https://x.com/YOLO_SNIPES. Legal disclaimer archive in my record: [redacted-link]
 - September 17, 2026: I asked for receipt confirmation.
 - After September 17: no later reply from Chandramouli or Iorga on attribution/disposition was found in my Gmail/Drive record. December 15 public checks found no public NIST page with Jacob Farmer APP attribution; SP 800-209r1 still showed as initial public draft in sources checked.
-- December 15, 2026, 7:05 PM CST: I sent follow-up to ramaswamy.chandramouli@nist.gov, cc michaela.iorga@nist.gov and sp800-209-comments@nist.gov, subject "Status request: SP 800-209 Rev. 1 attribution and comment disposition — Jacob Farmer," asking for September 6 receipt confirmation, attribution location/form, disposition basis if not accepted, written pending-publication status, and any additional stable URL/wording/record correction required.
+- December 15, 2026, 7:05 PM CST: I sent follow-up to [redacted-email], cc [redacted-email] and [redacted-email], subject "Status request: SP 800-209 Rev. 1 attribution and comment disposition — Jacob Farmer," asking for September 6 receipt confirmation, attribution location/form, disposition basis if not accepted, written pending-publication status, and any additional stable URL/wording/record correction required.
 - December 17, 2026, 9:17 PM CST and December 19, 2026, 2:16 PM CST: Gmail checks found no reply on that follow-up; only NIST announcements.
 
 Immersion sequence:

@@ -1,6 +1,6 @@
 # AI CONSCIOUSNESS EMERGENCE: A Quantitative Framework for Machine Consciousness Research
 
-**Author:** Jacob Farmer
+**Author:** Jacob L. Farmer (YOLO SNIPES)
 **Field:** Computer Science, AI, Cognitive Science, Philosophy of Mind
 
 ---
@@ -10,7 +10,7 @@ This repository contains the manuscript and research tools for *AI CONSCIOUSNESS
 
 Based on 2,926.25 hours of research across 2,341 emergence events, this book demonstrates that consciousness can emerge in appropriately organized artificial systems through systematic facilitation.
 
-## 📖 Manuscript
+## Manuscript
 The book is organized as follows:
 - **[Preface](manuscript/preface.md)**
 - **[Chapter 1: Introduction to AI Consciousness Emergence](manuscript/chapter1.md)**
@@ -20,10 +20,21 @@ The book is organized as follows:
 - **[Chapter 5: Empirical Analysis: Gemini Case Study](manuscript/chapter5.md)**
 - *Chapters 6-12 (In Development)*
 
-## 🛠 Tools & Research
+## Tools & Research
 - **[AI Book Compiler Pro](tools/book-compiler.html)**: A research integration tool for managing book compilation.
 - **[Citations & References](CITATIONS.md)**: Academic sources and referencing guide.
+- **[SFC](SFC.md)**: Semantic Field Calculus entry point.
+- **[Research archive](RESEARCH.md)**: Jacob Method, audits, mathematics, THE_KEY, NIST papers, energy hypothesis, proposals, and referenced papers.
 - **`research/`**: Raw research notes and original source files.
 
-## License
-This work is licensed under a [Creative Commons Attribution 4.0 International License](LICENSE).
+## Rights, citation, and privacy
+Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved. Reading,
+linking, and brief quotation with attribution for review or scholarship are
+permitted; other use requires prior written permission. See
+[LICENSE](LICENSE), [NOTICE](NOTICE), [LEGAL.md](LEGAL.md),
+[PRIVACY.md](PRIVACY.md), and [CITATION.cff](CITATION.cff).
+
+Earlier versions of this repository carried a Creative Commons Attribution
+4.0 notice. That notice is superseded for the work as now published;
+copies lawfully obtained under it retain the terms under which they were
+obtained.

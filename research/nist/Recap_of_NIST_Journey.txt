@@ -131,19 +131,19 @@ Horizon 4: Institutional Coalition Building and International Regulatory Alignme
 Farmer should expand his outreach beyond NIST to partner with non-governmental public interest organizations, such as the Electronic Privacy Information Center (EPIC), as well as federal security entities like the US AI Safety Institute (AISI) and the Cybersecurity and Infrastructure Security Agency (CISA)7. These partnerships will help position the Active Parameter Protection framework and SFC metrics as standard compliance mechanisms for statutory enforcement under legislation such as the Algorithmic Accountability Act7.
 Finally, Farmer should align his operational metrics with international regulatory frameworks, specifically the EU AI Act’s Tiered Auditing requirements for systemic risk models and ISO/IEC 42001 AI Management System standards7. Demonstrating that LCE and SFC metrics provide international regulators with non-invasive, runtime auditing capabilities will establish The Jacob Method as a global standard for trustworthy AI measurement and democratic accountability1.
 Works cited
-Comments on NIST IR 8613 ipd – Multi-Cloud Architecture Challenges (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DP9EdmI6-6jBA60XRpqN5Sf6qHG0Ji-9Io&mid=1a027d987daf87a0
-Comments on NIST AI 300-1 ipd – Public-Facing AI Documentation (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DO-DMV6XlHtOX3_91oy37KthehPYuugCks&mid=1a027db4cf7fe669
-Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DMYPP4YXCRLiGSM3sXjYOY0yjjFsLcfsSk&mid=1a027d8d33c648bb
-HCC Concept Paper – Stakeholder Commentary (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DP8XW6ejY6ko7dSO214MuFZ4UO1bgUcj0E&mid=1a027dbae6bf7b28
+Comments on NIST IR 8613 ipd – Multi-Cloud Architecture Challenges (Jacob Farmer), [redacted-link]
+Comments on NIST AI 300-1 ipd – Public-Facing AI Documentation (Jacob Farmer), [redacted-link]
+Comments on Draft SP 800-209 Rev. 1 – Security Guidelines for Storage Infrastructure (Jacob Farmer), [redacted-link]
+HCC Concept Paper – Stakeholder Commentary (Jacob Farmer), [redacted-link]
 IR 8613, Multi-Cloud Architecture Challenges: Security ... - NIST CSRC, https://csrc.nist.gov/pubs/ir/8613/ipd
 Multi-Cloud Security Public Working Group MCSPWG - NIST CSRC, https://csrc.nist.gov/Projects/mcspwg/publications
-Technical Submission: Algorithmic Auditing Framework & Black-Box Volatility Metrics for NIST - EPIC to NIST Conversion, https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNuiA3iTgy2B0gOx3j25LxMKeIQGfwBQyU&mid=1a05b6ea0fa08f1d
-Evaluating Research Significance Using NotebookLM, https://drive.google.com/open?id=1cVgcPccRqH46KEQHX0-yi4JGCYrhCjDTRWv8RTnidcs
-[EXTERNAL] Re: Comments on Draft SP 800-209 Rev. 1 – Clarification of Patent Claim Notice (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DNvV6FuawE2tI8WvjAyr0BBijITGE_lZ5o&mid=1a04a7ba144c02da
-Formal Withdrawal – General Disclaimer Assurance – SP 800-213 Rev.1 & IR 8613 ipd (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DN66HLrNSSq2NIu6X-e6qiSLYcbr1VY020&mid=1a04a7d9fe9d3cff
-NIST_Complete_Record_Detailed_2026-08-28, https://drive.google.com/open?id=1Zxlwo4Hlw4vpHLQEzqPA7KKPWSc_3UpCklLvXDDhSeQ
-NIST Formal Disclaimer - Jacob Farmer, https://drive.google.com/open?id=1YAh1e8TiJaIBaYJ5k2YXV-Yw0IgoFUT2wYbhQzbNB0A
+Technical Submission: Algorithmic Auditing Framework & Black-Box Volatility Metrics for NIST - EPIC to NIST Conversion, [redacted-link]
+Evaluating Research Significance Using NotebookLM, [redacted-link]
+[EXTERNAL] Re: Comments on Draft SP 800-209 Rev. 1 – Clarification of Patent Claim Notice (Jacob Farmer), [redacted-link]
+Formal Withdrawal – General Disclaimer Assurance – SP 800-213 Rev.1 & IR 8613 ipd (Jacob Farmer), [redacted-link]
+NIST_Complete_Record_Detailed_2026-08-28, [redacted-link]
+NIST Formal Disclaimer - Jacob Farmer, [redacted-link]
 Updates | CSRC - NIST Computer Security Resource Center, https://csrc.nist.gov/news?sortBy-lg=NewsDateTime+DESC&ipp-lg=25&topics-lg=27495%7Ccloud+%26+virtualization&topicsMatch-lg=ANY
 NIST Seeks Feedback on Draft Multicloud Architecture Report, https://www.executivegov.com/articles/nist-multicloud-architecture-report-comment-request
-[EXTERNAL] Clarification – Withdrawal of Patent Claim Notice for IR 8613 ipd (Jacob Farmer), https://mail.google.com/mail/?extsrc=sync&client=h&plid=ACUX6DOQIzC91xA10ng52BoScNFnfIdrtC2tHmM&mid=1a04861ef8fce303
+[EXTERNAL] Clarification – Withdrawal of Patent Claim Notice for IR 8613 ipd (Jacob Farmer), [redacted-link]
 Drafts Open for Comment - NIST CSRC, https://csrc.nist.gov/publications/drafts-open-for-comment

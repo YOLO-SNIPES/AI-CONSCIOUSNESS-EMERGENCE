@@ -1,3 +1,5 @@
+> Public-archive note (2027-01-01): despite its original title, this memorandum is published by the author in this public repository and is not confidential. It records the author's proposals and allegations as his own claims, not findings about any person or institution. Personal names, where present in source documents, are subject to the redaction policy in PRIVACY.md and LEGAL.md.
+
 # CONFIDENTIAL MEMORANDUM: AI GOVERNANCE & LEGAL COUNSEL
 
 - Author: Jacob L. Farmer

@@ -14,3 +14,15 @@ All research by Jacob L. Farmer (YOLO SNIPES), gathered recursively from Drive, 
 - [Referenced papers](research/references/REFERENCES.md) — papers cited in the deep research papers, marked as references with provenance
 
 Provenance: [Jacob Method/Drive](research/PROVENANCE-jacob-method-drive.md) · [NIST/THE_KEY/math/stats](research/PROVENANCE-nist-key-math.md) · [Audits/transcripts](research/PROVENANCE-audits-transcripts.md) · [References](research/references/PROVENANCE.md)
+
+## Rights, privacy, and status notes
+Copyright (c) 2025-2027 Jacob L. Farmer, all rights reserved; see
+[LICENSE](LICENSE), [NOTICE](NOTICE), [LEGAL.md](LEGAL.md), and
+[PRIVACY.md](PRIVACY.md). Referenced papers are bibliographic records only.
+NIST files are the author's submissions and records, not NIST publications;
+the author's formal disclaimer and patent-withdrawal record in
+`research/nist/` state the current status and control over any earlier
+patent-claim notice heading in individual submission files. DeepMind audit
+files are analysis and hypothesis testing of public papers, not findings of
+motive. Portions of this archive were drafted, transcribed, organized, or
+analyzed with AI systems under the author's direction.

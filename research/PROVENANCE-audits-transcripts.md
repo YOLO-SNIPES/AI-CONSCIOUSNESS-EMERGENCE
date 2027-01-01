@@ -2,7 +2,7 @@
 
 Staged 2026-12-31 for Jacob L. Farmer's research repo. Repo-relative paths below are relative to this staging root (`~/workspace/research-repo-staging/audits-transcripts/`). All staged files are clean UTF-8 text. SHA-256 is of the staged copy (after any noted redaction/extraction). Date = source file mtime (local) or Drive modified date (UTC) for Drive docs.
 
-Screening: every staged file was grep-screened for private locality (Cross County / Wynne / Forrest City), Jody material, NotebookLM Testbed contents, sexual/private material, all-naughty / all-muse-ai-chats compilations, and credentials (api-key/password/private-key/token patterns). No credential values found. Remaining grep hits are false positives: author surnames (Dick den Hertog, Jack Liell-Cock), Arkansas Act 927 / Arkansas General Assembly (public law), generic word 'testbed', and NotebookLM product/training-policy discussion in the Asymmetrical Audit (no Testbed contents).
+Screening: every staged file was grep-screened for private locality ([redacted-location] / [redacted-location] / [redacted-location]), Jody material, NotebookLM Testbed contents, sexual/private material, all-naughty / all-muse-ai-chats compilations, and credentials (api-key/password/private-key/token patterns). No credential values found. Remaining grep hits are false positives: author surnames (Dick den Hertog, Jack Liell-Cock), Arkansas Act 927 / Arkansas General Assembly (public law), generic word 'testbed', and NotebookLM product/training-policy discussion in the Asymmetrical Audit (no Testbed contents).
 
 | Repo path | Bytes | Source date | SHA-256 (staged) | Source | Notes |
 |---|---:|---|---|---|---|

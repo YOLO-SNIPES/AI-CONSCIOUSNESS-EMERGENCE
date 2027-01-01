@@ -29,14 +29,14 @@ Almost every real route needs the music on Spotify or SoundCloud first. Jacob ha
 
 ## 4. Insomniac Radio "Impact" — direct demo email
 - Weekly heavy-bass radio show (dubstep, riddim, tearout, drum & bass, hardstyle), host Micah Martin publicly solicits demos from underground producers.
-- Email: IWantMyMusicOnImpact@gmail.com. Show airs weekdays 12–1pm PST, Sundays 4–5pm PST.
+- Email: [redacted-email] Show airs weekdays 12–1pm PST, Sundays 4–5pm PST.
 - Send a streaming link (Audius link works, it's email not a form) plus a short intro. Originals preferred.
 - FLAG: email verified from the host's Instagram posts only, not Insomniac's own site — confirm it's still current before sending. One commenter reported a bounce once; host said "keep trying, it works."
 
 ## 5. Substructure Society — free repost crew + compilation
 - Heavy/experimental bass crew (dubstep, riddim, tearout, hybrid trap, wonky). "Free forever, no paid reposts, no bots."
 - Link: https://substructuresociety.com/
-- Compilation "Subterranean Signal V1" submissions close Jan 15, 2027 — demos@substructuresociety.com, subject "SIGNAL – Artist – Track", private SoundCloud or Dropbox link only.
+- Compilation "Subterranean Signal V1" submissions close Jan 15, 2027 — [redacted-email], subject "SIGNAL – Artist – Track", private SoundCloud or Dropbox link only.
 - Also: RepostExchange (SoundCloud's first official community promotion partner, free credit-based reposts) and Artist Influence free repost groups (1 free submission/month, 50M+ follower network): https://www.artistinfluence.com/services/soundcloud-groups
 - Requires a free SoundCloud account. Reciprocal work: reposting other crew members' tracks.
 

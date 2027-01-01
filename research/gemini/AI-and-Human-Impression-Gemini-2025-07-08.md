@@ -3,7 +3,7 @@
 **Conversation:** AI and Human Impression
 **Date:** July 8, 2025, 09:34 PM
 **Turns:** 92 user turns
-**Source:** https://gemini.google.com/share/248c0d4cc1b1 (also shown as https://share.gemini.google/Mh24HQAarYeJ)
+**Source:** [redacted-link] (also shown as [redacted-link])
 **Share published:** November 11, 2026, 07:52 AM
 **Read:** November 14, 2026, in guest mode, no sign-in. Images in the shared page were not rendered as text in the read ("Uploaded image not shown" appears for Jacob's uploads); generated images are described from Gemini's own narration. Page note: "Some responses below were generated according to the creator's saved info and preferences."
 
