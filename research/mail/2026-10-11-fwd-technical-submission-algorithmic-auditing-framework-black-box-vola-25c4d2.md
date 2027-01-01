@@ -2,10 +2,15 @@
 
 - Author: Jacob L. Farmer (YOLO SNIPES)
 - Source: Gmail Sent, 2026-10-11T16:03:08.000-05:00
-- Recipient email addresses redacted; quoted third-party text removed. Jacob's sent text only.
+- Recipient email addresses, private location, and token/share links redacted; quoted third-party text removed. Jacob's sent text only.
 
 from your friendly neighborhood sniper
 
+---------- Forwarded message ---------
+From: **YOLO SNIPES** <[[email redacted]](mailto:[email redacted])>
+Date: Sat, Jul 18, 2026, 7:30 PM
+Subject: Technical Submission: Algorithmic Auditing Framework & Black-Box Volatility Metrics
+To: [[email redacted]](mailto:[email redacted]) <[[email redacted]](mailto:[email redacted])>
 
 📬** Strategic Email Outreach**
 

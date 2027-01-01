@@ -2,8 +2,8 @@
 
 - Author: Jacob L. Farmer (YOLO SNIPES)
 - Source: Gmail Sent, 2026-09-01T00:26:11.000-05:00
-- Recipient email addresses redacted; quoted third-party text removed. Jacob's sent text only.
-- Attachments sent (names only): EPIC_to_NIST_Full_Email.html
+- Recipient email addresses, private location, and token/share links redacted; quoted third-party text removed. Jacob's sent text only.
+- Attachments sent (names only; text attachments published under attachments/ where included): EPIC_to_NIST_Full_Email.html
 
 📬 *Strategic Email Outreach - NIST Version (Converted from EPIC original July 18, 2026)*
 

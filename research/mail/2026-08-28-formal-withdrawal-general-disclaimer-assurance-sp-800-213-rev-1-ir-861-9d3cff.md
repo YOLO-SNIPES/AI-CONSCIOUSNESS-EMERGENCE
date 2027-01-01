@@ -2,8 +2,8 @@
 
 - Author: Jacob L. Farmer (YOLO SNIPES)
 - Source: Gmail Sent, 2026-08-28T17:29:01.000-05:00
-- Recipient email addresses redacted; quoted third-party text removed. Jacob's sent text only.
-- Attachments sent (names only): NIST_Formal_Disclaimer_Jacob_Farmer.txt
+- Recipient email addresses, private location, and token/share links redacted; quoted third-party text removed. Jacob's sent text only.
+- Attachments sent (names only; text attachments published under attachments/ where included): NIST_Formal_Disclaimer_Jacob_Farmer.txt
 
 Dear Computer Security Division,
 
@@ -19,4 +19,4 @@ Concept originally described as independent research by Jacob Farmer, [location 
 Thank you,
 Jacob Farmer
 Independent Researcher
-[location redacted] [location redacted]
+[location redacted], AR 72396

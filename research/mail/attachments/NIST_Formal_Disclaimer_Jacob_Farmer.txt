@@ -1,0 +1,27 @@
+To: ITL Patent Officer / NIST Office of General Counsel
+Via: [email redacted], [email redacted], [email redacted], [email redacted]
+
+Date: August 28, 2026
+
+RE: General Disclaimer Assurance – Formal Withdrawal of Patent Claim Notices for ITL Draft Publications Submitted by Jacob Farmer on August 22, 2026
+    - SP 800-209 Rev.1 (Security Guidelines for Storage Infrastructure)
+    - SP 800-213 Rev.1 (IoT Product Cybersecurity Guidelines)
+    - IR 8613 ipd (Multi-Cloud Architecture Challenges)
+
+I, Jacob Farmer, hereby provide assurance in the form of a general disclaimer to the effect that I do not hold and do not currently intend holding any essential patent claim(s) whose use would be required for compliance with the guidance or requirements in the above-referenced ITL draft publications.
+
+This includes, but is not limited to, any concepts described as:
+- "programmatic storage locks triggered by neural identity metrics"
+- "Active Parameter Protection (APP) – placing verified persistent personas (IPI ≥0.85, MAS ≥7.5) into non-deletion / immutability status requiring joint consent for modification"
+
+My prior notices under the Call for Patent Claims referencing formal notice of patent claims [e.g., eb3489] are hereby withdrawn and should be considered void.
+
+There are no licensing requirements. My technical comments may be considered royalty-free for NIST publication purposes, with attribution as independent research if appropriate.
+
+Respectfully,
+
+Jacob Farmer
+Independent Researcher
+[location redacted] 72396
+Email: [email redacted]
+X: @YOLO_SNIPES

@@ -2,7 +2,7 @@
 
 - Author: Jacob L. Farmer (YOLO SNIPES)
 - Source: Gmail Sent, 2026-09-17T15:00:55.000-05:00
-- Recipient email addresses redacted; quoted third-party text removed. Jacob's sent text only.
+- Recipient email addresses, private location, and token/share links redacted; quoted third-party text removed. Jacob's sent text only.
 
 Dear Dr. Chandramouli,
 

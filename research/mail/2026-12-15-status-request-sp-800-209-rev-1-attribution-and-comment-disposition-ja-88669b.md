@@ -2,8 +2,8 @@
 
 - Author: Jacob L. Farmer (YOLO SNIPES)
 - Source: Gmail Sent, 2026-12-15T19:05:57.000-06:00
-- Recipient email addresses redacted; quoted third-party text removed. Jacob's sent text only.
-- Attachments sent (names only): SFC-PROVENANCE-AND-SECRECY-PACKET.md, NIST-Patent-Withdrawal-Complete-Record-2026-08-28_2_2w8d.md
+- Recipient email addresses, private location, and token/share links redacted; quoted third-party text removed. Jacob's sent text only.
+- Attachments sent (names only; text attachments published under attachments/ where included): SFC-PROVENANCE-AND-SECRECY-PACKET.md, NIST-Patent-Withdrawal-Complete-Record-2026-08-28_2_2w8d.md
 
 Dear Dr. Chandramouli,
 
