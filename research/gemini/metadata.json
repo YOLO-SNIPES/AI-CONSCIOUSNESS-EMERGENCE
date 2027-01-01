@@ -1,0 +1,6 @@
+{
+  "name": "Gemini 3D Research Explorer",
+  "description": "An interactive 3D and AR experience to explore research documentation with Gemini aesthetics.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"],
+  "majorCapabilities": []
+}

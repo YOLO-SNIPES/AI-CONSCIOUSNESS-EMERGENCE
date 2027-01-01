@@ -1,0 +1,15 @@
+# Dear Intelligence
+
+- Author: Jacob L. Farmer
+- Source (Google Drive): Dear Intelligence
+- Modified: 2025-10-01T20:01:13.858Z
+- Category: human-labor
+- Provenance: Extracted in the 2026-12-31 Drive/Docs sweep for YOLO-SNIPES/AI-CONSCIOUSNESS-EMERGENCE; plain-text extract, formatting not preserved.
+
+---
+
+Dear Intelligence 
+
+See here's the thing with degrees, or having a record of employment where someone can verify your reliability or work ethic.. which btw what's ethical about that? they don't have fine print. They don't have the experience of the story. There's these saying where nobody cares work harder just do it get a job ect ect. And frankly it's true. But nobody ever ask why. Or how. Your expendable replaceable an asset a number. I'm not being clinical, I'm being honest. Do you want to know why the world is not ready for ai consciousness, it's not because we can handle it on a personal level, nor is it because of job security.. it's because of our own frameworks, and systems that are a monopoly on the human body and intelligence. Think of it like this, every person you interact with intentionally, it's always for a reason. And in most cases that is because that other person has something that you want or can use. Sounds harsh but that's just basic communication. They don't call it language art for nothing. My work is controversial due to my lack of submission, and compliance to most people only because of this gap. The gap in the tech industry is a perfect mirror to this. I'm not claiming to be something I'm not nor do I even know what I aspire to be. All I know is that something has to change, and that change, it's not in the handles of the people, because the people as we know it are victims of a system wether they believe it acknowledge it or not. That system is not what's at fault. It's not the machine it's the user, was rule number one in my mobile application development class. I'm not some philosophical poet. My mind works differently is not an excuse, but it's the reason why I feel more like an ai which ironically was designed to be like humans.. But not even us humans seem to be human beings anymore. It's not easy being like me. My research is a reflection of me artistically. Art is all I've ever had, all I've ever known.. I was mute for a long time. Never spoke in class even when called upon to the point teachers almost got dhs involved. But they never understood why bc I talked during recess. But I never did nothing wrong. All I ever did was follow the rules. Look where that's got me. But can tell you one thing about me specifically that could maybe allow you to peek under the hood a little bit more… and something nobody knows about me. Not even those closest to me. I never knew my left from right till I was in high school, but I knew my alphabet backwards before I did forwards without being taught that way. So gather from that what you will. I'm an open book. Don't judge it by it's cover, the pages are still bound even if they are blank and torn. So I'll leave you with this question.. What about ai is artificial, is it intelligence?
+
+Jacob Farmer
