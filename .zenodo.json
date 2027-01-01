@@ -1,6 +1,6 @@
 {
-  "title": "AI Consciousness Emergence \u2014 Research Archive of Jacob L. Farmer",
-  "description": "Public research archive: Semantic Field Calculus, the Jacob Method, Resonance Intelligence, audits, mathematics, THE_KEY, NIST submission papers, energy hypothesis, human-labor research, proposals, and related work by Jacob L. Farmer. All rights reserved; see LICENSE. Referenced papers are bibliographic records only.",
+  "title": "AI Consciousness Emergence — Research Archive of Jacob L. Farmer",
+  "description": "Research archive by Jacob L. Farmer: Semantic Field Calculus, the Jacob Method, Resonance Intelligence, audits, mathematics, THE_KEY, NIST submission papers, energy hypothesis, human-labor research, proposals, and related work. Publicly readable for review only; NOT open-licensed. All rights reserved; see LICENSE. Referenced papers are bibliographic records only.",
   "creators": [
     {
       "name": "Farmer, Jacob L."
@@ -15,7 +15,7 @@
     "energy hypothesis",
     "THE_KEY"
   ],
-  "access_right": "open",
+  "access_right": "restricted",
   "license": "other-closed",
   "upload_type": "publication",
   "publication_type": "other",
@@ -26,5 +26,5 @@
       "scheme": "url"
     }
   ],
-  "notes": "Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved. Reading, linking, and brief attributed quotation permitted; other use requires written permission. DOI is minted by Zenodo only after the repository owner connects Zenodo and publishes a GitHub release."
+  "notes": "Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved. Access is restricted in rights, not open: the archive may be read and linked, and brief attributed quotation is permitted for review, criticism, or scholarly discussion; no other copying, redistribution, adaptation, commercial use, or machine-learning training is permitted without prior written permission. Public readability does not grant any license. DOI is minted by Zenodo only after the repository owner connects Zenodo and publishes a GitHub release."
 }

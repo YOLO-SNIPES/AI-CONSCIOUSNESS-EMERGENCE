@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use or discuss this research, please cite it as below."
+message: "If you use or discuss this research, please cite it as below. Citation does not grant any license; all rights reserved, see LICENSE."
 title: "AI Consciousness Emergence — Research Archive of Jacob L. Farmer"
-abstract: "Public research archive: Semantic Field Calculus, the Jacob Method, Resonance Intelligence, audits, mathematics, THE_KEY, NIST submission papers, energy hypothesis, human-labor research, proposals, and related work by Jacob L. Farmer."
+abstract: "Research archive by Jacob L. Farmer: Semantic Field Calculus, the Jacob Method, Resonance Intelligence, audits, mathematics, THE_KEY, NIST submission papers, energy hypothesis, human-labor research, proposals, and related work. Publicly readable for review only; not open-licensed."
 authors:
   - family-names: "Farmer"
     given-names: "Jacob L."
@@ -11,7 +11,7 @@ url: "https://github.com/YOLO-SNIPES/AI-CONSCIOUSNESS-EMERGENCE"
 version: "2027.01.01"
 date-released: "2027-01-01"
 license: "LicenseRef-All-Rights-Reserved"
-copyright: "Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved."
+copyright: "Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved. Reading, linking, and brief attributed quotation permitted; all other use requires prior written permission."
 keywords:
   - semantic field calculus
   - Jacob Method
@@ -19,6 +19,8 @@ keywords:
   - AI consciousness
   - emergence
   - energy hypothesis
+# Access: restricted rights (Zenodo access_right: restricted, license: other-closed).
+# Public readability is for review only and grants no license.
 # DOI: add the Zenodo DOI here after Zenodo is connected and a release is published.
 # identifiers:
 #   - type: doi
