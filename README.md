@@ -38,3 +38,11 @@ Earlier versions of this repository carried a Creative Commons Attribution
 4.0 notice. That notice is superseded for the work as now published;
 copies lawfully obtained under it retain the terms under which they were
 obtained.
+
+## Contact portals
+
+Researchers, developers, institutions and labs, reviewers, collaborators,
+press and media, legal/IP inquiries, and general contact each have a portal
+explaining what to include: **[Contact Portals](portals/README.md)** and
+**[CONTACT.md](CONTACT.md)**. All contact runs through GitHub Issues and
+Discussions; no private email or location is published.

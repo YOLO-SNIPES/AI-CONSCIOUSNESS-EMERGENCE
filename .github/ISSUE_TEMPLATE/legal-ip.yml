@@ -1,0 +1,37 @@
+name: "Legal / IP inquiry"
+description: "Copyright, licensing, attribution, takedown. See portals/legal-ip.md for what to include."
+title: "[Legal/IP] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Please read the portal guidance first: https://github.com/YOLO-SNIPES/AI-CONSCIOUSNESS-EMERGENCE/blob/main/portals/legal-ip.md
+        Do not post private personal data, credentials, or third-party private material. Issues are public.
+  - type: input
+    id: who
+    attributes:
+      label: Who are you?
+      description: Name, affiliation or outlet if any, and your role or capacity.
+    validations:
+      required: true
+  - type: textarea
+    id: matter
+    attributes:
+      label: What is this about?
+      description: The specific claim, file, definition, or question. Link the material in this repository where possible.
+    validations:
+      required: true
+  - type: textarea
+    id: ask
+    attributes:
+      label: What are you asking for?
+      description: The outcome you seek, and any deadline stated plainly.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I have not included private personal data, credentials, or third-party private material.
+          required: true
