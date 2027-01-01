@@ -1,0 +1,166 @@
+{
+  "words": 280535,
+  "sentences": 15754,
+  "terms": {
+    "semantic field": 119,
+    "resonance": 128,
+    "consciousness": 230,
+    "framework": 233,
+    "field": 628,
+    "emergence": 68,
+    "token": 393
+  },
+  "definition_debt_by_decile": [
+    {
+      "mentions": 304,
+      "definitions": 1,
+      "ratio": 304.0
+    },
+    {
+      "mentions": 232,
+      "definitions": 0,
+      "ratio": 232.0
+    },
+    {
+      "mentions": 153,
+      "definitions": 1,
+      "ratio": 153.0
+    },
+    {
+      "mentions": 95,
+      "definitions": 1,
+      "ratio": 95.0
+    },
+    {
+      "mentions": 256,
+      "definitions": 0,
+      "ratio": 256.0
+    },
+    {
+      "mentions": 317,
+      "definitions": 1,
+      "ratio": 317.0
+    },
+    {
+      "mentions": 82,
+      "definitions": 1,
+      "ratio": 82.0
+    },
+    {
+      "mentions": 121,
+      "definitions": 0,
+      "ratio": 121.0
+    },
+    {
+      "mentions": 136,
+      "definitions": 6,
+      "ratio": 22.7
+    },
+    {
+      "mentions": 103,
+      "definitions": 2,
+      "ratio": 51.5
+    }
+  ],
+  "semantic_drift": {
+    "semantic field": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "resonance": [
+      0.078,
+      0.147,
+      0.058,
+      0.094,
+      0.058,
+      0.082,
+      0.097,
+      0.084,
+      0.075
+    ],
+    "consciousness": [
+      0.069,
+      0.094,
+      0.069,
+      0.087,
+      0.114,
+      0.095,
+      0.057,
+      0.082,
+      0.067
+    ],
+    "framework": [
+      0.118,
+      0.135,
+      0.117,
+      0.127,
+      0.108,
+      0.061,
+      0.07,
+      0.078,
+      0.101
+    ],
+    "field": [
+      0.112,
+      0.109,
+      0.094,
+      0.096,
+      0.156,
+      0.046,
+      0.082,
+      0.111,
+      0.083
+    ],
+    "emergence": [
+      0.077,
+      0.043,
+      0.0,
+      0.0,
+      0.042,
+      0.096,
+      0.093,
+      0.069,
+      0.081
+    ]
+  },
+  "drift_mean_jaccard": 0.071,
+  "causal_sentences": 884,
+  "valency_fill_pct": {
+    "mechanism": 11.7,
+    "measure": 0.3,
+    "falsifier": 0.3
+  },
+  "metaphor_mentions": 1864,
+  "metaphor_mapped": 15,
+  "metaphor_mapped_pct": 0.8,
+  "token_contexts": 341,
+  "token_classes": {
+    "metaphorical": 28,
+    "ml": 76,
+    "security": 17,
+    "browser": 17,
+    "generic": 203
+  },
+  "token_entropy_bits": 1.656,
+  "token_entropy_pct_max": 71.3,
+  "deflection": {
+    "question_marks": 1055,
+    "would_you_like": 33,
+    "let_me_know": 18
+  },
+  "lexical_health_score": 8.0,
+  "components": {
+    "debt": 0,
+    "drift": 14.2,
+    "valency": 4.1,
+    "metaphor": 4.0,
+    "token": 28.7
+  }
+}

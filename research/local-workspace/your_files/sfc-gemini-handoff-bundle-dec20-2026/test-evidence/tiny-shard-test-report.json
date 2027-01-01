@@ -1,0 +1,215 @@
+{
+  "tool": "sfc_pipeline_reformatter_v2.py",
+  "mode": "sample",
+  "engine": "pymupdf",
+  "input_pdf": "SFC-PhD-IEEE-reformatted.pdf",
+  "input_id": "sfc_first_build_phd_ieee",
+  "input_byte_size": 97617764,
+  "input_sha256": "a0b768941cfc029ce235ba5bcfa503e8f4079e03ba78444517c4240b1446eea2",
+  "total_pages": 2302,
+  "manifest": "sfc_byte_rigor_manifest.json",
+  "max_shard_budget_bytes": 1048,
+  "emit_tex_fragments": false,
+  "extract_images": false,
+  "fail_closed_checks_passed": [
+    "manifest_present_and_valid",
+    "input_sha256_matched",
+    "input_byte_size_matched",
+    "input_page_count_matched",
+    "ranges_status_mapped",
+    "quarantine_ranges_in_bounds_non_overlapping",
+    "shard_budget_enforced"
+  ],
+  "selected_pages": [
+    1,
+    2,
+    3,
+    54,
+    1238
+  ],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    54,
+    1238
+  ],
+  "quarantined_selected_pages": [],
+  "totals": {
+    "selected_page_count": 5,
+    "processed_page_count": 5,
+    "quarantined_selected_page_count": 0,
+    "retained_page_count_full_book": 2041,
+    "quarantined_page_count_full_book": 261,
+    "total_processed_utf8_bytes": 7426,
+    "total_shard_block_bytes": 7570,
+    "total_images_seen_on_processed_pages": 1,
+    "total_images_extracted": 0,
+    "total_equation_like_lines": 10,
+    "total_table_like_lines": 7,
+    "total_figure_like_lines": 1,
+    "total_replacement_chars": 0,
+    "total_control_chars": 0
+  },
+  "shards": [
+    {
+      "file": "sfc_text_shard_001.txt",
+      "byte_size": 177,
+      "sha256": "6bb4176ec4706e0a76e4b374d2434b27c0c75cb7d7429dd25371bfe716249f72"
+    },
+    {
+      "file": "sfc_text_shard_002.txt",
+      "byte_size": 999,
+      "sha256": "c0377fec01b991454077e00d2f75856006fed43d378dade98402d899dc833def"
+    },
+    {
+      "file": "sfc_text_shard_003.txt",
+      "byte_size": 1048,
+      "sha256": "82f68eb955a350c9bb757e5918e463bb27a0e4302d5a0680d035e4abb0a1fe83"
+    },
+    {
+      "file": "sfc_text_shard_004.txt",
+      "byte_size": 496,
+      "sha256": "a59e1d52ea904594358abf0e69c08e33c82a5b8fb03dbbd9f6faa8ea3a93c229"
+    },
+    {
+      "file": "sfc_text_shard_005.txt",
+      "byte_size": 1048,
+      "sha256": "1cc98d317013e1518ff535c33387d04fc794725a8eb239c8637fc8397335415c"
+    },
+    {
+      "file": "sfc_text_shard_006.txt",
+      "byte_size": 1048,
+      "sha256": "6c39d8b4f8ae66ad9c9d76f021a1ae7336526daf9e4a8c07ec69dba11b01a8aa"
+    },
+    {
+      "file": "sfc_text_shard_007.txt",
+      "byte_size": 103,
+      "sha256": "25c69644e698914a5fbe2c9eded18a61adced0e8cc63126bc8d2a466e0c60c56"
+    },
+    {
+      "file": "sfc_text_shard_008.txt",
+      "byte_size": 1048,
+      "sha256": "9b2b9ae48bd1cce6c38d5fd7ae3f271f34cf07571a411928de62329baf04aa20"
+    },
+    {
+      "file": "sfc_text_shard_009.txt",
+      "byte_size": 1048,
+      "sha256": "4f3f3c13c3e4c67ec1df0cb3bb7b548ae2ab2046b0a5d86d628138a73986ea9e"
+    },
+    {
+      "file": "sfc_text_shard_010.txt",
+      "byte_size": 743,
+      "sha256": "e25a8706e50959383d6a9c75a33010cf946af4f38089f9d07a6e61e131d85d3a"
+    }
+  ],
+  "images": [],
+  "per_page_metrics": [
+    {
+      "page": 1,
+      "char_count": 149,
+      "utf8_bytes": 149,
+      "word_count": 22,
+      "line_count": 6,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 177,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 2,
+      "char_count": 961,
+      "utf8_bytes": 971,
+      "word_count": 138,
+      "line_count": 15,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 1,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 999,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 3,
+      "char_count": 1470,
+      "utf8_bytes": 1480,
+      "word_count": 203,
+      "line_count": 21,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 1508,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 54,
+      "char_count": 2094,
+      "utf8_bytes": 2096,
+      "word_count": 280,
+      "line_count": 31,
+      "image_count": 1,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 1,
+      "table_like_lines": 1,
+      "figure_like_lines": 1,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 2125,
+      "shard_block_delta_vs_raw_text_bytes": 29
+    },
+    {
+      "page": 1238,
+      "char_count": 2714,
+      "utf8_bytes": 2730,
+      "word_count": 366,
+      "line_count": 42,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 6,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 9,
+      "table_like_lines": 6,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 2761,
+      "shard_block_delta_vs_raw_text_bytes": 31
+    }
+  ],
+  "warnings": [],
+  "limits": [
+    "Text inventory only; not a book rebuild.",
+    "Equation/table fidelity is measured by heuristics, not proven.",
+    "Figure assets are counted and optionally extracted, but layout/captions/placement are not reconstructed."
+  ]
+}

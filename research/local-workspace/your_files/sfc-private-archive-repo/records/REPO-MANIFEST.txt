@@ -1,0 +1,13 @@
+.gitignore
+CITATION.cff
+LICENSE.txt
+README.md
+outreach/DISCLOSURE-PLAN.md
+publication/README-public-priority-record.md
+publication/RELEASE-CHECKLIST.md
+publication/REVIEWER-PACKET.md
+records/PROVENANCE.md
+records/SHA256SUMS.txt
+records/TRANSPARENCY-RECORD.md
+records/final-verification.json
+records/package-metadata.json

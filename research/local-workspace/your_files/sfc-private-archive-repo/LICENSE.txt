@@ -1,0 +1,8 @@
+SEMANTIC FIELD CALCULUS
+Copyright © 2026 Jacob L. Farmer. All rights reserved.
+
+Permission is granted to view, download for private scholarly review, and cite brief excerpts with attribution to Jacob L. Farmer.
+
+No other rights are granted. Without prior written permission from the author, you may not reproduce, redistribute, publish, sell, sublicense, create derivative works from, or use this work or substantial portions of it for commercial purposes or machine-learning training.
+
+The complete manuscript is identified by the SHA-256 hash in SHA256SUMS.txt. Public sample files do not waive rights in the complete work.

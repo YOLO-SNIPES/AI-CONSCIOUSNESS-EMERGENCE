@@ -1,0 +1,325 @@
+Multilingual Lexical & AI Music Knowledge
+Base
+A Master Technical Glossary of Core Domain Terms, Architectural Paradigms & Perceptual Metrics
+
+
+Notebook Scope: 36 Sources across Lexical Ontologies, Neural Audio Tokenization, Song-Form Synergy,
+Metaphor Processing, and Prosodic Control.
+Target Applications: Natural Language Interfaces, Multilingual MT, Lyric Generation Platforms (hitto, LyricLens),
+and Unified Audio Transformers.
+
+
+   1. LEXICAL KNOWLEDGE BASES &AMP; SEMANTIC NETWORKS
+
+
+WordNet                                                                                              Lexical Database
+
+
+A computational lexical database of English that groups nouns, verbs, adjectives, and adverbs into sets of cognitive
+synonyms called synsets, interconnected by conceptual-semantic and lexical relations.
+
+Context / Metric: Wikipedia / Dan Tappan Knowledge Representation
+
+
+BabelNet                                                                                 Multilingual Knowledge Graph
+
+
+A massive multilingual encyclopedic dictionary and semantic network created by automatically integrating WordNet,
+Wikipedia, Wiktionary, FrameNet, and machine translation links into millions of Babel synsets.
+
+Context / Metric: BabelNet Wikipedia / Universal Wordnet (MPG.PuRe)
+
+
+FrameNet                                                                                             Frame Semantics
+
+
+A lexical database grounded in Frame Semantics, where word meanings are described through conceptual
+situations (frames) involving participants, props, and roles known as Frame Elements (FEs).
+
+Context / Metric: FrameNet Wikipedia / Dan Tappan
+
+
+ConceptNet                                                                                  Commonsense Reasoning
+
+
+A practical commonsense reasoning toolkit and semantic graph from MIT Media Lab linking natural language
+concepts through 20 core semantic relations (e.g., EffectOf, CapableOf, LocationOf, SubeventOf).
+
+Context / Metric: MIT Media Lab ConceptNet Toolkit
+
+
+Synset (Synonym Set)                                                                               Core Semantic Unit
+
+
+A set of one or more cognitive synonyms representing a single, distinct concept. Synsets serve as the primary node
+type in lexical databases like WordNet and BabelNet.
+
+Context / Metric: WordNet / Lexical Resources
+
+
+
+
+                                                            Page 1
+Hypernymy / Hyponymy                                                                               Taxonomic Relation
+
+
+An asymmetrical 'is-a' hierarchy. A hypernym is a broader superordinate term (e.g., 'canine' is a hypernym of 'dog'),
+while a hyponym is a specific subordinate instance.
+
+Context / Metric: Lexical Markup Framework (LMF) / Dan Tappan
+
+
+Meronymy / Holonymy                                                                                Part-Whole Relation
+
+
+A structural relationship where a meronym represents a constituent part (e.g., 'window' is a meronym of 'building')
+and a holonym represents the containing whole.
+
+Context / Metric: WordNet / Reusable Lexical Database Tool
+
+
+Valency Frame / Subcategorization                                                                   Syntactic Structure
+
+
+The semantic and syntactic argument structure surrounding a lexical item (such as a verb or noun), defining
+obligatory and optional argument slots and grammatical case constraints.
+
+Context / Metric: A Reusable Lexical Database Tool for MT
+
+
+Lexical Markup Framework (LMF)                                                                            ISO Standard
+
+
+An ISO standard (ISO/TC37) establishing a common meta-model for designing, constructing, and combining
+machine-readable dictionaries and NLP computational lexicons.
+
+Context / Metric: ISO/TC37 / Machine Translation Lexicon Standard
+
+
+
+
+   2. AI AUDIO TOKENIZATION &AMP; SPEECH SYNTHESIS
+
+
+Semantic Audio Tokens                                                                         Linguistic Representation
+
+
+Discrete representations derived by quantizing intermediate activations (typically via k-means) from self-supervised
+models (e.g., HuBERT, w2v-BERT). They capture phonetic identity, meaning, and intent while discarding speaker
+timbre and pitch.
+
+Context / Metric: Audio Tokenization Methods & Trade-offs / Emergent Mind
+
+
+Acoustic Codec Tokens                                                                         Waveform Representation
+
+
+Discrete tokens produced by neural audio codecs (e.g., EnCodec, SoundStream, DAC) using Residual Vector
+Quantization (RVQ). They capture high-fidelity acoustic details, speaker identity, and phase required for audio
+reconstruction.
+
+Context / Metric: Audio Tokenization / SoundStream / EnCodec
+
+
+
+
+                                                               Page 2
+Residual Vector Quantization (RVQ)                                                             Multi-Stage Quantization
+
+
+A multi-codebook quantization technique that sequentially quantizes residual errors across stacked stages,
+producing a multi-stream token grid per audio frame.
+
+Context / Metric: OpusLM / Neural Audio Codecs
+
+
+Local Style Tokens (LST)                                                                         Fine-Grained Prosody
+
+
+An auxiliary neural TTS framework that captures fine-grained, sub-utterance prosodic variations at word or phoneme
+scales to locally refine global voice style biases.
+
+Context / Metric: Local Style Tokens PDF (arXiv:2401.10460v1)
+
+
+Global Style Tokens (GST)                                                                         Utterance-Level Style
+
+
+An embedding architecture in neural speech synthesis that extracts an utterance-level vector from reference audio
+to control overall voice emotion, tone, and pacing.
+
+Context / Metric: How prosody is controlled in modern TTS systems
+
+
+Differentiable Digital Signal Processing (DDSP)                                                Hybrid Audio Synthesis
+
+
+Hybrid audio architectures combining learnable neural acoustic models with classical digital signal processing (DSP)
+synth/filter components for efficient real-time audio compilation.
+
+Context / Metric: Compiling Differentiable Audio Graphs to Real-Time DSP (DAFx)
+
+
+
+
+   3. AI MUSIC &AMP; LYRIC GENERATION FRAMEWORKS
+
+
+Song Form-Aware Generation                                                                        Structural Alignment
+
+
+A text-to-lyrics generation paradigm where lyrics and acoustic arrangements are explicitly conditioned on structural
+song sections (Verse, Chorus, Pre-Chorus, Bridge, Outro).
+
+Context / Metric: Song Form-aware Full-Song Text-to-Lyrics Generation (arXiv:2401.10460v1)
+
+
+Multi-Level Syllable Control                                                                       Rhythmic Precision
+
+
+A tokenized control mechanism enforcing precise numerical syllable counts across paragraph, line, phrase, and
+word granularities during text-to-lyrics generation.
+
+Context / Metric: Chae et al. (arXiv:2401.10460v1)
+
+
+
+
+                                                                Page 3
+Melody Chain-of-Thought (Melody-CoT)                                                            Intermediate Pitch Plan
+
+
+An intermediate relative semitone pitch sequence generated prior to full acoustic token synthesis in Qwen-Music,
+allowing explicit planning of vocal melody contours.
+
+Context / Metric: Qwen-Music Technical Report
+
+
+S²MILE Architecture                                                                              Lyric-Music Alignment
+
+
+Semantic-and-Structure-Aware Music-Driven Lyric Generation framework operating at both song level
+(theme/genre) and sentence level (note/syllable matching).
+
+Context / Metric: AAAI S²MILE Proceedings
+
+
+hitto Platform                                                                                 Conversational AI Music
+
+
+A prompt-driven 'one chat, one hit' full-song creation and music video generation platform featuring instant
+lip-syncing and community Plaza distribution.
+
+Context / Metric: hitto — One chat, one hit
+
+
+LyricLens                                                                                       Lyric Analysis Platform
+
+
+An AI-powered music lyric analysis platform providing granular semantic search, theme extraction, emotional
+indexing, and PG safety moderation.
+
+Context / Metric: LyricLens / ZenML
+
+
+OpusLM                                                                                             Unified Speech LLM
+
+
+A family of open unified speech-language models using single-stream and multi-stream interleaved text, semantic,
+and acoustic audio tokens.
+
+Context / Metric: OpusLM ISCA Archive
+
+
+
+
+   4. LYRIC PERCEPTION &AMP; COMPUTATIONAL METRICS
+
+
+Semantic Similarity (sim_sem)                                                               SBERT Embedding Distance
+
+
+Cosine similarity between 384-dimensional Sentence-BERT contextual embeddings of lyrics. Proven to be the single
+strongest statistical predictor of human lyric similarity perception.
+
+Context / Metric: r = -0.65, p < 0.001 (Kim & Akama)
+
+
+
+
+                                                        Page 4
+Musical Difference (diff_mus)                                                                  Phonetic Sound Overlap
+
+
+A computational metric quantifying phoneme repetition (phoneme bi-gram ratios) and phonetic overlap across lyrics,
+strongly correlating with human perceptual judgments of lyric sound.
+
+Context / Metric: r = 0.74, p < 0.001 (Kim & Akama)
+
+
+Audio Similarity (sim_aud)                                                                  Acoustic Feature Alignment
+
+
+Cosine similarity between deep audio feature vectors extracted from backing musical tracks, capturing genre and
+arrangement similarity.
+
+Context / Metric: r = -0.48, p = 0.03 (Kim & Akama)
+
+
+Mood Difference (diff_mood)                                                                2D Emotion Vector Distance
+
+
+Euclidean distance between two 2D Valence-Arousal emotion vectors. Empirically proven to have NO statistically
+significant correlation with human lyric similarity perception.
+
+Context / Metric: r = 0.06, p = 0.79 (Statistically Non-Significant)
+
+
+Topic Similarity (sim_top)                                                                         LDA Topic Modeling
+
+
+Cosine similarity computed over Latent Dirichlet Allocation (LDA) topic distributions. Shows weak, non-significant
+correlation with human lyric similarity judgment.
+
+Context / Metric: r = -0.13, p = 0.56 (Statistically Non-Significant)
+
+
+
+
+   5. SPATIAL POETICS &AMP; LITERARY METAPHOR
+
+
+Whitespace In Spatial Poetics (WISP)                                                           Poetic Layout Typology
+
+
+A standardized typology categorizing typographic whitespace usage in poetry, covering line breaks, prefix
+indentation, internal word gaps, and non-standard line lengths.
+
+Context / Metric: ACL Anthology (so much depends / upon / a whitespace)
+
+
+Enjambment                                                                                         Syntactic Continuity
+
+
+The continuation of a sentence, clause, or syntactic phrase across a poetic line break without terminal punctuation,
+creating tension between visual layout and syntax.
+
+Context / Metric: WISP Typology / ACL Anthology
+
+
+
+
+                                                                       Page 5
+Emergent Metaphor Interpretation                                                            LLM Literary Reasoning
+
+
+The emergent ability of large language models to interpret novel literary metaphors beyond surface keyword
+features by mapping deep conceptual domains.
+
+Context / Metric: Taylor & Francis / Metaphor & LLMs
+
+
+
+
+                                                       Page 6
+

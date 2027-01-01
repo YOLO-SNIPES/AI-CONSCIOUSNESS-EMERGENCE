@@ -1,0 +1,30 @@
+[
+  {
+    "from": "[local-home]/workspace/your_files/deleted-goal-files/yolo-snipes-music-analysis-and-creation-system/suno-profile",
+    "to": "[local-home]/workspace/your_files/preserved-from-deleted-goal-files-dec20-2026/suno-profile",
+    "bytes": 329997653,
+    "files": 138,
+    "hashes_match": true
+  },
+  {
+    "from": "[local-home]/workspace/your_files/deleted-goal-files/yolo-snipes-music-analysis-and-creation-system/COSMONAUT_mega.txt",
+    "to": "[local-home]/workspace/your_files/preserved-from-deleted-goal-files-dec20-2026/COSMONAUT_mega.txt",
+    "bytes": 646087,
+    "files": 1,
+    "hashes_match": true
+  },
+  {
+    "from": "[local-home]/workspace/your_files/deleted-goal-files/yolo-snipes-music-analysis-and-creation-system/INTERNALISM_mega.txt",
+    "to": "[local-home]/workspace/your_files/preserved-from-deleted-goal-files-dec20-2026/INTERNALISM_mega.txt",
+    "bytes": 965407,
+    "files": 1,
+    "hashes_match": true
+  },
+  {
+    "from": "[local-home]/workspace/your_files/deleted-goal-files/yolo-snipes-music-analysis-and-creation-system/INTERNALISM_mega_14track_ORIGINAL.txt",
+    "to": "[local-home]/workspace/your_files/preserved-from-deleted-goal-files-dec20-2026/INTERNALISM_mega_14track_ORIGINAL.txt",
+    "bytes": 1031130,
+    "files": 1,
+    "hashes_match": true
+  }
+]
