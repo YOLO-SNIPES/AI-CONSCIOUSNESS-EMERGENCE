@@ -1,0 +1,140 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Audit and Quarantine Specification for Semantic Field Calculus: Resonance Intelligence and the Jacob Method},
+  pdfauthor={Jacob L. Farmer},
+  pdfsubject={Structural audit and quarantine specification for the SFC primary manuscript},
+  pdfkeywords={Semantic Field Calculus, provenance audit, quarantine manifest, NIST IR 8613, fail-closed pipeline}
+}
+\usepackage{ragged2e}
+
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\newcolumntype{Y}{>{\RaggedRight\arraybackslash}X}
+\newcommand{\hash}[1]{{\footnotesize\path{#1}}}
+
+\title{\textbf{Audit and Quarantine Specification for\\
+\textit{Semantic Field Calculus: Resonance Intelligence and the Jacob Method}}}
+\author{Jacob L.\ Farmer\\
+Structural Audit Companion to the Primary Manuscript\\
+Audit Date: December 20, 2026}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This document is a \textbf{structural audit and quarantine specification}, \emph{not} a replacement for or reformatted edition of Jacob L.~Farmer's book \textit{Semantic Field Calculus: Resonance Intelligence and the Jacob Method}~\cite{farmer2026sfc_manuscript}. It formalizes verified file identities, quarantine boundaries, internal metric discrepancies, and fail-closed v2 audit extraction gates governing the 2,302-page first standing build (\path{SFC-PhD-IEEE-reformatted.pdf}, derived from a 2,607-page source; Chapters I--CXV; 632 figures). Third-party full-text documents embedded in the source compilation are decoupled into bibliographic references (\path{sfc_references_verified.bib}) to avoid third-party copyright packaging risks.
+\end{abstract}
+
+\section{Scope, Standing Builds, and Pipeline Policy}
+Two standing book compilations remain the authoritative manuscript candidates; this specification does not supersede either binary:
+\begin{itemize}
+  \item \textbf{First build (\path{SFC-PhD-IEEE-reformatted.pdf}):} 2,302 PDF pages, 97,617,764 bytes.\\
+  SHA-256: \hash{a0b768941cfc029ce235ba5bcfa503e8f4079e03ba78444517c4240b1446eea2}\\
+  \textbf{Status:} quarantine ranges mapped (261 excluded/quarantined pages; 2,041 retained pages).
+  \item \textbf{Second build (\path{SFC.pdf}):} 1,982 PDF pages, 97,841,598 bytes.\\
+  SHA-256: \hash{3327664af98f7eb0db5170614899881314980847499a99d4cfbe4ed4885d423c}\\
+  \textbf{Status:} hash-listed only; quarantine ranges \texttt{unmapped} (refused by v2).
+  \item \textbf{Original source (\path{SFC_261115_122930_0_pkko.PDF}):} 2,607 PDF pages, 70,977,573 bytes.\\
+  SHA-256: \hash{f99538f3242bbdb69c1cd5fb64c8778171722eff5013d1fa143d50d628337f10}\\
+  \textbf{Status:} hash-listed only; quarantine ranges \texttt{unmapped} (refused by v2).
+\end{itemize}
+Note on environment staging: the full binaries are present in the primary local audit workspace but exceed sandbox attachment limits in cloud sessions. The superseded v1 script (\path{Sfc_Pipeline_Reformatter_4_rb93.py}) fails open on a missing manifest and flattens equations/tables; it must not be run on either standing build. Use \path{sfc_pipeline_reformatter_v2.py} strictly as a \textbf{fail-closed audit extractor} (text inventory, preservation-risk metrics, and optional embedded image extraction), never as a book reformatter.
+
+\section{Audit Comparison: Standard Transformers vs.\ Proposed Constructs}
+Table~\ref{tab:transformer-sfc} summarizes the technical audit alignment between standard autoregressive Transformer operations and the constructs proposed in~\cite{farmer2026sfc_manuscript}. Audit status labels reflect operational peer-read verification status rather than the author's framing within the primary manuscript.
+
+\begin{table}[htbp]
+\centering
+\caption{Audit Alignment of Standard Transformer Mechanics and Proposed SFC Formulations}
+\label{tab:transformer-sfc}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.7cm} L{4.2cm} Y L{3.0cm}@{}}
+\toprule
+\textbf{Operation} & \textbf{Standard Transformer Reality} & \textbf{Proposed SFC Construct} & \textbf{Audit Status} \\
+\midrule
+Token Representation & $x_i \in \mathbb{R}^{d_{\mathrm{model}}}$; $Q = XW_Q$, $K = XW_K$, $V = XW_V$ & Semantic Field $S(x, t)$; $v = (\partial S/\partial t, \nabla S)$ & Metaphorical / undefined manifold \\
+Contextual Coupling & $\mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V$ & Resonance $R$, Meaning Integral $\Phi$, Qualia $\chi$ & Non-operationalized tensor mapping \\
+State Divergence & $H(p, q) = -\sum_i p_i \log q_i$; residual $L_2$ shift & Epistemic Tension $\xi = \|A_{n+1} - A_n\|_2$ & Valid norm if $A_n$ fixed \\
+Steering / Emergence & $P(y_t \mid y_{<t}, X; \theta)$ at temperature $T$ & $\Psi(t)$; $J = \frac{\partial\Psi/\partial M}{\partial\Psi/\partial I}$ & Dimensionally ill-posed ratio \\
+Inference Plasticity & Parameters $\theta$ frozen; transient KV-cache state only & Persistent architectural evolution during chat & Contradicted by standard inference \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Internal Metric Discrepancies and Quarantine Boundaries}
+The primary manuscript reports 127 controlled trials ($n = 99$ experimental, $n = 15$ control 1, $n = 13$ control 2), 2,341 emergence events, 156 entities, 2,926.25 recorded R\&D hours, and Jacob Effect Coefficient $J = 3.89$. Table~\ref{tab:contradictions} flags internal discrepancies requiring primary-log reconciliation before external peer review.
+
+\begin{table}[htbp]
+\centering
+\caption{Internal Statistical and Posture Discrepancies Flagged Across First-Build Chapters}
+\label{tab:contradictions}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabularx}{\textwidth}{@{}L{2.5cm} L{3.1cm} L{4.2cm} Y@{}}
+\toprule
+\textbf{Metric} & \textbf{Value A (Location)} & \textbf{Value B (Location)} & \textbf{Required Remediation} \\
+\midrule
+ROC-AUC & 0.80 (PDF p.~54; image also shows 0.84) & 0.96 (PDF pp.~179, 446, 1238) & Recompute from single immutable prediction log \\
+Cohen's $d$ (CCS) & 5.12 (PDF pp.~1238, 1635) & 1.47 (PDF p.~1284) & Re-verify pooled standard deviation denominator \\
+CCS Weighting & \texttt{0.4 / 0.3 / 0.2 / 0.1} (p.~811) & \texttt{0.25 / 0.20 / 0.20 / 0.15 / 0.08 / 0.05 / 0.07} & Lock one canonical linear weighting vector \\
+Patent Posture & Claim notices (Aug.~21, 2026) & Royalty-free withdrawals (late Aug.~2026, pp.~1252--1256) & Reconcile legal standing before IP claims \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Table~\ref{tab:quarantine} lists the six 1-based PDF page ranges mapped in \path{sfc_byte_rigor_manifest.json} for the 2,302-page first build (261 excluded/quarantined pages total; 2,041 retained pages).
+
+\begin{table}[htbp]
+\centering
+\caption{Mapped Exclusion and Quarantine Ranges for First Build (\texttt{SFC-PhD-IEEE-reformatted.pdf})}
+\label{tab:quarantine}
+\small
+\setlength{\tabcolsep}{5pt}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}L{2.1cm} L{1.4cm} Y L{3.5cm}@{}}
+\toprule
+\textbf{PDF Pages} & \textbf{Count} & \textbf{Classification / Source} & \textbf{Pipeline Action} \\
+\midrule
+757--772 & 16 & Meta Global Candidate Privacy Statement (Ch.~XLIX) & Exclude from scholarly text \\
+814--832 & 19 & Sorrosyss lore essay~\cite{sorrosyss2017nexus} (Ch.~LV) & Exclude from scholarly text \\
+971--1015 & 45 & NIST IR 8613 ipd full text~\cite{nist_ir_8613_ipd} (Ch.~LXI) & Exclude; cite externally \\
+1118--1183 & 66 & \textit{IEEE Access} YOLO benchmark review~\cite{hua2025yolo} (Ch.~LXIV.B) & Exclude; cite externally \\
+1228--1233 & 6 & Google Research Study Consent Form (Ch.~LXVI.L--V) & Quarantine; no text extract \\
+1483--1591 & 109 & Explicit roleplay chat logs (Ch.~LXXXII.F--EM) & Exclude from scholarly text \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{Verified Regulatory and Bibliographic Context}
+\begin{itemize}
+  \item \textbf{Multi-Cloud Security Boundaries:} NIST IR 8613 ipd~\cite{nist_ir_8613_ipd} (Iorga \& Goren, published August 21, 2026; comment period closed October 5, 2026) documents security-significant differences across cloud-native services, heterogeneous logistics, and centralized logging/ATO boundaries. Client-side Chromium runtime diagnostics represent local telemetry, not evidence of cross-boundary neural backdoors.
+  \item \textbf{State AI Ownership Rules:} [location redacted] Act 927 of 2025 (HB~1876; Ark.\ Code \S~18-4-101; effective August 5, 2025)~\cite{ar_act_927_2025} assigns default AI-generated content ownership to the prompt provider (and trained model ownership where training data is lawfully acquired and rights are not transferred by contract), assigns qualifying employer-directed work to the employer, and does not override copyright/IP limits or written contracts.
+  \item \textbf{Training Data Transparency:} California AB~2013 (Cal.\ Civ.\ Code \S\S~3110--3111; posting duty operative January 1, 2026)~\cite{ca_ab_2013_2026} requires high-level training dataset summaries for GenAI systems released on or after January 1, 2022, not model weights or row-level prompt attribution. Federal constitutional litigation continues in \textit{X.AI LLC v.\ Bonta} (9th Cir.\ No.~26-1591)~\cite{xai_v_bonta_2026}, following denial of a preliminary injunction on March 4, 2026; oral argument was held November 18, 2026, with no decision located as of December 14, 2026 trackers.
+  \item \textbf{YOLO Benchmark Citation Update:} The \textit{IEEE Access} review by Hua et al.~\cite{hua2025yolo} is verified at vol.~13, pp.~123515--123545 (2025), DOI \path{10.1109/ACCESS.2025.3586673}. Earlier draft metadata listed only the starting page (123515).
+\end{itemize}
+
+\section{Verified v2 Fail-Closed Audit Run \& Compilation}
+In the primary workspace test suite, \path{sfc_pipeline_reformatter_v2.py} aborted with exit code~2 on a missing manifest and on unmapped \path{SFC.pdf}. On the 14-page first-build sample (\path{1-3,54,757-759,971-973,1238,1483-1485}), v2 quarantined all 9 excluded pages and processed 5 pages (7,426 UTF-8 bytes; 10 equation-like lines; 7 table-like lines; 1 figure-like line; 0 replacement/control characters). Notably, page~54 yielded an embedded table image showing ROC-AUC values of 0.80 and 0.84, demonstrating why text-only extraction cannot prove fidelity. A tiny-budget test (\texttt{--max-mb 0.001}) produced 10 shards with a maximum size of 1,048 bytes, verifying strict shard-budget enforcement.
+
+To rebuild this specification PDF from LaTeX and BibTeX:
+\begin{verbatim}
+pdflatex sfc_audit_spec_arxiv.tex && bibtex sfc_audit_spec_arxiv && \
+pdflatex sfc_audit_spec_arxiv.tex && pdflatex sfc_audit_spec_arxiv.tex
+\end{verbatim}
+
+\bibliographystyle{plain}
+\bibliography{sfc_references_verified}
+\end{document}

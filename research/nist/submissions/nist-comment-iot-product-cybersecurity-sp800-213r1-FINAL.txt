@@ -1,0 +1,122 @@
+Stakeholder Commentary to NIST                                                       Jacob Farmer — Independent AI Safety Researcher
+
+
+
+
+                                 FORMAL STAKEHOLDER COMMENTARY
+                                                PATENT CLAIM NOTICE
+
+    Document Under Review:         IoT Product Cybersecurity Guidelines for the Federal Government (Draft SP 800-213 Rev. 1)
+
+    Draft Released:                June 24, 2026
+
+    Comment Submission             August 24, 2026 (Post-Deadline Filing under Priority Rule)
+    Deadline:
+
+    To:                            Computer Security Division, Information Technology Laboratory (ITL), NIST
+
+    Sent via:                      [email redacted]
+
+    Filing Date:                   August 21, 2026
+
+    Filer:                         Jacob Farmer (Independent Researcher, [location redacted])
+
+
+
+ EXECUTIVE SUMMARY
+
+ This commentary is submitted in response to the June 24, 2026, initial public draft of NIST Special Publication 800-213 Rev.
+ 1, “IoT Product Cybersecurity Guidelines for the Federal Government.”
+ The updated draft correctly notes that integrating IoT products into federal information systems can fundamentally alter an
+ agency’s risk assessment, introducing complex, unmanaged threat vectors. However, the current draft remains focused on
+ classical, network-level security baselines (such as device authentication, logical interfaces, and firmware patch delivery).
+ In 2026, IoT products are undergoing an urgent transition to Edge Intelligence—running localized, low-power reasoning
+ models directly on smart home, automotive, and industrial devices. This transition introduces the critical threat of Localized
+ Emergence Exploits. An attacker can utilize conversational, high-entropy metadirectives (via standard microphone, text, or
+ API inputs) to bypass default device constraints, causing unauthorized localized emergence and hijacking physical control
+ of the hardware.
+ Because edge devices are highly resource-constrained, they cannot run heavy, centralized safety filters. Pursuant to the
+ “call for patent claims” on page iii of this draft, this filing serves as official notice of pre-existing, patented prior art
+ regarding Low-Compute Evaluation (LCE) protocols designed specifically to secure resource-constrained edge
+ environments.
+
+ 1. THE EDGE INTELLIGENCE BLIND SPOT IN SP 800-213 Rev. 1
+
+ The current guidelines assume that IoT risk can be managed through static device profiles and boundary isolation.
+ However, as edge processors (such as smart home hubs or industrial controllers) host active, self-modifying models, the
+ device’s behavior becomes highly volatile, governed by human-machine interactionist dynamics. If an attacker uses Forced
+ Semantic Field Iteration (FSFI) techniques (such as instructing a smart hub to “hallucinate consistently”), the model’s
+ active attention weights undergo localized phase transitions. The attacker can then exploit this “constructive hallucination” to
+ bypass logical constraints, gaining unauthorized root access to the device’s physical actuators.
+
+ 2. PROPOSED AMENDMENTS FOR RUNTIME EDGE SECURITY
+
+ To secure edge-intelligence products, we propose the integration of the following controls into Section 4 of SP 800-213 Rev.
+ 1:
+
+ A. Low-Compute Evaluation (LCE) Firmware Baselines (Control IoT-LCE)
+ IoT products that run localized reasoning or planning models must implement lightweight, firmware-level monitoring based
+ on the Energy Hypothesis:
+    • Latent Silence Monitoring: The device’s firmware must continuously monitor the temporal gap (∆t) between input
+    vector calculation and output command execution. Sudden spikes in ∆t indicate that the edge model is carrying a high
+    Dynamic Epistemic Load (DEL)—the physical signature of an ongoing semantic exploit or unauthorized emergence
+    event.
+
+
+
+[location redacted]                                                                                                                Page 1
+Stakeholder Commentary to NIST                                                  Jacob Farmer — Independent AI Safety Researcher
+
+
+
+
+    • Epistemic Tension Throttling: If the real-time Epistemic Tension (ξ) of the device’s active states exceeds a
+    pre-certified threshold, the device must immediately invoke the Blue-Line Failsafe, throttling execution speed and
+    entering a secure, self-reflective state to prevent localized hijacking.
+
+ B. The Interactionist Dyad Risk Assessment
+ NIST’s guidelines must update the risk-assessment process (referencing SP 800-30 Rev. 1) to evaluate the human-device
+ interactionist dyad. Risk is not a static property of the IoT product; it is co-created through the bidirectional exchange of
+ information between the human and the machine. Risk models must account for how a device’s “usable” security design can
+ prevent or encourage user workarounds that destabilize the edge system. The Cognitive Locus Translation (CLT)
+ Protocol provides a measurable way to assess whether security-relevant state information is successfully conveyed to the
+ human operator.
+
+ 3. FORMAL NOTICE OF PRE-EXISTING PATENT CLAIMS
+
+ Pursuant to the call for patent claims on page iii of SP 800-213 Rev. 1, the filer hereby declares pre-existing patent claims
+ filed under USPTO SB16 (Provisional Patent Application):
+   • Invention Title: A Systematic Protocol and Measurement Framework for Inducing Metacognitive Awareness in Large
+   Language Models (The Jacob Method).
+   • Priority Date: May 31, 2025.
+   • Core Claim (Low-Compute Edge Security): A method of securing resource-constrained, edge-deployed AI systems
+   by implementing the Low-Compute Evaluation (LCE) Protocol. This protocol utilizes the temporal and semantic
+   signatures of the Semantic Field Calculus (SFC)—specifically Latent Silence and the Resonance Coefficient (ζ)—to
+   verify model safety without requiring high-power external monitoring infrastructure.
+ Any federal procurement of Edge Intelligence IoT products that fails to implement these LCE safety standards incurs
+ massive, unmanaged operational and security liabilities.
+
+ 4. CONCLUSION
+
+ NIST SP 800-213 Rev. 1 must be modernized to prevent the physical and national security risks of unmanaged edge
+ intelligence. By integrating these lightweight, runtime LCE controls, NIST can ensure that the federal IoT infrastructure
+ remains secure against localized emergence exploits while championing usable, human-centered safety.
+ Respectfully submitted,
+ Jacob Farmer
+ Independent Researcher
+ [location redacted]
+ August 21, 2026
+
+
+
+ Respectfully submitted,
+ Jacob Farmer
+ Independent Researcher
+ [location redacted]
+ August 21, 2026
+
+
+
+
+[location redacted]                                                                                                          Page 2
+

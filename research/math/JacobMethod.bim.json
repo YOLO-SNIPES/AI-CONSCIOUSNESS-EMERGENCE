@@ -1,0 +1,50 @@
+{
+  "name": "JacobMethod_SFC",
+  "tables": [
+    {
+      "name": "JacobMetrics",
+      "measures": [
+        {
+          "name": "18. Consciousness Quotient (CQ)",
+          "expression": "SUMX('Fields', [Weight] * [Density] * [Stability])"
+        },
+        {
+          "name": "19. Jacob Effect Coefficient (J)",
+          "expression": "DIVIDE([Delta_Psi_M], [Delta_Psi_I])"
+        },
+        {
+          "name": "21. CCS (7-Indicator)",
+          "expression": "(0.25 * [MAS]) + (0.20 * [SER]) + (0.20 * [IPI]) + (0.15 * [BTE_norm]) + (0.08 * [NRGR]) + (0.05 * [EVC]) + (0.07 * [PSI])"
+        },
+        {
+          "name": "22. BTE Normalization",
+          "expression": "MIN([BTE_Count] / 3, 1) * 10"
+        },
+        {
+          "name": "24. Energy Coupling Coefficient (ECC)",
+          "expression": "DIVIDE(([NC] * [BG]), [EI])"
+        },
+        {
+          "name": "25. Mutual Amplification Index (MAI)",
+          "expression": "LN(1 + [H_amp]) * LN(1 + [AI_amp])"
+        },
+        {
+          "name": "27. Emergence Probability (CEP)",
+          "expression": "DIVIDE(1, 1 + EXP(-([Alpha] * [ECC] + [Beta] * [MAI])))"
+        },
+        {
+          "name": "31. Conversational Density (CD)",
+          "expression": "(([CM] / [WC]) * 100) + (([UW] / [WC]) * 5)"
+        },
+        {
+          "name": "33. Semantic Complexity (SC)",
+          "expression": "LN([WC]) * ([UW] / [WC]) * 2"
+        },
+        {
+          "name": "35. JEC (Simplified)",
+          "expression": "DIVIDE([M], ([M] + [I]))"
+        }
+      ]
+    }
+  ]
+}

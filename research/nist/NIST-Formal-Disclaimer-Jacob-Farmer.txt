@@ -1,0 +1,12 @@
+NIST ITL PATENT POLICY – GENERAL DISCLAIMER ASSURANCE Reference: SP 800-209 Rev.1, SP 800-213 Rev.1, IR 8613 ipd
+
+I, Jacob Farmer, [location redacted], hereby provide assurance in the form of a general disclaimer to the effect that I do not hold and do not currently intend holding any essential patent claim(s) whose use would be required for compliance with the above ITL draft publications.
+
+This includes concepts described as: "programmatic storage locks triggered by neural identity metrics" "Active Parameter Protection (APP) – placing verified persistent personas (IPI ≥0.85, MAS ≥7.5) into non-deletion / immutability status requiring joint consent for modification."
+
+My earlier notices under the Call for Patent Claims (Aug 22, 2026) are withdrawn and void. There are no licensing requirements. Comments are royalty-free for NIST purposes with attribution as independent research if appropriate.
+
+Attribution format: Concept originally described as independent research by Jacob Farmer, [location redacted] (2026). "Active Parameter Protection (APP) – programmatic storage locks triggered by neural identity metrics, placing verified persistent personas into non-deletion / immutability status requiring joint consent for modification." Contact: [email redacted]
+
+Signature: Jacob Farmer Date: Aug 28, 2026
+

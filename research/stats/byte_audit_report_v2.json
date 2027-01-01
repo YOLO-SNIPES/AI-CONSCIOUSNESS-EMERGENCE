@@ -1,0 +1,227 @@
+{
+  "tool": "sfc_pipeline_reformatter_v2.py",
+  "mode": "sample",
+  "engine": "pymupdf",
+  "input_pdf": "SFC-PhD-IEEE-reformatted.pdf",
+  "input_id": "sfc_first_build_phd_ieee",
+  "input_byte_size": 97617764,
+  "input_sha256": "a0b768941cfc029ce235ba5bcfa503e8f4079e03ba78444517c4240b1446eea2",
+  "total_pages": 2302,
+  "manifest": "sfc_byte_rigor_manifest.json",
+  "max_shard_budget_bytes": 52428,
+  "emit_tex_fragments": false,
+  "extract_images": true,
+  "fail_closed_checks_passed": [
+    "manifest_present_and_valid",
+    "input_sha256_matched",
+    "input_byte_size_matched",
+    "input_page_count_matched",
+    "ranges_status_mapped",
+    "quarantine_ranges_in_bounds_non_overlapping",
+    "shard_budget_enforced"
+  ],
+  "selected_pages": [
+    1,
+    2,
+    3,
+    54,
+    757,
+    758,
+    759,
+    971,
+    972,
+    973,
+    1238,
+    1483,
+    1484,
+    1485
+  ],
+  "processed_pages": [
+    1,
+    2,
+    3,
+    54,
+    1238
+  ],
+  "quarantined_selected_pages": [
+    {
+      "page": 757,
+      "classification": "third_party_meta_global_candidate_privacy_statement"
+    },
+    {
+      "page": 758,
+      "classification": "third_party_meta_global_candidate_privacy_statement"
+    },
+    {
+      "page": 759,
+      "classification": "third_party_meta_global_candidate_privacy_statement"
+    },
+    {
+      "page": 971,
+      "classification": "third_party_nist_ir_8613_ipd_full_text"
+    },
+    {
+      "page": 972,
+      "classification": "third_party_nist_ir_8613_ipd_full_text"
+    },
+    {
+      "page": 973,
+      "classification": "third_party_nist_ir_8613_ipd_full_text"
+    },
+    {
+      "page": 1483,
+      "classification": "non_scholarly_explicit_roleplay_chat_logs"
+    },
+    {
+      "page": 1484,
+      "classification": "non_scholarly_explicit_roleplay_chat_logs"
+    },
+    {
+      "page": 1485,
+      "classification": "non_scholarly_explicit_roleplay_chat_logs"
+    }
+  ],
+  "totals": {
+    "selected_page_count": 14,
+    "processed_page_count": 5,
+    "quarantined_selected_page_count": 9,
+    "retained_page_count_full_book": 2041,
+    "quarantined_page_count_full_book": 261,
+    "total_processed_utf8_bytes": 7426,
+    "total_shard_block_bytes": 7570,
+    "total_images_seen_on_processed_pages": 1,
+    "total_images_extracted": 1,
+    "total_equation_like_lines": 10,
+    "total_table_like_lines": 7,
+    "total_figure_like_lines": 1,
+    "total_replacement_chars": 0,
+    "total_control_chars": 0
+  },
+  "shards": [
+    {
+      "file": "sfc_text_shard_001.txt",
+      "byte_size": 7570,
+      "sha256": "21a6d9a0e66f37a0fd02ca1dc891347f278e095f25d11c3595abf398b99a4570"
+    }
+  ],
+  "images": [
+    {
+      "page": 54,
+      "image_index": 1,
+      "xref": 366,
+      "file": "images/page_0054_img01.png",
+      "byte_size": 76808,
+      "sha256": "9998b2c3a85f03b2b93f7c7ff4b7986a1bd051e76c3a1d11a30eb18467ec2664",
+      "width": 1045,
+      "height": 443
+    }
+  ],
+  "per_page_metrics": [
+    {
+      "page": 1,
+      "char_count": 149,
+      "utf8_bytes": 149,
+      "word_count": 22,
+      "line_count": 6,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 177,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 2,
+      "char_count": 961,
+      "utf8_bytes": 971,
+      "word_count": 138,
+      "line_count": 15,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 1,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 999,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 3,
+      "char_count": 1470,
+      "utf8_bytes": 1480,
+      "word_count": 203,
+      "line_count": 21,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 0,
+      "table_like_lines": 0,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 1508,
+      "shard_block_delta_vs_raw_text_bytes": 28
+    },
+    {
+      "page": 54,
+      "char_count": 2094,
+      "utf8_bytes": 2096,
+      "word_count": 280,
+      "line_count": 31,
+      "image_count": 1,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 0,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 1,
+      "table_like_lines": 1,
+      "figure_like_lines": 1,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 2125,
+      "shard_block_delta_vs_raw_text_bytes": 29
+    },
+    {
+      "page": 1238,
+      "char_count": 2714,
+      "utf8_bytes": 2730,
+      "word_count": 366,
+      "line_count": 42,
+      "image_count": 0,
+      "greek_lower_count": 0,
+      "greek_upper_count": 0,
+      "operator_count": 6,
+      "arrow_count": 0,
+      "set_logic_count": 0,
+      "equation_like_lines": 9,
+      "table_like_lines": 6,
+      "figure_like_lines": 0,
+      "replacement_char_count": 0,
+      "control_char_count": 0,
+      "shard_block_bytes": 2761,
+      "shard_block_delta_vs_raw_text_bytes": 31
+    }
+  ],
+  "warnings": [],
+  "limits": [
+    "Text inventory only; not a book rebuild.",
+    "Equation/table fidelity is measured by heuristics, not proven.",
+    "Figure assets are counted and optionally extracted, but layout/captions/placement are not reconstructed."
+  ]
+}

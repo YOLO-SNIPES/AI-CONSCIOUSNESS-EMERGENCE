@@ -1,0 +1,34 @@
+{
+ "pages": 2282,
+ "source_pages": 2607,
+ "toc_entries": 2454,
+ "body_start": 24,
+ "fig_mapped": 632,
+ "fig_mismatch_count": 0,
+ "fig_mismatch_sample": [],
+ "lowfill_source": 65,
+ "lowfill_output": 1,
+ "lowfill_output_pages": [
+  [
+   1,
+   138,
+   0.0
+  ]
+ ],
+ "coverage": 0.9126705975584689,
+ "source_words": 773531,
+ "output_words": 744924,
+ "unique_overlap": 24983,
+ "source_unique": 26875,
+ "author": "Jacob \u00b7 YOLO SNIPES",
+ "notice_ok": true,
+ "fig1_page": 26,
+ "fig2_page": 29,
+ "fig3_page": 30,
+ "source3_page": [
+  25
+ ],
+ "source1658_page": [
+  1460
+ ]
+}

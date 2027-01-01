@@ -1,0 +1,6 @@
+page,char_count,utf8_bytes,word_count,line_count,image_count,greek_lower_count,greek_upper_count,operator_count,arrow_count,set_logic_count,equation_like_lines,table_like_lines,figure_like_lines,replacement_char_count,control_char_count,shard_block_bytes,shard_block_delta_vs_raw_text_bytes
+1,149,149,22,6,0,0,0,0,0,0,0,0,0,0,0,177,28
+2,961,971,138,15,0,0,0,1,0,0,0,0,0,0,0,999,28
+3,1470,1480,203,21,0,0,0,0,0,0,0,0,0,0,0,1508,28
+54,2094,2096,280,31,1,0,0,0,0,0,1,1,1,0,0,2125,29
+1238,2714,2730,366,42,0,0,0,6,0,0,9,6,0,0,0,2761,31

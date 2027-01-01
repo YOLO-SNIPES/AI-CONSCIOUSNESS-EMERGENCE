@@ -1,0 +1,42 @@
+{
+ "symbols": {
+  "greek_lower": {
+   "source": 803,
+   "output": 186,
+   "ratio": 0.23163138231631383
+  },
+  "greek_upper": {
+   "source": 601,
+   "output": 139,
+   "ratio": 0.23128119800332778
+  },
+  "operators": {
+   "source": 1609,
+   "output": 105,
+   "ratio": 0.06525792417650715
+  },
+  "norms_bars": {
+   "source": 646,
+   "output": 270,
+   "ratio": 0.4179566563467492
+  },
+  "arrows": {
+   "source": 141,
+   "output": 0,
+   "ratio": 0.0
+  },
+  "set_logic": {
+   "source": 42,
+   "output": 0,
+   "ratio": 0.0
+  },
+  "sub_sup_unicode": {
+   "source": 19,
+   "output": 12,
+   "ratio": 0.631578947368421
+  }
+ },
+ "numeric_coverage": 0.07839005373511748,
+ "fig_mismatch": {},
+ "body": 29
+}
