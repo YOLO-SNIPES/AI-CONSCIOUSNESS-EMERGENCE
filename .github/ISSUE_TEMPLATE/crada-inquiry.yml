@@ -1,0 +1,44 @@
+name: CRADA / institutional agreement inquiry
+description: Federal lab or institution considering a CRADA or similar cooperative agreement
+title: "[CRADA] "
+labels: [institution]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Public-safe terms only. Do not post confidential substance, sensitive legal documents, credentials, or personal data; anything here is public. No confidential material is shared until a written agreement is signed. See portals/nda.md and portals/crada.md.
+  - type: textarea
+    id: institution
+    attributes:
+      label: Laboratory / institution and unit
+      description: Your role, and whether you write in an official capacity.
+    validations:
+      required: true
+  - type: textarea
+    id: contact
+    attributes:
+      label: Point of contact and technology transfer office
+      description: Named contact; no private personal data.
+    validations:
+      required: true
+  - type: textarea
+    id: project
+    attributes:
+      label: Cooperative project in general terms
+      description: Research area and what each side would contribute.
+    validations:
+      required: true
+  - type: textarea
+    id: process
+    attributes:
+      label: Your process and timeline
+      description: Required forms, review steps, conflict-of-interest or publication rules.
+    validations:
+      required: false
+  - type: textarea
+    id: attribution
+    attributes:
+      label: Attribution
+      description: How attribution to Jacob L. Farmer would be handled. See ATTRIBUTION.md.
+    validations:
+      required: false

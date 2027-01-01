@@ -28,3 +28,7 @@ Jacob L. Farmer is an independent researcher. Inquiries are read and triaged, su
 - [Research index](../RESEARCH.md)
 - [SFC entry point](../SFC.md)
 - [Citation](../CITATIONS.md)
+- [Attribution](../ATTRIBUTION.md)
+- [NDA Portal](nda.md)
+- [CRADA Portal](crada.md)
+- [Collaboration pathways](../COLLABORATION.md)

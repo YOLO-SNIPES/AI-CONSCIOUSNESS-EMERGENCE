@@ -32,7 +32,8 @@ Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved. Reading,
 linking, and brief quotation with attribution for review or scholarship are
 permitted; other use requires prior written permission. See
 [LICENSE](LICENSE), [NOTICE](NOTICE), [LEGAL.md](LEGAL.md),
-[PRIVACY.md](PRIVACY.md), and [CITATION.cff](CITATION.cff).
+[PRIVACY.md](PRIVACY.md), [CITATION.cff](CITATION.cff), and
+[ATTRIBUTION.md](ATTRIBUTION.md) for required credit lines and how to cite.
 
 Earlier versions of this repository carried a Creative Commons Attribution
 4.0 notice. That notice is superseded for the work as now published;
@@ -44,5 +45,8 @@ obtained.
 Researchers, developers, institutions and labs, reviewers, collaborators,
 press and media, legal/IP inquiries, and general contact each have a portal
 explaining what to include: **[Contact Portals](portals/README.md)** and
-**[CONTACT.md](CONTACT.md)**. All contact runs through GitHub Issues and
+**[CONTACT.md](CONTACT.md)**. Formal pathways — attribution and licensing,
+[CRADA](portals/crada.md) for federal labs, [NDA requests](portals/nda.md),
+and [collaboration agreements](COLLABORATION.md) — are linked from the
+portals. All contact runs through GitHub Issues and
 Discussions; no private email or location is published.

@@ -10,6 +10,10 @@ Research by **Jacob L. Farmer**. Choose the portal that fits you. Each portal ex
 - [Press & Media Portal](press-media.md) — For journalists, podcasters, documentary makers, and other media covering this research or its author.
 - [Legal & IP Portal](legal-ip.md) — For copyright, licensing, attribution, intellectual-property, takedown, and other legal inquiries concerning this repository.
 - [General Contact Portal](general.md) — For everyone else.
+- [CRADA Portal](crada.md) — For federal laboratories and institutions considering a Cooperative Research and Development Agreement.
+- [NDA Portal](nda.md) — For requesting a mutual non-disclosure agreement before any non-public material is shared.
+- [Attribution](../ATTRIBUTION.md) — Required credit lines and how to cite Jacob L. Farmer, SFC, the Jacob Method, and the energy hypothesis.
+- [Collaboration pathways](../COLLABORATION.md) — CRADA, NDA, sponsored research, collaboration/MOU, licensing, and evaluation pathways in plain language.
 
 ## How to reach Jacob L. Farmer
 

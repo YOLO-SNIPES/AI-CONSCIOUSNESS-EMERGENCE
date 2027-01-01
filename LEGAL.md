@@ -61,6 +61,23 @@ reviewed, and material will be corrected, redacted, or removed where
 warranted. Do not include sensitive personal data in a public issue;
 describe the file and type of concern instead.
 
+## Attribution
+
+Credit lines and citation form are stated in [ATTRIBUTION.md](ATTRIBUTION.md).
+Attribution to Jacob L. Farmer is required for permitted quotation and
+discussion, and attribution alone grants no other right.
+
+## CRADA, NDA, and collaboration agreements
+
+Formal engagement pathways are described in plain language in
+[COLLABORATION.md](COLLABORATION.md), the [CRADA Portal](portals/crada.md)
+for federal laboratories and institutions considering a Cooperative
+Research and Development Agreement, and the [NDA Portal](portals/nda.md)
+for non-disclosure agreement requests. No confidential material is shared
+until a written agreement covering it is signed, material in this public
+repository is not confidential, and no collaboration, license, or IP right
+exists until a written agreement is signed by both sides.
+
 ## No warranty
 
 Research is provided as-is for review. Claims are the author's and are

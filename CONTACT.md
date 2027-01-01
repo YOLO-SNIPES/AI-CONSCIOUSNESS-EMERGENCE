@@ -22,3 +22,7 @@ Jacob L. Farmer is an independent researcher. Inquiries are read and triaged, su
 - [Press & Media Portal](portals/press-media.md)
 - [Legal & IP Portal](portals/legal-ip.md)
 - [General Contact Portal](portals/general.md)
+- [CRADA Portal](portals/crada.md) — federal labs and institutions
+- [NDA Portal](portals/nda.md) — non-disclosure agreement requests
+- [Attribution](ATTRIBUTION.md) — credit lines and how to cite
+- [Collaboration pathways](COLLABORATION.md) — formal agreement options
