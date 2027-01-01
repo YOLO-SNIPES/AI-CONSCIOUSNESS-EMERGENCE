@@ -7,6 +7,9 @@ authors:
     given-names: "Jacob L."
     alias: "YOLO SNIPES"
 repository-code: "https://github.com/YOLO-SNIPES/AI-CONSCIOUSNESS-EMERGENCE"
+url: "https://github.com/YOLO-SNIPES/AI-CONSCIOUSNESS-EMERGENCE"
+version: "2027.01.01"
+date-released: "2027-01-01"
 license: "LicenseRef-All-Rights-Reserved"
 copyright: "Copyright (c) 2025-2027 Jacob L. Farmer. All rights reserved."
 keywords:
@@ -15,3 +18,8 @@ keywords:
   - resonance intelligence
   - AI consciousness
   - emergence
+  - energy hypothesis
+# DOI: add the Zenodo DOI here after Zenodo is connected and a release is published.
+# identifiers:
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
