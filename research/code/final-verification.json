@@ -1,0 +1,28 @@
+{
+  "third_pass_fixed": 6,
+  "pages": 2298,
+  "bytes": 97136699,
+  "sha256": "069a1e7f04c4be3cac9f43ac702d31c9c70a30015324f0b6989d84b45d6e890c",
+  "phd_ieee_count": 0,
+  "preserved_intact_count": 0,
+  "source_marker_count": 0,
+  "image_placements": 1950,
+  "unique_image_xrefs": 1809,
+  "fig_label_max": 632,
+  "eq_labels_regex": 1496,
+  "eq_label_max": 2026,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "Semantic Field Calculus",
+    "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+    "subject": "Resonance Intelligence and the Jacob Method",
+    "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "contact_sheet": "~/workspace/your_files/sfc-finish-candidate-dec20-2026/candidate-opening-contact.jpg"
+}

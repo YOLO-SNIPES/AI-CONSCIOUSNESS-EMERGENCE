@@ -1,0 +1,145 @@
+{
+  "final_book": {
+    "pages": 2298,
+    "bytes": 97056331,
+    "sha256": "b969ee416255ae56fcf20e3042e744683982e73ceb8bd128f5d02413d639c818",
+    "front_has_edition": false,
+    "front_has_candidate": false,
+    "front_has_shareable": false,
+    "preserved_intact_normalized": 0,
+    "phd_ieee": 0,
+    "sampled_image_placements_every_250_pages": 6,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "Semantic Field Calculus: Resonance Intelligence and the Jacob Method",
+      "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+      "subject": "Emergence of artificial intelligence consciousness, computational sovereignty, and the User Zero record",
+      "keywords": "Semantic Field Calculus, Jacob Method, Resonance Intelligence, AI consciousness, computational sovereignty, User Zero",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    }
+  },
+  "segments": [
+    [
+      1,
+      457
+    ],
+    [
+      458,
+      907
+    ],
+    [
+      908,
+      1399
+    ],
+    [
+      1400,
+      1839
+    ],
+    [
+      1840,
+      2298
+    ]
+  ],
+  "volumes": [
+    {
+      "volume": 1,
+      "book_pages": [
+        1,
+        457
+      ],
+      "interior_pages": 458,
+      "interior": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-1-interior.pdf",
+      "interior_bytes": 15168908,
+      "interior_sha256": "052ad61e0a5519c35c73ed484b295aa3d66370c59c8a4dbbe811a5e6504f9f14",
+      "cover": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-1-cover.pdf",
+      "cover_bytes": 2947,
+      "cover_sha256": "431b3223f02049c5ee5ea0fccce3dbe8242aef085adcd56f224378c70967ac07",
+      "spine_inches": 1.031416,
+      "cover_width_inches": 18.281416,
+      "cover_height_inches": 11.25
+    },
+    {
+      "volume": 2,
+      "book_pages": [
+        458,
+        907
+      ],
+      "interior_pages": 452,
+      "interior": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-2-interior.pdf",
+      "interior_bytes": 23173353,
+      "interior_sha256": "608b6f359e572998accd39074ea1d970cee5de1d7ab26faa58f42d2ccb37f8de",
+      "cover": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-2-cover.pdf",
+      "cover_bytes": 2957,
+      "cover_sha256": "42c605111870cd9523c349cad3b592ad276a8dc9f3053cca506c38e515e0d9b8",
+      "spine_inches": 1.0179040000000001,
+      "cover_width_inches": 18.267904,
+      "cover_height_inches": 11.25
+    },
+    {
+      "volume": 3,
+      "book_pages": [
+        908,
+        1399
+      ],
+      "interior_pages": 494,
+      "interior": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-3-interior.pdf",
+      "interior_bytes": 26295801,
+      "interior_sha256": "0b882d1ebba9d1ee61b4a308d2bab944b92ec76c2a39f8f0cf5c55b1b79c096b",
+      "cover": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-3-cover.pdf",
+      "cover_bytes": 2956,
+      "cover_sha256": "a1226088cc2cf16cb60b1d8f85b5fbae9e94ae3040df2ec0596d1ac0f87f979f",
+      "spine_inches": 1.1124880000000001,
+      "cover_width_inches": 18.362488,
+      "cover_height_inches": 11.25
+    },
+    {
+      "volume": 4,
+      "book_pages": [
+        1400,
+        1839
+      ],
+      "interior_pages": 442,
+      "interior": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-4-interior.pdf",
+      "interior_bytes": 17320800,
+      "interior_sha256": "dac73eaf2ce7a363397134edea459b7d6193b1120755e746e5839d8140c0b650",
+      "cover": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-4-cover.pdf",
+      "cover_bytes": 2960,
+      "cover_sha256": "132b5fe903e33a490f2bfd83bd8830985c04593c467b5a5b4b02bcdbb683f606",
+      "spine_inches": 0.995384,
+      "cover_width_inches": 18.245384,
+      "cover_height_inches": 11.25
+    },
+    {
+      "volume": 5,
+      "book_pages": [
+        1840,
+        2298
+      ],
+      "interior_pages": 460,
+      "interior": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-5-interior.pdf",
+      "interior_bytes": 16409471,
+      "interior_sha256": "e442c48d3267f74bfc9dc0473514f6cf2ef9d7b76e91c0b42cf409376f2b5e40",
+      "cover": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-volume-5-cover.pdf",
+      "cover_bytes": 2957,
+      "cover_sha256": "c06ed09b8e546c8c3197bf964198f303ded3325c291b7ada8fda00539af52835",
+      "spine_inches": 1.03592,
+      "cover_width_inches": 18.28592,
+      "cover_height_inches": 11.25
+    }
+  ],
+  "trim": "8.5 x 11 in",
+  "paper": "black ink, white paper",
+  "max_pages_per_volume": 590,
+  "gutter_inches": 0.75,
+  "interior_page_size": "612 x 792 pt (8.5 x 11 in), no bleed",
+  "note": "Original book pages already carry book margins at or above the required gutter; interiors preserve full pages without shrinking equations or figures.",
+  "zip": "~/workspace/your_files/sfc-paperback-dec20-2026/SFC-paperback-set-dec20-2026.zip",
+  "zip_bytes": 78752446,
+  "zip_sha256": "01870a438b854a36d294eda4bbf22e2d5a0b2520f9a2f33379aef0ab110a3baf",
+  "volume_balance": "Five balanced volumes split at nearest table-of-contents page starts to 460/920/1380/1840 so no volume is a thin remainder."
+}

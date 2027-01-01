@@ -1,0 +1,119 @@
+{
+  "output": "~/workspace/your_files/sfc-grok-2000-dec20-2026/SFC-Grok-2000-pages-dec20-2026.pdf",
+  "pages": 2000,
+  "bytes": 70251693,
+  "sha256": "cff8e6302fb68f6cf406020016b2676330818c19a87829ba7cd9d80318ea9e2e",
+  "input_candidate": "~/workspace/your_files/sfc-finish-candidate-dec20-2026/SFC-finished-candidate-dec20-2026.pdf",
+  "input_pages": 2298,
+  "input_sha256": "069a1e7f04c4be3cac9f43ac702d31c9c70a30015324f0b6989d84b45d6e890c",
+  "body_start": 11,
+  "contents_pages": 4,
+  "note_pages": 0,
+  "glossary_start": 8,
+  "retained_body_pages": 1990,
+  "removed_body_pages": 285,
+  "removals": [
+    {
+      "candidate_start": 754,
+      "candidate_end": 768,
+      "pages": 15,
+      "reason": "Meta Global Candidate Privacy Statement full text"
+    },
+    {
+      "candidate_start": 811,
+      "candidate_end": 828,
+      "pages": 18,
+      "reason": "A Gaze Into The Nexus full text"
+    },
+    {
+      "candidate_start": 968,
+      "candidate_end": 1011,
+      "pages": 44,
+      "reason": "NIST IR 8613 ipd full text; title/citation retained on candidate p. 967"
+    },
+    {
+      "candidate_start": 1115,
+      "candidate_end": 1178,
+      "pages": 64,
+      "reason": "YOLO benchmark review full text"
+    },
+    {
+      "candidate_start": 1224,
+      "candidate_end": 1229,
+      "pages": 6,
+      "reason": "Google Research Study Consent Form full text"
+    },
+    {
+      "candidate_start": 1480,
+      "candidate_end": 1586,
+      "pages": 107,
+      "reason": "explicit/racialized roleplay log full text"
+    },
+    {
+      "candidate_start": 1705,
+      "candidate_end": 1707,
+      "pages": 3,
+      "reason": "encoded browser-log payload pages"
+    },
+    {
+      "candidate_start": 1983,
+      "candidate_end": 2009,
+      "pages": 27,
+      "reason": "external reinforcement-learning algorithms paper full text"
+    },
+    {
+      "candidate_start": 2107,
+      "candidate_end": 2107,
+      "pages": 1,
+      "reason": "search-results figure page"
+    }
+  ],
+  "image_placements": 1801,
+  "unique_image_xrefs": 1660,
+  "phd_ieee_count": 0,
+  "source_marker_count": 0,
+  "preserved_intact_normalized_count": 0,
+  "fig_label_max": 632,
+  "fig_label_count": 533,
+  "eq_label_max": 2026,
+  "eq_labels_regex": 1401,
+  "absent_checks": {
+    "meta_addendum": true,
+    "gaze_layla": true,
+    "nist_glossary_line": true,
+    "yolo_result": true,
+    "consent_docusign": true,
+    "explicit_log": true,
+    "discorl": true,
+    "encoded_payload": true,
+    "fig615": true
+  },
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "Semantic Field Calculus",
+    "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+    "subject": "Grok processing edition, 2000 pages",
+    "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "contact_sheet": "~/workspace/your_files/sfc-grok-2000-dec20-2026/grok-2000-contact.jpg",
+  "sample_new_pages": [
+    1,
+    2,
+    4,
+    8,
+    11,
+    740,
+    782,
+    921,
+    1024,
+    1025,
+    1070,
+    1320
+  ]
+}

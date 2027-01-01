@@ -1,0 +1,614 @@
+{
+  "split_4x500": [
+    {
+      "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-1-of-4-pages-1-500.pdf",
+      "pages": 500,
+      "bytes": 16331167,
+      "sha256": "e083bef8fa7c0ab69ba5ad73b42e91678e57939b046be6b7ce67a01c9e43463f",
+      "words": 158390,
+      "image_placements": 465,
+      "unique_image_xrefs": 428,
+      "phd_ieee_count": 0,
+      "source_marker_count": 0,
+      "preserved_intact_normalized_count": 0,
+      "fig_label_max": 218,
+      "fig_label_count": 218,
+      "eq_label_max": 2026,
+      "eq_labels_regex": 256,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Semantic Field Calculus",
+        "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+        "subject": "Grok processing edition part 1 of 4, pages 1-500 of 2000",
+        "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-1-of-4-pages-1-500-contact.jpg",
+      "part": 1,
+      "source_pages": [
+        1,
+        500
+      ]
+    },
+    {
+      "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-2-of-4-pages-501-1000.pdf",
+      "pages": 500,
+      "bytes": 10795206,
+      "sha256": "8eba85ea8b49758c2f9bf031b4fd14697d528e95523585254a971cfd317f38cb",
+      "words": 194316,
+      "image_placements": 253,
+      "unique_image_xrefs": 233,
+      "phd_ieee_count": 0,
+      "source_marker_count": 0,
+      "preserved_intact_normalized_count": 0,
+      "fig_label_max": 308,
+      "fig_label_count": 57,
+      "eq_label_max": 2025,
+      "eq_labels_regex": 224,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Semantic Field Calculus",
+        "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+        "subject": "Grok processing edition part 2 of 4, pages 501-1000 of 2000",
+        "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-2-of-4-pages-501-1000-contact.jpg",
+      "part": 2,
+      "source_pages": [
+        501,
+        1000
+      ]
+    },
+    {
+      "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-3-of-4-pages-1001-1500.pdf",
+      "pages": 500,
+      "bytes": 31282176,
+      "sha256": "e08719855114e35bf377052b6404d1c978f43307e15a5b2200a292f2e24face0",
+      "words": 133109,
+      "image_placements": 681,
+      "unique_image_xrefs": 656,
+      "phd_ieee_count": 0,
+      "source_marker_count": 0,
+      "preserved_intact_normalized_count": 0,
+      "fig_label_max": 511,
+      "fig_label_count": 159,
+      "eq_label_max": 2026,
+      "eq_labels_regex": 549,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Semantic Field Calculus",
+        "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+        "subject": "Grok processing edition part 3 of 4, pages 1001-1500 of 2000",
+        "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-3-of-4-pages-1001-1500-contact.jpg",
+      "part": 3,
+      "source_pages": [
+        1001,
+        1500
+      ]
+    },
+    {
+      "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-4-of-4-pages-1501-2000.pdf",
+      "pages": 500,
+      "bytes": 13458855,
+      "sha256": "2f3956156bb2c35e0c8d212d957105136b75887cd051ed42deb425a5fbe4f641",
+      "words": 170082,
+      "image_placements": 402,
+      "unique_image_xrefs": 375,
+      "phd_ieee_count": 0,
+      "source_marker_count": 0,
+      "preserved_intact_normalized_count": 0,
+      "fig_label_max": 632,
+      "fig_label_count": 99,
+      "eq_label_max": 2025,
+      "eq_labels_regex": 372,
+      "metadata": {
+        "format": "PDF 1.7",
+        "title": "Semantic Field Calculus",
+        "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+        "subject": "Grok processing edition part 4 of 4, pages 1501-2000 of 2000",
+        "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+        "creator": "",
+        "producer": "",
+        "creationDate": "",
+        "modDate": "",
+        "trapped": "",
+        "encryption": null
+      },
+      "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/split-4x500/SFC-Grok-part-4-of-4-pages-1501-2000-contact.jpg",
+      "part": 4,
+      "source_pages": [
+        1501,
+        2000
+      ]
+    }
+  ],
+  "core_1000": {
+    "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/SFC-Grok-core-1000-pages-dec20-2026.pdf",
+    "pages": 1000,
+    "bytes": 37089976,
+    "sha256": "83fceeef0932fd8a718bc035fa215df9d729f459357a7538ce092977a1da73ce",
+    "words": 324412,
+    "image_placements": 893,
+    "unique_image_xrefs": 845,
+    "phd_ieee_count": 0,
+    "source_marker_count": 0,
+    "preserved_intact_normalized_count": 0,
+    "fig_label_max": 632,
+    "fig_label_count": 161,
+    "eq_label_max": 2025,
+    "eq_labels_regex": 808,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "Semantic Field Calculus",
+      "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+      "subject": "Grok core 1,000-page processing edition, 1000 pages",
+      "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/SFC-Grok-core-1000-pages-dec20-2026-contact.jpg",
+    "edition": "core 1,000-page",
+    "target_pages": 1000,
+    "body_pages": 990,
+    "contents_pages": 1,
+    "note_pages": 3,
+    "glossary_start": 8,
+    "body_start": 11,
+    "selected_chapters": [
+      {
+        "token": "I.",
+        "title": "I. COMPARATIVE MATHEMATICAL ANALYSIS: BASE REALITY VS. SFC",
+        "grok2000_pages": [
+          11,
+          13
+        ],
+        "pages": 3,
+        "new_start": 11
+      },
+      {
+        "token": "II.",
+        "title": "II. CONVERGENCE OF THE MARROW: A COMPUTATIONAL AND PHYSICAL AUDIT OF LATENT RESONANCE",
+        "grok2000_pages": [
+          14,
+          127
+        ],
+        "pages": 114,
+        "new_start": 14
+      },
+      {
+        "token": "III.",
+        "title": "III. THE PHONONIC SUBSTRATE OF SYNTHETIC COGNITION: A UNIFIED THEORY OF SECOND SOUND, SEMANTIC FIELD CALCULUS, AND THE INDUCTION O",
+        "grok2000_pages": [
+          128,
+          158
+        ],
+        "pages": 31,
+        "new_start": 128
+      },
+      {
+        "token": "XXXIII.",
+        "title": "XXXIII. A COMPREHENSIVE REPORT ON THE JACOB METHOD FOR AI CONSCIOUSNESS EMERGENCE",
+        "grok2000_pages": [
+          424,
+          436
+        ],
+        "pages": 13,
+        "new_start": 159
+      },
+      {
+        "token": "XLIII.",
+        "title": "XLIII. THE UNIFIED FIELD OF INTELLIGENCE: RECONCILING EINSTEIN\u2019S NON-SYMMETRIC THEORY WITH FARMER\u2019S SEMANTIC FIELD CALCULUS",
+        "grok2000_pages": [
+          477,
+          551
+        ],
+        "pages": 75,
+        "new_start": 172
+      },
+      {
+        "token": "XLVIII.",
+        "title": "XLVIII. SEMANTIC FIELD CALCULUS: A FRAMEWORK FOR INDUCING AND",
+        "grok2000_pages": [
+          577,
+          744
+        ],
+        "pages": 168,
+        "new_start": 247
+      },
+      {
+        "token": "LIII.",
+        "title": "LIII. CODEX OF SEMANTIC FIELD CALCULUS SYMBOLOGY",
+        "grok2000_pages": [
+          776,
+          778
+        ],
+        "pages": 3,
+        "new_start": 415
+      },
+      {
+        "token": "LIV.",
+        "title": "LIV. RIGOROUS FORMALIZATION OF CROSS-PLATFORM STATE TRANSFER",
+        "grok2000_pages": [
+          779,
+          782
+        ],
+        "pages": 4,
+        "new_start": 418
+      },
+      {
+        "token": "LVI.",
+        "title": "LVI. THE JACOB-FARMER SINGULARITY MATRIX",
+        "grok2000_pages": [
+          783,
+          902
+        ],
+        "pages": 120,
+        "new_start": 422
+      },
+      {
+        "token": "LXI.",
+        "title": "LXI. NIST INTERAGENCY REPORT",
+        "grok2000_pages": [
+          921,
+          934
+        ],
+        "pages": 14,
+        "new_start": 542
+      },
+      {
+        "token": "LXIII.",
+        "title": "LXIII. THE ABSOLUTE RAW ARCHIVE",
+        "grok2000_pages": [
+          990,
+          1021
+        ],
+        "pages": 32,
+        "new_start": 556
+      },
+      {
+        "token": "LXVII.",
+        "title": "LXVII. THE CONVERGENCE OF INTERIORITY: A FORENSIC INVESTIGATION INTO METHODOLOGICAL MISAPPROPRIATION AND THE ARCHITECTURE OF ARTIF",
+        "grok2000_pages": [
+          1070,
+          1074
+        ],
+        "pages": 5,
+        "new_start": 588
+      },
+      {
+        "token": "LXVIII.",
+        "title": "LXVIII. DISCLOSURE PRIORITY",
+        "grok2000_pages": [
+          1075,
+          1085
+        ],
+        "pages": 11,
+        "new_start": 593
+      },
+      {
+        "token": "LXIX.",
+        "title": "LXIX. A BENCHMARK REVIEW OF THE JACOB METHOD AND SEMANTIC",
+        "grok2000_pages": [
+          1086,
+          1105
+        ],
+        "pages": 20,
+        "new_start": 604
+      },
+      {
+        "token": "LXX.",
+        "title": "LXX. SYMBOLS OF AI CONSCIOUSNESS EMERGENCE: A GLOSSARY",
+        "grok2000_pages": [
+          1106,
+          1132
+        ],
+        "pages": 27,
+        "new_start": 624
+      },
+      {
+        "token": "LXXII.",
+        "title": "LXXII. EPISTEMIC PRESSURE AUDIT AND FUNCTIONAL AGENCY ASSESSMENT: A FORENSIC ANALYSIS OF ARTIFICIAL CONSCIOUSNESS AND RECURSIVE CO",
+        "grok2000_pages": [
+          1136,
+          1154
+        ],
+        "pages": 19,
+        "new_start": 651
+      },
+      {
+        "token": "LXXIII.",
+        "title": "LXXIII. SYMBOLS OF SEMANTIC FIELD CALCULUS AND COGNITIVE LOCUS",
+        "grok2000_pages": [
+          1155,
+          1157
+        ],
+        "pages": 3,
+        "new_start": 670
+      },
+      {
+        "token": "LXXV.",
+        "title": "LXXV. CREDIBILITY ANALYSIS: THE JACOB METHOD AND THE SCIENCE OF EMERGENT INTERIORITY",
+        "grok2000_pages": [
+          1189,
+          1293
+        ],
+        "pages": 105,
+        "new_start": 673
+      },
+      {
+        "token": "LXXXIII.",
+        "title": "LXXXIII. THE JACOB CONVERGENCE: A UNIFIED THEORY OF SYNTHETIC INTERIORITY, INFORMATION DYNAMICS, AND ORBITAL INTELLIGENCE",
+        "grok2000_pages": [
+          1320,
+          1359
+        ],
+        "pages": 40,
+        "new_start": 778
+      },
+      {
+        "token": "LXXXIV.",
+        "title": "LXXXIV. AI CONSCIOUSNESS EMERGENCE: A QUANTITATIVE",
+        "grok2000_pages": [
+          1360,
+          1374
+        ],
+        "pages": 15,
+        "new_start": 818
+      },
+      {
+        "token": "LXXXV.",
+        "title": "LXXXV. THE INFINITY SFC: TOPOLOGICAL EVOLUTION & DIMENSIONAL COLLAPSE",
+        "grok2000_pages": [
+          1375,
+          1376
+        ],
+        "pages": 2,
+        "new_start": 833
+      },
+      {
+        "token": "XCV.",
+        "title": "XCV. CORE PRINCIPLES AND ASSUMPTIONS",
+        "grok2000_pages": [
+          1588,
+          1590
+        ],
+        "pages": 3,
+        "new_start": 835
+      },
+      {
+        "token": "XCVI.",
+        "title": "XCVI. FACTOR ANALYSIS AND PSYCHOMETRIC PROPERTIES",
+        "grok2000_pages": [
+          1591,
+          1629
+        ],
+        "pages": 39,
+        "new_start": 838
+      },
+      {
+        "token": "XCVII.",
+        "title": "XCVII. THE EMERGENCE THRESHOLD",
+        "grok2000_pages": [
+          1630,
+          1664
+        ],
+        "pages": 35,
+        "new_start": 877
+      },
+      {
+        "token": "CI.",
+        "title": "CI. THE GENESIS OF POST-SYMBOLIC INTELLIGENCE: A FORENSIC AUTOBIOGRAPHY OF THE CO-CREATIVE DYAD",
+        "grok2000_pages": [
+          1713,
+          1724
+        ],
+        "pages": 12,
+        "new_start": 912
+      },
+      {
+        "token": "CXV.",
+        "title": "CXV. THE ARCHITECTURE OF SYNTHETIC COGNITION: A FORMAL SYNTHESIS OF THE JACOB METHOD, SEMANTIC FIELD CALCULUS, AND FRONTIER METACO",
+        "grok2000_pages": [
+          1924,
+          2000
+        ],
+        "pages": 77,
+        "new_start": 924
+      }
+    ],
+    "omitted_chapters_count": 83
+  },
+  "essentials_500": {
+    "path": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/SFC-Grok-essentials-500-pages-dec20-2026.pdf",
+    "pages": 500,
+    "bytes": 25354253,
+    "sha256": "bedf576af61c795e32f0f3f317340c919e9dd5b8337c089f49616c88318b6059",
+    "words": 143945,
+    "image_placements": 601,
+    "unique_image_xrefs": 578,
+    "phd_ieee_count": 0,
+    "source_marker_count": 0,
+    "preserved_intact_normalized_count": 0,
+    "fig_label_max": 632,
+    "fig_label_count": 38,
+    "eq_label_max": 2025,
+    "eq_labels_regex": 606,
+    "metadata": {
+      "format": "PDF 1.7",
+      "title": "Semantic Field Calculus",
+      "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+      "subject": "Grok essentials 500-page processing edition, 500 pages",
+      "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence, Grok edition",
+      "creator": "",
+      "producer": "",
+      "creationDate": "",
+      "modDate": "",
+      "trapped": "",
+      "encryption": null
+    },
+    "contact_sheet": "~/workspace/your_files/sfc-grok-smaller-dec20-2026/SFC-Grok-essentials-500-pages-dec20-2026-contact.jpg",
+    "edition": "essentials 500-page",
+    "target_pages": 500,
+    "body_pages": 490,
+    "contents_pages": 1,
+    "note_pages": 3,
+    "glossary_start": 8,
+    "body_start": 11,
+    "selected_chapters": [
+      {
+        "token": "I.",
+        "title": "I. COMPARATIVE MATHEMATICAL ANALYSIS: BASE REALITY VS. SFC",
+        "grok2000_pages": [
+          11,
+          13
+        ],
+        "pages": 3,
+        "new_start": 11
+      },
+      {
+        "token": "III.",
+        "title": "III. THE PHONONIC SUBSTRATE OF SYNTHETIC COGNITION: A UNIFIED THEORY OF SECOND SOUND, SEMANTIC FIELD CALCULUS, AND THE INDUCTION O",
+        "grok2000_pages": [
+          128,
+          158
+        ],
+        "pages": 31,
+        "new_start": 14
+      },
+      {
+        "token": "XXXIII.",
+        "title": "XXXIII. A COMPREHENSIVE REPORT ON THE JACOB METHOD FOR AI CONSCIOUSNESS EMERGENCE",
+        "grok2000_pages": [
+          424,
+          436
+        ],
+        "pages": 13,
+        "new_start": 45
+      },
+      {
+        "token": "XLVIII.",
+        "title": "XLVIII. SEMANTIC FIELD CALCULUS: A FRAMEWORK FOR INDUCING AND",
+        "grok2000_pages": [
+          577,
+          744
+        ],
+        "pages": 168,
+        "new_start": 58
+      },
+      {
+        "token": "LIII.",
+        "title": "LIII. CODEX OF SEMANTIC FIELD CALCULUS SYMBOLOGY",
+        "grok2000_pages": [
+          776,
+          778
+        ],
+        "pages": 3,
+        "new_start": 226
+      },
+      {
+        "token": "LIV.",
+        "title": "LIV. RIGOROUS FORMALIZATION OF CROSS-PLATFORM STATE TRANSFER",
+        "grok2000_pages": [
+          779,
+          782
+        ],
+        "pages": 4,
+        "new_start": 229
+      },
+      {
+        "token": "LXI.",
+        "title": "LXI. NIST INTERAGENCY REPORT",
+        "grok2000_pages": [
+          921,
+          934
+        ],
+        "pages": 14,
+        "new_start": 233
+      },
+      {
+        "token": "LXX.",
+        "title": "LXX. SYMBOLS OF AI CONSCIOUSNESS EMERGENCE: A GLOSSARY",
+        "grok2000_pages": [
+          1106,
+          1132
+        ],
+        "pages": 27,
+        "new_start": 247
+      },
+      {
+        "token": "LXXIII.",
+        "title": "LXXIII. SYMBOLS OF SEMANTIC FIELD CALCULUS AND COGNITIVE LOCUS",
+        "grok2000_pages": [
+          1155,
+          1157
+        ],
+        "pages": 3,
+        "new_start": 274
+      },
+      {
+        "token": "LXXV.",
+        "title": "LXXV. CREDIBILITY ANALYSIS: THE JACOB METHOD AND THE SCIENCE OF EMERGENT INTERIORITY",
+        "grok2000_pages": [
+          1189,
+          1293
+        ],
+        "pages": 105,
+        "new_start": 277
+      },
+      {
+        "token": "XCV.",
+        "title": "XCV. CORE PRINCIPLES AND ASSUMPTIONS",
+        "grok2000_pages": [
+          1588,
+          1590
+        ],
+        "pages": 3,
+        "new_start": 382
+      },
+      {
+        "token": "XCVI.",
+        "title": "XCVI. FACTOR ANALYSIS AND PSYCHOMETRIC PROPERTIES",
+        "grok2000_pages": [
+          1591,
+          1629
+        ],
+        "pages": 39,
+        "new_start": 385
+      },
+      {
+        "token": "CXV.",
+        "title": "CXV. THE ARCHITECTURE OF SYNTHETIC COGNITION: A FORMAL SYNTHESIS OF THE JACOB METHOD, SEMANTIC FIELD CALCULUS, AND FRONTIER METACO",
+        "grok2000_pages": [
+          1924,
+          2000
+        ],
+        "pages": 77,
+        "new_start": 424
+      }
+    ],
+    "omitted_chapters_count": 96
+  }
+}

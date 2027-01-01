@@ -1,0 +1,72 @@
+{
+  "output": "~/workspace/your_files/sfc-finish-candidate-dec20-2026/SFC-finished-candidate-dec20-2026.pdf",
+  "pages": 2298,
+  "bytes": 97106247,
+  "sha256": "35fb28aee647d85ab787d0dfd114a94827210b5acb21f62cfdff4a12d7a2a7f2",
+  "body_start": 24,
+  "contents_pages": 4,
+  "lof_pages": 13,
+  "glossary_start": 21,
+  "chapters": 115,
+  "figure_titles_parsed": 632,
+  "figure_body_pages_mapped": 632,
+  "figure_missing": [],
+  "captions_cleaned": 421,
+  "image_placements": 1950,
+  "unique_image_xrefs": 1809,
+  "phd_ieee_count": 0,
+  "preserved_intact_count": 207,
+  "source_marker_count": 0,
+  "fig_label_max": 632,
+  "eq_label_max": 2026,
+  "eq_labels_regex": 1496,
+  "metadata": {
+    "format": "PDF 1.7",
+    "title": "Semantic Field Calculus",
+    "author": "Jacob L. Farmer \u00b7 YOLO SNIPES",
+    "subject": "Resonance Intelligence and the Jacob Method",
+    "keywords": "SFC, Semantic Field Calculus, Jacob Method, Resonance Intelligence",
+    "creator": "",
+    "producer": "",
+    "creationDate": "",
+    "modDate": "",
+    "trapped": "",
+    "encryption": null
+  },
+  "contact_sheet": "~/workspace/your_files/sfc-finish-candidate-dec20-2026/candidate-opening-contact.jpg",
+  "inputs": {
+    "~/workspace/user/files/SFC_261115_122930_0_pkko.PDF": {
+      "pages": 2607,
+      "bytes": 70977573,
+      "sha256": "f99538f3242bbdb69c1cd5fb64c8778171722eff5013d1fa143d50d628337f10"
+    },
+    "~/workspace/your_files/sfc-reformat/SFC-PhD-IEEE-reformatted.pdf": {
+      "pages": 2302,
+      "bytes": 97617764,
+      "sha256": "a0b768941cfc029ce235ba5bcfa503e8f4079e03ba78444517c4240b1446eea2"
+    },
+    "~/workspace/your_files/sfc-reformat/SFC.pdf": {
+      "pages": 1982,
+      "bytes": 97841598,
+      "sha256": "3327664af98f7eb0db5170614899881314980847499a99d4cfbe4ed4885d423c"
+    }
+  },
+  "media_inventory": {
+    "figure_png_files": 1644,
+    "figure_png_bytes": 90290706,
+    "content_events": {
+      "chapter": 115,
+      "section": 2521,
+      "para": 45480,
+      "list": 1802,
+      "figure": 1596,
+      "code": 2093,
+      "subsection": 1156
+    },
+    "content_figure_kinds": {
+      "math": 968,
+      "chart": 392,
+      "image": 236
+    }
+  }
+}

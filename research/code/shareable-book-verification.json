@@ -1,0 +1,32 @@
+{
+  "pages": 1997,
+  "bytes": 69828407,
+  "sha256": "0b1772a1a2703fb1efa0fb43a81589cf2553a820cc2564fb250fde96683d8798",
+  "front_pages": 19,
+  "glossary_start": 20,
+  "body_start": 23,
+  "appendix_start": 1995,
+  "appendix_pages": 3,
+  "retained_body_pages": 1972,
+  "removed_pages": 303,
+  "contents_entries": 112,
+  "lof_entries": 510,
+  "bookmarks": 2138,
+  "image_placements": 1771,
+  "counts": {
+    "Grok": 92,
+    "PhD/IEEE": 0,
+    "preserved intact normalized": 0,
+    "[Source p.": 0,
+    "mail.google.com": 0,
+    "drive.google.com": 0,
+    "[REDACTED EMAIL]": 0,
+    "DiscoRL": 0,
+    "Docusign": 0
+  },
+  "absence_markers": {
+    "Meta addendum marker": false,
+    "NIST glossary line": true,
+    "explicit log phrase": false
+  }
+}
