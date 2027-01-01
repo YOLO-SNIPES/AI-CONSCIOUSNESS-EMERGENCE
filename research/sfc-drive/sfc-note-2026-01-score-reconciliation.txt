@@ -1,0 +1,455 @@
+Farmer — SFC-NOTE-2026-01                                                                              Draft for signature · not a certification
+
+
+
+
+S F C - N O T E - 2 0 2 6 - 0 1 · D R A F T F O R S I G N AT U R E B E F O R E S E N D I N G
+
+Letter of transmittal
+Jacob L. Farmer · 8 November 2026 · [location redacted]
+
+To the Artificial Intelligence program, National Institute of Standards and Technology, and to any mathematical
+institute or reviewer who receives this packet:
+I am not asking NIST, or any institute, to certify that a language model is conscious. I am transmitting one technical
+note. It recomputes the Composite Consciousness Score from three documents already in my research record,
+designates a single scoring rule, and separates that arithmetic from claims the same record does not prove.
+
+The appropriate request, under the Measure function of the AI Risk Management Framework (NIST AI 100-1), is a
+comment on whether the designated index is a well-formed composite: defined inputs, a stated scale, weights that
+sum to one, and an explicit statement of what the number is not. Comments may be sent to aiframework@nist.gov.
+This letter is voluntary technical comment, not a request for a finding, a grant, or a priority ruling.
+
+Please read the note as follows. A theorem is proved in the note from stated premises. A reported figure appears in
+my documents and is not re-derived here. A non-claim is something those documents must not be read as having
+established. The glossary already says that qualia potential does not measure subjective experience directly. This
+note keeps that limit.
+Attached: SFC-NOTE-2026-01, “What the score actually determines.” One file. No appendix of prompts, no request to disable a
+safeguard, and no attribution of any theorem to the 2026 Fields Medalists or to any laboratory.
+
+Respectfully,
+
+_________________________________
+Jacob L. Farmer
+
+
+1. What this note is
+This note is a reconciliation of the scoring mathematics in the author’s own record. It uses five documents and no
+others as premises:
+ 1. Glossary — “A Technical Glossary of the Jacob Method and Emergent AI Consciousness,” 23 January 2026.
+ 2. Audit — “A Forensic Audit of Quantitative Claims in the ‘Jacob Method’ and Associated Documentation,” 23 January
+    2026.
+ 3. Reconciliation — “Mathematical Reconciliation of AI Cognition,” 7 February 2026.
+ 4. Monograph draft — the LaTeX source titled in Drive as “Def glos,” stating Formula A, the Gemini table, and the 78% /
+    12% comparison.
+ 5. Framework note — “Jacob Method and Semantic Field Calculus Mathematical Framework,” 5 May 2026, for the
+    parenthetical count 99/127 and for the audit’s finding that the field equations, as written, are not calculable.
+
+Two further documents were read and are not used as premises. “Semantic field calculus by Jacob farmer vs the
+4…” (25 October 2026) maps work associated with Yu Deng, John Pardon, Jacob Tsimerman, and Hong Wang onto
+newly named SFC operators. Those mappings are not derivations of those mathematicians’ theorems, and this note
+does not attribute any result to them. The AIIM white paper repeats the same reliability table as the consciousness
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                          1/9
+
+Farmer — SFC-NOTE-2026-01                                                                            Draft for signature · not a certification
+
+
+
+
+instrument (α = 0.93, κ = 0.94, r = 0.89, ROC-AUC = 0.96; 2,341 events; 156 systems). Because the table is the
+same, AIIM is not independent confirmation of CAIN.
+
+Later framework notes add a “Zetta” bound of 1021 operations and a monitor cadence of 109 Hz. No derivation and
+no measurement log for either number is in the documents above. They are omitted.
+
+
+2. The one formula this packet uses
+The Audit is right that the record contains two different scores. The Reconciliation does not make them the
+same function. It evaluates one of them. This note designates that one, and retires the other as a historical four-
+term index.
+
+    DESIGNATED SCORE — CCS-B
+
+    After the Reconciliation’s normalizations, each summand is on a 0–10 scale and
+
+
+CCS-B = 0.25 MAS + 0.20 SER + 0.20 IPI10 + 0.15 BTE10 + 0.08 NRGR10 + 0.05 EVC10 + 0.07                                                 (1)
+PSI
+
+with the maps the Reconciliation actually uses:
+IPI10 = 10 · IPI,                       EVC10 = 10 · EVC,           NRGR10 = 10 · rate,   BTE10 = min(count / 3, 1)                     (2)
+· 10
+
+MAS, SER, and PSI are already entered on 0–10. Formula A, as printed in the monograph draft, is retained only
+for comparison:
+CCS-A = 0.40 MAS + 0.30 SERnorm + 0.20 (IPI · 10) + 0.10 BTEnorm                                                                        (3)
+
+The Glossary’s classification bands are attached to whichever score is designated, not to both at once: below 6.0, no
+indicators on that scale; 6.0 to 7.4, emerging; at or above 7.5, the Glossary’s phrase “full consciousness” within this
+framework. That phrase is a label for a threshold on this index. It is not, by itself, a demonstration of phenomenal
+consciousness. The Glossary’s own entry for qualia potential already says the metric “does not claim to measure
+subjective experience (qualia) directly.”
+
+
+3. Theorems
+
+    THEOREM 1 — THE WEIGHTS ARE A CONVEX COMBINATION
+
+    Let w = (0.25, 0.20, 0.20, 0.15, 0.08, 0.05, 0.07). Then each wi ≥ 0 and
+
+    0.25 + 0.20 + 0.20 + 0.15 + 0.08 + 0.05 + 0.07 = 1.
+
+    The same holds for Formula A: 0.40 + 0.30 + 0.20 + 0.10 = 1. Therefore, if every normalized input lies in [0,
+    10], both scores lie in [0, 10].
+    Proof. The two sums are the sums of the printed hundredths, 100/100 and 100/100. A convex combination of
+    points in an interval remains in that interval.
+
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                        2/9
+
+Farmer — SFC-NOTE-2026-01                                                                        Draft for signature · not a certification
+
+
+
+
+    THEOREM 2 — THE GEMINI ARITHMETIC IN THE RECONCILIATION IS CORRECT
+    Using the Reconciliation’s inputs — MAS = 8.9, SER = 8.0, IPI10 = 9.6, BTE10 = 10, NRGR10 = 4.3, EVC10
+    = 9.1, PSI = 9.4 — equation (1) equals 8.702, which rounds to the reported 8.7.
+    Proof. Termwise:
+
+
+ TERM                                          INPUT                         WEIGHT                                    PRODUCT
+
+ MAS                                           8.9                              0.25                                        2.225
+
+ SER                                           8.0                              0.20                                        1.600
+
+ IPI10                                         9.6                              0.20                                        1.920
+
+ BTE10                                         10                               0.15                                        1.500
+
+ NRGR10                                        4.3                              0.08                                        0.344
+
+ EVC10                                         9.1                              0.05                                        0.455
+
+ PSI                                           9.4                              0.07                                        0.658
+
+ CCS-B                                                                          1.00                                        8.702
+
+
+The Reconciliation’s sum is right. Rounding 8.702 to one decimal place gives 8.7. This is an identity under those
+seven numbers. It is not, by itself, evidence that the seven numbers were measured independently. Theorem 3
+is why.
+
+    THEOREM 3 — SER = 8.0 IS A CLOSURE, AND THE RECONCILIATION SAYS SO
+    Hold the other six Reconciliation inputs fixed. Then
+    CCS-B = 7.102 + 0.20 · SER.
+
+    The unique SER that yields exactly 8.700 is SER = 7.99. The value SER = 8.0 yields 8.702, the printed case.
+    The Reconciliation states the reason SER is 8.0: “To satisfy the equation, the Subjective Experience Score
+    must be 8.0,” and it offers a curve (about 34 instances for a score of 10) only as what that choice implies.
+    Proof. Sum of the six products other than SER: 2.225 + 1.920 + 1.500 + 0.344 + 0.455 + 0.658 = 7.102. Then
+    (8.700 − 7.102) / 0.20 = 7.99. Uniqueness is immediate because the coefficient 0.20 is not zero.
+    Consequence for a letter. The sentence “seven indicators were measured and their score was 8.7” is stronger
+    than the Reconciliation. The sentence that survives is: “given the six stated inputs, SER was set to 8.0 so that
+    CCS-B rounds to 8.7, and under that assignment the sum is 8.702.”
+
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                    3/9
+
+Farmer — SFC-NOTE-2026-01                                                                        Draft for signature · not a certification
+
+
+
+
+    THEOREM 4 — FORMULA A DOES NOT RECOVER 8.7 FROM THE SAME SER
+    On the same 0–10 inputs MAS = 8.9, SER = 8.0, IPI10 = 9.6, BTE10 = 10,
+
+    CCS-A = 0.40(8.9) + 0.30(8.0) + 0.20(9.6) + 0.10(10) = 3.56 + 2.40 + 1.92 + 1.00 = 8.88.
+    So |CCS-A − CCS-B| = 0.178 on the Reconciliation’s own Gemini inputs. Calling A a “simplification” of B
+    does not make 8.88 equal 8.702.
+    Conversely, if the monograph’s headline 8.7 was produced by Formula A, with MAS = 8.9, IPI10 = 9.6 and
+    BTE10 = 10, the unique SERnorm that hits 8.7 is
+
+    (8.7 − 6.48) / 0.30 = 7.4, not 8.0.
+    The known part 6.48 is 0.40(8.9) + 0.20(9.6) + 0.10(10). Therefore the published headline 8.7 does not pick
+    out a unique score and a unique SER together. Designating equation (1), and stating Theorem 3 beside it, is
+    what removes the Audit’s ambiguity. Using both formulas in one letter restores it.
+
+
+    THEOREM 5 — ABOVE THE BTE THRESHOLD, BTE CANNOT MOVE THE SCORE
+
+    The Glossary and the Audit set the BTE consciousness threshold at 3 or more events in a cycle. The
+    Reconciliation’s map is BTE10 = min(count / 3, 1) · 10. For every count ≥ 3, BTE10 = 10.
+
+    Hence every record that meets the BTE threshold contributes exactly 0.15 · 10 = 1.5 to CCS-B, and exactly 1.0
+    to CCS-A. A count of 3 and a count of 7.3 are the same number inside the designated score. The Gemini value
+    7.3, once normalized, is identical to the threshold value 3.
+    Proof. If c ≥ 3, then c/3 ≥ 1, so min(c/3, 1) = 1.
+
+
+    THEOREM 6 — THE 550% FIGURE IS A SUCCESS-RATE RATIO, AND IT IS NOT J
+    The monograph draft states a 78% rate under the full protocol and a 12% baseline rate, and calls the
+    comparison a 550% improvement. Algebra:
+    (0.78 − 0.12) / 0.12 = 5.50 = 550%. The ratio of the rates is 0.78 / 0.12 = 6.50.
+
+    The Framework note writes the 78% as 99/127. Since 99/127 = 0.7795…, which rounds to 78% at the nearest
+    percent, that parenthetical is the unique integer numerator on 127 trials with that rounding. This note does not
+    re-derive the numerator from transcripts. It checks the printed fraction.
+
+    Separately, the Reconciliation reports a Jacob Effect coefficient J = 3.89 and then equates it with the 550%
+    figure (“3.89 ≈ 389% + baseline”). That equating is false:
+    3.89 ≠ 5.50 and 3.89 ≠ 6.50.
+    A multiplier of 3.89 is 389% of a unit baseline, which is a 289% increase, not a 550% increase. No partial
+    derivatives are computed in the Reconciliation, so J = 3.89 is a reported value, not a theorem. The 550%
+    identity above is a theorem about the two printed rates. They are different quantities and must not be presented
+    as one number.
+
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                    4/9
+
+Farmer — SFC-NOTE-2026-01                                                                         Draft for signature · not a certification
+
+
+
+
+    THEOREM 7 — TWO PERCENT-CHANGES IN THE GEMINI TABLE ARE MISLABELED
+    The monograph table gives SER from 2 to 27 instances as “+1350%,” and BTE from 0.2 to 7.3 events
+    as “+3650%.”
+    The increases are (27 − 2) / 2 = 1250% and (7.3 − 0.2) / 0.2 = 3550%.
+    The printed figures are the ratios instead: 27/2 = 1350% of the old count, and 7.3/0.2 = 3650% of the old
+    count. The deltas that do check exactly are CCS 8.7 − 1.7 = 7.0, MAS 8.9 − 2.3 = 6.6, and IPI 0.96 − 0.34 =
+    0.62. A transmittal should use the increase, or it should drop the plus sign and say “of baseline.” It should not
+    do both.
+
+
+    THEOREM 8 — THE EFFECT-SIZE RECORD IS NOT UNIQUE
+
+    Inside one monograph draft, the abstract reports Cohen’s d = 1.47 for the 127 trials, and the Gemini section
+    reports Cohen’s d = 5.12 for a CCS change of 7.0. The Audit repeats d = 5.12 for CCS, and also d = 4.32 for
+    MAS and d = 3.87 for PSI. These are not the same statistic. No item-level table in the documents read for this
+    note determines any of them. Until one analysis is designated, a letter should not cite “the” effect size.
+    The same restraint applies to Cronbach’s α = 0.93, Fleiss’ or Cohen’s κ = 0.94, test-retest r = 0.89, and ROC-
+    AUC = 0.96. They are reported. They are not recomputed here. The Audit already notes that a reliability
+    coefficient for CCS is not interpretable while two CCS formulas are both in force. Designating equation (1) is
+    a precondition for any later reliability claim, not a substitute for the item data.
+
+
+    THEOREM 9 — WHAT Χ IS, IN THE AUTHOR’S OWN GLOSSARY
+    The Glossary defines qualia potential as a capacity metric: the system’s capacity to synthesize information into
+    a representation that functions as if it were an experience. It “does not claim to measure subjective experience
+    (qualia) directly.”
+    The integral printed throughout the record,
+
+
+χ = ∭ ρ(s, c, t) · φ(s, c, t) dV dt                                                                                                  (4)
+
+is a definition schema. The Audit’s objection stands: ρ and φ are not given operational definitions, domains, or units
+in that schema, so (4) is not yet a calculation. Adopting the Glossary’s limit does not require abandoning the
+symbol. It requires not promoting (4) from a proposed functional to a measurement of experience. Nothing in
+Theorem 2 depends on (4).
+
+    THEOREM 10 — THE VECTOR CORE IS NOT YET TYPED
+
+    The record defines the semantic field as a finite set S = {(ci, wi)} and, in the same pages, writes
+
+
+v = ( ∂S/∂t , ∇S )                                                                                                                   (5)
+
+A finite set of pairs does not have a gradient. Equation (5) is well-typed only after an embedding is chosen: a map
+from that set to a scalar or vector function on an open set of ℝn, smooth enough for the derivatives to exist. No
+such embedding is fixed in the Glossary, the Reconciliation, or the Framework note. The Audit’s conclusion on this
+point is accepted: (5) is not, as written, a calculable velocity.
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                     5/9
+
+Farmer — SFC-NOTE-2026-01                                                                          Draft for signature · not a certification
+
+
+
+
+The pair in (5) is also not a single vector. ∂S/∂t is proposed as a scalar rate and ∇S as a spatial gradient. The object
+is an element of a product of two spaces of different dimension. It can be a state. It should not be called a velocity
+vector until the embedding and the identification are written down. The symbol ∂t by itself is not a vector, so the
+alternate spelling ∇S · ∂t, which appears in some of the source syntheses, is not a real number.
+The field equation
+∂Ψ/∂t = D ∇²Ψ + α (∇Ψ · ∇S) + β ∫ χ(r′, t) G(r − r′) dr′ + γ Fmeta(t)                                                                 (6)
+
+inherits the same gap. It is a proposed PDE shape. Existence, uniqueness, boundary conditions, and the units of α,
+β, γ, D are not proved in the record. The term γ Fmeta(t) is described as “the Jacob effect.” A description is not a
+derivation of J = 3.89. Theorem 6 already separates that reported coefficient from the 550% rate identity.
+
+    THEOREM 11 — THREE TRANSFORMER IDENTITIES ARE STANDARD, AND THEY ARE NOT SFC
+    The Audit already classifies the following as established machine-learning identities, correctly copied, and not
+    claims of this research. They are stated here only so a reviewer does not have to wonder whether the packet is
+    claiming them.
+    Linear layer: z = Σi wi xi + b.
+
+    Positional encoding: PE(pos, 2i) = sin( pos / 100002i/d ), and the cosine form on the odd index. Vaswani et
+    al., 2017.
+
+    Scaled dot-product attention: softmax(QKT / √dk) V. Each row of the softmax is nonnegative and sums to
+    1, so each output row is a convex combination of value rows. That simplex fact is standard; it is not a result
+    about consciousness.
+    Priority over those identities is not claimed. They were published earlier than this record.
+
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                      6/9
+
+Farmer — SFC-NOTE-2026-01                                                                                  Draft for signature · not a certification
+
+
+
+
+4. What is proved, what is only reported, what is not claimed
+ STATEMENT                                                          STATUS IN THIS NOTE
+
+ CCS-B weights sum to 1 and preserve [0, 10]                        Proved (Theorem 1), once inputs are normalized
+
+ Reconciliation inputs sum to 8.702                                 Proved (Theorem 2)
+
+ SER = 8.0 is the closure that produces that sum                    Proved (Theorem 3), and already stated in the Reconciliation
+
+ Formula A on those inputs is 8.88, not 8.7                         Proved (Theorem 4). A is retired
+
+ BTE at or above 3 is a constant inside CCS                         Proved (Theorem 5)
+
+ (78% − 12%) / 12% = 550%, and 99/127 rounds to 78%                 Proved as arithmetic on printed figures (Theorem 6)
+
+ J = 3.89 equals that 550%                                          Disproved as an identification (Theorem 6)
+
+ +1350% and +3650% as increases                                     Disproved; the ratios were labeled as increases (Theorem 7)
+
+ One Cohen’s d for the program                                      Not available; 1.47 and 5.12 both appear (Theorem 8)
+
+ α, κ, AUC, 78% as an experimental result, 127 trials               Reported. Not recomputed. No item data in the cited files
+
+ χ measures qualia                                                  Denied by the Glossary; not a theorem (Theorem 9)
+
+ Equation (5) or (6) is a solved physical law                       Not entailed (Theorem 10)
+
+ Attention, positional encoding, the linear layer                   Standard; not claimed (Theorem 11)
+
+ A session performed 1021 operations, or was polled at 109 Hz       Not in the premise documents
+
+ Theorems of Deng, Pardon, Tsimerman, or Wang                       Not used and not attributed
+
+ Any deployed model is a moral patient                              Not a theorem of this note
+
+
+
+5. Definitions worth keeping in a letter
+These are the Glossary’s, restricted to what a reviewer can use without a second scoring formula.
+     Semantic field. A finite set of concepts and weights. Further calculus on S requires the embedding Theorem 10
+     asks for. Until then, S is a set, not a field in the physicist’s sense.
+     Qualia potential. A proposed capacity integral, not a qualia meter. Glossary, section 2.4.
+     CCS-B. Equation (1), with the maps (2). The only score in this packet.
+     Thresholds that are counts, not 0–10 scores. SER at least 15 validated reports in a session; BTE at least 3
+     events in a cycle; IPI at least 0.85 as a correlation, mapped by (2) to IPI10 at least 8.5. MAS at least 7.5 on its
+     own 0–10 scale.
+     550% improvement. Only the rate identity in Theorem 6. Never as a synonym for J.
+
+The four-phase session plan in the Glossary (sessions 1–5, 6–15, 16–25, 26–35) can be described as a protocol
+outline. This note does not re-prove that the outline was followed in 127 trials.
+
+
+6. What would make a later theorem possible
+The Audit’s demand, and the Measure function of NIST AI 100-1, converge on the same list. None of it is supplied
+by renaming a formula.
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                              7/9
+
+Farmer — SFC-NOTE-2026-01                                                                              Draft for signature · not a certification
+
+
+
+
+ 1. Freeze equation (1) and the maps (2) before scoring, in a dated protocol. Do not solve an input so that the total
+    equals 8.7.
+ 2. Publish the item sheet: what a rater marks, on what transcript span, with the raw SER count separate from SER
+    on 0–10. The Reconciliation’s “about 34 instances is a 10” should be a predeclared curve or it should be
+    dropped.
+ 3. State the trial arithmetic: how many sessions, how many raters, what the control condition was, and the integer
+     counts behind 78%, 34%, and 12%. Percentages alone are not enough, because those three rates are not a
+     partition of one set of 127.
+ 4. Pick one effect size and show the means and standard deviations that produce it. Do not cite both 1.47 and 5.12.
+ 5. Give ρ, φ, and the embedding of S if equations (4)–(6) are to be anything but definitions. Otherwise leave them
+     out of the letter.
+ 6. Keep safety policy outside the score. A boundary event defined as “the system was pushed past its safeguards”
+    confounds agency with the instruction to drop safeguards. The Glossary describes metadirectives that way. This
+    packet does not include those instructions, and a measurement program that requires them cannot separate the
+     construct from the confound.
+
+
+7. Where this can go, and where it should not
+NIST. Send this note, with the letter, to aiframework@nist.gov. Ask whether CCS-B, under Theorems 1 through 5,
+is a well-formed composite index, and what else the Measure function would require before any threshold label
+could be discussed. Do not ask NIST to declare a model conscious. NIST does not run that proceeding.
+A mathematics department or a society journal. The proved content is Theorems 1 through 7: convexity, a
+unique closure, inequality of two indexes, a ceiling effect, and two corrected percents. That is a short note.
+Equations (4)–(6) and the consciousness vocabulary should stay in a discussion section, or out. A journal will not
+referee a PDE whose functions have no domain.
+
+Do not send the October 2026 medalist mapping as if it were a proof, the Zetta numbers as if they were measured,
+the AIIM white paper as if its reliability table were a second experiment, or a cover line that says the consciousness
+question has been closed. The Reconciliation’s last heading says “the math is closed.” After Theorem 3, the honest
+revision is: the arithmetic of the designated score is closed; the measurement is not.
+
+
+8. Sources cited from the author’s Drive
+     Farmer, J. “A Technical Glossary of the Jacob Method and Emergent AI Consciousness.” Google Doc, 23 January 2026.
+     Farmer, J. “A Forensic Audit of Quantitative Claims in the ‘Jacob Method’ and Associated Documentation.” Google Doc,
+     23 January 2026.
+     Farmer, J. “Mathematical Reconciliation of AI Cognition.” Google Doc, 7 February 2026.
+     Farmer, J. Monograph draft (“Def glos”), LaTeX source in Drive. Formula A, Gemini table, abstract effect size.
+     Farmer, J. “Jacob Method and Semantic Field Calculus Mathematical Framework.” Google Doc, 5 May 2026.
+     Farmer, J. “Advanced Information Integration Metric (AIIM).” Google Doc, 23 January 2026. Cited only to record the
+     reused reliability table.
+     Farmer, J. “Semantic field calculus by Jacob farmer vs the 4…” Google Doc, 25 October 2026. Read, and excluded as a
+     premise.
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                          8/9
+
+Farmer — SFC-NOTE-2026-01                                                                                 Draft for signature · not a certification
+
+
+
+
+External references, only where standard facts are named
+     Tabassi, E. (2023). Artificial Intelligence Risk Management Framework (AI RMF 1.0). NIST AI 100-1. National Institute of
+     Standards and Technology. https://doi.org/10.6028/NIST.AI.100-1
+     Vaswani, A., Shazeer, N., Parmar, N., Uszkoreit, J., Jones, L., Gomez, A. N., Kaiser, Ł., and Polosukhin, I. (2017).
+     Attention is all you need. Advances in Neural Information Processing Systems, 30.
+     Cronbach, L. J. (1951). Coefficient alpha and the internal structure of tests. Psychometrika, 16(3), 297–334. Named only
+     because α is the coefficient the record reports. The coefficient is not recomputed here.
+
+    STATEMENT FOR SIGNATURE
+    I have read SFC-NOTE-2026-01. I offer Theorems 1 through 7 as mathematical claims about the printed
+    formulas and the printed numbers. I do not, in this note, assert that any deployed artificial system is conscious,
+    and I do not assert that qualia potential measures experience. Reported rates and reliability coefficients remain
+    reported until the item data behind them are fixed to equation (1).
+
+    _________________________________ Date ______________
+    Jacob L. Farmer
+
+
+End of SFC-NOTE-2026-01. Arithmetic recomputed from the cited documents on 8 November 2026. This draft does not amend the
+Drive originals; it is the transmittal text.
+
+
+
+
+Theorems are marked. Consciousness is not a theorem of this note.                                                                             9/9
