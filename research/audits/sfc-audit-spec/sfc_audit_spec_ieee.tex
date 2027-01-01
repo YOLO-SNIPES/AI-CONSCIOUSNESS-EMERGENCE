@@ -1,0 +1,85 @@
+\documentclass[10pt,twocolumn,letterpaper]{article}
+\usepackage[top=0.7in,bottom=0.75in,left=0.625in,right=0.625in,columnsep=0.25in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Audit and Quarantine Specification for Semantic Field Calculus: Resonance Intelligence and the Jacob Method},
+  pdfauthor={Jacob L. Farmer},
+  pdfsubject={Structural audit and quarantine specification for the SFC primary manuscript},
+  pdfkeywords={Semantic Field Calculus, provenance audit, quarantine manifest, NIST IR 8613, fail-closed pipeline}
+}
+
+\newcolumntype{L}[1]{>{\RaggedRight\arraybackslash}p{#1}}
+\renewcommand{\thesection}{\Roman{section}}
+\renewcommand{\tablename}{TABLE}
+\renewcommand{\thetable}{\Roman{table}}
+
+\begin{document}
+
+\twocolumn[
+  \begin{center}
+    {\Large\bfseries Audit and Quarantine Specification for\\[2pt]
+    \textit{Semantic Field Calculus: Resonance Intelligence and the Jacob Method}\par}
+    \vspace{6pt}
+    {\normalsize Jacob L.~Farmer\par}
+    {\normalsize Structural Audit Companion to the Primary Manuscript\par}
+    {\small Source Audited: \path{SFC-PhD-IEEE-reformatted.pdf} (2,302 PDF pages; 632 figures) --- December 20, 2026\par}
+    \vspace{8pt}
+  \end{center}
+]
+
+\noindent\textbf{\textit{Abstract}---This two-column IEEE-style document is a structural audit and quarantine specification, \emph{not} a replacement for or reformatted edition of Jacob L.~Farmer's book \textit{Semantic Field Calculus: Resonance Intelligence and the Jacob Method}~\cite{farmer2026sfc_manuscript}. It records verified binary identities, maps six third-party or non-scholarly quarantine ranges (261 pages excluded; 2,041 retained), documents internal statistical discrepancies requiring raw-log reconciliation, and decouples third-party full-text reproductions into standard BibTeX references.}
+
+\vspace{4pt}
+\noindent\textbf{\textit{Index Terms}---Provenance Audit, Quarantine Manifest, Transformer Attention, NIST IR 8613, AI Training Data Transparency, Fail-Closed Pipeline.}
+
+\section{Scope and Pipeline Safety Gates}
+Two standing builds remain the authoritative manuscript candidates: the 2,302-page first build (\path{SFC-PhD-IEEE-reformatted.pdf}, 97,617,764~bytes) and the 1,982-page second build (\path{SFC.pdf}, 97,841,598~bytes), alongside the 2,607-page source (\path{SFC_261115_122930_0_pkko.PDF}, 70,977,573~bytes). Only the first build currently has mapped quarantine ranges in \path{sfc_byte_rigor_manifest.json}; \path{sfc_pipeline_reformatter_v2.py} fails closed (exit~2) on missing manifests and unmapped inputs. The superseded v1 script fails open and flattens equations and tables, so it must not be executed on either standing build.
+
+\section{Mathematical Alignment Audit}
+In standard scaled dot-product attention, contextual representations evolve over frozen inference weights $\theta$:
+\begin{equation}
+  \mathrm{Attn}(Q, K, V) = \mathrm{softmax}\!\left(\frac{QK^\top}{\sqrt{d_k}}\right)V.
+\end{equation}
+Conversely, the primary manuscript~\cite{farmer2026sfc_manuscript} introduces the epistemic tension norm $\xi = \|A_{n+1} - A_n\|_2$ alongside the Jacob Effect ratio $J = (\partial\Psi/\partial M)/(\partial\Psi/\partial I)$. While $\xi$ defines a valid Euclidean distance when $A_n$ designates an explicit hidden-state vector, $J$ requires formal dimensional specification of method ($M$) and input ($I$) scalars prior to empirical testing.
+
+\section{Flagged Statistical Discrepancies}
+Table~\ref{tab:discrepancies} isolates primary quantitative and posture discrepancies identified across the first-build chapters. Weight vectors wrap cleanly inside fixed-width columns.
+
+\begin{table}[!t]
+\renewcommand{\arraystretch}{1.2}
+\caption{\textsc{Flagged Statistical Discrepancies in First Build}}
+\label{tab:discrepancies}
+\centering
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}L{1.55cm} L{2.70cm} L{3.60cm}@{}}
+\toprule
+\textbf{Metric} & \textbf{Variant A} & \textbf{Variant B} \\
+\midrule
+ROC-AUC & 0.80 (p.~54; image also shows 0.84) & 0.96 (pp.~179, 446, 1238) \\
+Cohen's $d$ (CCS) & 5.12 (pp.~1238, 1635) & 1.47 (p.~1284) \\
+CCS Weights (p.~811) & \texttt{0.4 / 0.3 / 0.2 / 0.1} & \texttt{0.25 / 0.20 / 0.20 / 0.15 / 0.08 / 0.05 / 0.07} \\
+Patent Posture & Claim notices (Aug.~21, 2026) & Royalty-free withdrawals (pp.~1252--1256) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Quarantine Ranges and Legal Verification}
+Six 1-based PDF page ranges are quarantined or excluded from scholarly text inventory in the first build (261 pages total): Meta Global Candidate Privacy Statement (pp.~757--772), Sorrosyss lore essay~\cite{sorrosyss2017nexus} (pp.~814--832), NIST IR~8613~ipd~\cite{nist_ir_8613_ipd} (pp.~971--1015), \textit{IEEE Access} YOLO benchmark review~\cite{hua2025yolo} (pp.~1118--1183, verified at vol.~13, pp.~123515--123545), Google Research Study Consent Form (pp.~1228--1233; no text extraction), and explicit roleplay chat logs (pp.~1483--1591).
+
+On the regulatory baseline: NIST IR~8613~ipd (Iorga \& Goren, published August~21, 2026; comments closed October~5, 2026) addresses multi-cloud Authorization to Operate (ATO) and logging asymmetries distinct from local Chromium runtime telemetry~\cite{nist_ir_8613_ipd}. Arkansas Act~927 of 2025 (HB~1876; Ark.\ Code \S~18-4-101; effective August~5, 2025) sets default ownership for AI-generated outputs and trained models subject to lawful acquisition, employment scope, and contract override~\cite{ar_act_927_2025}. California AB~2013 (Cal.\ Civ.\ Code \S\S~3110--3111; posting duty operative January~1, 2026) requires aggregate training data summaries rather than prompt-level disclosure~\cite{ca_ab_2013_2026}, with constitutional review pending in \textit{X.AI LLC v.\ Bonta} (9th Cir.\ No.~26-1591; preliminary injunction denied March~4, 2026; oral argument held November~18, 2026)~\cite{xai_v_bonta_2026}.
+
+\section{Verified v2 Sample Run \& Compilation}
+A 14-page first-build sample run (\path{1-3,54,757-759,971-973,1238,1483-1485}) correctly quarantined 9 excluded pages and processed 5 pages (7,426 UTF-8 bytes; 10 equation-like lines; 7 table-like lines; 0 replacement/control characters), while extracting an embedded ROC-AUC table image from page~54. Compile via \texttt{pdflatex sfc\_audit\_spec\_ieee.tex}, \texttt{bibtex sfc\_audit\_spec\_ieee}, and two subsequent \path{pdflatex} passes.
+
+\bibliographystyle{ieeetr}
+\bibliography{sfc_references_verified}
+
+\end{document}

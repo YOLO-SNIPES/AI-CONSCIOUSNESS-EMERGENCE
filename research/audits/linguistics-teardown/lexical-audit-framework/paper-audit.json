@@ -1,0 +1,162 @@
+{
+  "words": 1203,
+  "sentences": 63,
+  "terms": {
+    "synset": 4,
+    "hypernym": 3,
+    "frame": 14,
+    "token": 14,
+    "metaphor": 5,
+    "prosody": 2
+  },
+  "definition_debt_by_decile": [
+    {
+      "mentions": 4,
+      "definitions": 0,
+      "ratio": 4.0
+    },
+    {
+      "mentions": 9,
+      "definitions": 0,
+      "ratio": 9.0
+    },
+    {
+      "mentions": 6,
+      "definitions": 0,
+      "ratio": 6.0
+    },
+    {
+      "mentions": 5,
+      "definitions": 0,
+      "ratio": 5.0
+    },
+    {
+      "mentions": 9,
+      "definitions": 0,
+      "ratio": 9.0
+    },
+    {
+      "mentions": 2,
+      "definitions": 0,
+      "ratio": 2.0
+    },
+    {
+      "mentions": 2,
+      "definitions": 0,
+      "ratio": 2.0
+    },
+    {
+      "mentions": 1,
+      "definitions": 0,
+      "ratio": 1.0
+    },
+    {
+      "mentions": 0,
+      "definitions": 0,
+      "ratio": 0.0
+    },
+    {
+      "mentions": 3,
+      "definitions": 0,
+      "ratio": 3.0
+    }
+  ],
+  "semantic_drift": {
+    "synset": [
+      0.102,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hypernym": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "frame": [
+      0.019,
+      0.172,
+      0.0,
+      0.0,
+      0.023,
+      0.148,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "token": [
+      0.0,
+      0.0,
+      0.0,
+      0.107,
+      0.036,
+      0.0,
+      0.033,
+      0.0,
+      0.0
+    ],
+    "metaphor": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "prosody": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "drift_mean_jaccard": 0.012,
+  "causal_sentences": 1,
+  "valency_fill_pct": {
+    "mechanism": 0.0,
+    "measure": 0.0,
+    "falsifier": 0.0
+  },
+  "metaphor_mentions": 6,
+  "metaphor_mapped": 0,
+  "metaphor_mapped_pct": 0.0,
+  "token_contexts": 8,
+  "token_classes": {
+    "generic": 7,
+    "ml": 1
+  },
+  "token_entropy_bits": 0.544,
+  "token_entropy_pct_max": 54.4,
+  "deflection": {
+    "question_marks": 0,
+    "would_you_like": 0,
+    "let_me_know": 0
+  },
+  "lexical_health_score": 29.1,
+  "components": {
+    "debt": 95.9,
+    "drift": 2.4,
+    "valency": 0.0,
+    "metaphor": 0.0,
+    "token": 45.6
+  }
+}
