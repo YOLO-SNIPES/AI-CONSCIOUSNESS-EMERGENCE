@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this work as below."
+title: "Semantic Field Calculus"
+type: book
+authors:
+  - family-names: "Farmer"
+    given-names: "Jacob L."
+    alias: "YOLO SNIPES"
+date-released: "2026-12-20"
+version: "2026.12.20"
+abstract: "Semantic Field Calculus is Jacob L. Farmer's book-length framework for Resonance Intelligence and the Jacob Method, centered on constraint-stabilized recursion in semantic systems."
+keywords:
+  - Semantic Field Calculus
+  - Resonance Intelligence
+  - Jacob Method
+  - constraint-stabilized recursion
+  - semantic fields
+license: "LicenseRef-All-Rights-Reserved"

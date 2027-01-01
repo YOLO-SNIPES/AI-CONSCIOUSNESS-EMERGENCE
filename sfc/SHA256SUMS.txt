@@ -1,0 +1,4 @@
+069a1e7f04c4be3cac9f43ac702d31c9c70a30015324f0b6989d84b45d6e890c  SFC-finished-candidate-dec20-2026.pdf
+0694578843ceccaff0bebeec08f468f6b698fad5e4b4a2adb3635d84ec21c283  SFC-public-sample-first-40-pages.pdf
+83fceeef0932fd8a718bc035fa215df9d729f459357a7538ce092977a1da73ce  SFC-Grok-core-1000-pages-dec20-2026.pdf
+bedf576af61c795e32f0f3f317340c919e9dd5b8337c089f49616c88318b6059  SFC-Grok-essentials-500-pages-dec20-2026.pdf
