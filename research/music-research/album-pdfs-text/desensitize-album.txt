@@ -1,0 +1,876 @@
+                     YOLO SNIPES
+
+
+
+   DESENSITIZE
+                     THE ALBUM
+
+
+
+
+A measured record of the album, its platform history,
+     and what its numbers can and cannot say.
+       Jacob L. Farmer / YOLO SNIPES - December 25, 2026
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Contents and how to read this document
+
+This document is about one album, DESENSITIZE [THE ALBUM] by YOLO SNIPES. It records the forty-
+five tracks known across Audius and SoundCloud, explains the measurements taken from the forty-four
+audio files that could be retrieved, and then asks what those measurements leave untouched. It does not
+invent lyrics, and it does not compare this album with another artist's music.
+
+
+Contents
+
+    1. The album at a glance
+    2. The Audius track ledger, tracks 1 to 19
+    3. The Audius track ledger, tracks 21 to 37, and track 20, THE CHAIN
+    4. The eight SoundCloud exclusives and the platform gap
+    5. Sequence and tempo
+    6. Key and features
+    7. Per-track measurements, tracks 1 to 19
+    8. Per-track measurements, tracks 21 to 37 and the SoundCloud exclusives
+    9. What the per-track measurements show, and what they hide
+   10. What each measurement means, and where it can lie
+   11. Beyond measurement: music, AI, and relation
+   12. Second sound as a proxy, measured in AI
+   13. Second sound as a proxy, measured in the album
+   14. Open problems, closing, method, and sources
+
+
+How claims are labeled
+Measured means the value came from platform metadata or from a decoded audio file held on disk.
+Estimate means a model or an undisclosed platform estimator produced the value, as with tempo and key.
+Inference means a reading of measured evidence, stated so that it can be argued with. Speculation
+means a proposed mechanism or quantity that does not yet exist as a measurement, and each speculative
+item carries a condition that would kill it.
+
+
+   Provenance. The Audius album lists thirty-seven tracks with a metadata runtime of three hours,
+   fifteen minutes, and seven seconds. Thirty-six audio files were retrieved through the Audius public
+   API. Track 20, THE CHAIN, resolved as metadata but its stream returned a 404 error on every Audius
+   host tried, and it was not present on the dedicated SoundCloud channel. Eight further tracks exist only
+   on that SoundCloud channel. The working catalog is therefore forty-four audio files and one named
+   absence.
+
+
+
+Every audio file was checked after retrieval. All forty-four files decode cleanly, all forty-four file hashes are
+unique, and no duplicate file sits inside the album set. Those checks establish that the measurements
+below describe distinct files. They do not establish anything about quality, and this document does not
+pretend otherwise.
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                       2
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+The album at a glance
+
+  AUDIUS ALBUM TRACKS                                      SOUNDCLOUD EXCLUSIVES
+
+  37                                                       8
+  Metadata runtime is 3 hours, 15 minutes, and 7           BROKEN WORLD, REVENGE, LOCKED
+  seconds. Thirty-six files were retrieved, totaling       AWAY, MY STORY, OMEN, PROJECT
+  about 3.09 hours of audio.                               NUCLEAR, VIRAL, and TRAGIC exist on the
+                                                           dedicated SoundCloud channel and not on the
+                                                           Audius album.
+
+
+
+
+  MISSING STREAM                                           K N O W N C ATA L O G
+
+  Track 20                                                 45 tracks
+  THE CHAIN is listed at 9 minutes and 55                  Eighteen tracks appear on both platforms,
+  seconds, at an estimated 151 BPM in E flat               eighteen appear only on Audius, eight appear
+  minor, with 21 Audius plays. Its audio could not         only on SoundCloud, and one track has
+  be retrieved from either platform.                       metadata without retrievable audio.
+
+
+
+
+Two strata, not one upload
+The SoundCloud channel is the older layer. Its uploads cluster on June 29, 2022, when fourteen tracks
+arrived on the same day, with further uploads through the rest of 2022 and into May 2023. The Audius
+album is a later re-assembly. It was created on January 15, 2024, its tracks carry a release date of January
+14, 2024, and it adds eighteen tracks that the SoundCloud channel does not hold. Reading the album as a
+single moment would erase that history, so this document keeps the two layers separate.
+
+
+Scale and shape
+The longest Audius track is IMMORTAL, at ten minutes. The longest known track overall is OMEN, a
+SoundCloud exclusive at eleven minutes and forty-one seconds. The shortest track is FILTHY, at one
+minute and forty-four seconds, followed by ROLL IN FEAR at one minute and fifty-nine seconds and
+READY OR NOT at two minutes. The album therefore holds both short, concentrated pieces and long,
+section-heavy pieces, and any single average duration would hide that spread.
+
+Thirty-five of the thirty-seven Audius tracks carry a minor-key estimate. The two exceptions are THE DARK
+LORD, estimated in C major, and IGNITE, estimated in A major. Key labels are estimates with known error,
+so the safe statement is that the album's tonal center of gravity is minor, not that every label is exact.
+
+Inference. The title vocabulary points at states and judgments rather than scenes. DESENSITIZE,
+VULNERABILITY, INSURRECTION, CONV3RGENCE, MIND MY MIND, SELL YOUR SOUL, SAVIOR,
+LEGACY, and PREMONITION name conditions a person is in or verdicts passed on a person. That is an
+observation about titles, and it is labeled as one. It is not a measurement of the lyrics, because no lyric
+referent graph exists for this album.
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                 3
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+The Audius track ledger: tracks 1 to 19
+
+Durations, play counts, and status are measured from Audius metadata and the retrieved files. Tempo and
+key are platform estimates, and their error structure is explained later in this document. Track titles are
+given in full so that each row can be cited on its own.
+
+                                                                   BPM           Key            Audius
+ No.   Track title                                     Duration                                            Status
+                                                                   estimate      estimate       plays
+
+ 01    HORIZON                                         5:06        147.2         D flat minor   237        Audio
+                                                                                                           held
+
+ 02    EXODUS ONE                                      3:48        129.7         D flat minor   124        Audio
+                                                                                                           held
+
+ 03    MESMERISM                                       4:10        95            B minor        47         Audio
+                                                                                                           held
+
+ 04    TAKE ME (FT. NAT JAMES)                         6:43        151.3         E flat minor   118        Audio
+                                                                                                           held
+
+ 05    CRASH COURSE (FT. NAT JAMES)                    3:35        152.3         D minor        37         Audio
+                                                                                                           held
+
+ 06    FILTHY (FT. LOX CHATTERBOX)                     1:44        118.5         D flat minor   33         Audio
+                                                                                                           held
+
+ 07    VULNERABILITY                                   4:27        139.9         D flat minor   34         Audio
+                                                                                                           held
+
+ 08    THE DARK LORD (FT. NAT JAMES)                   3:17        100.8         C major        25         Audio
+                                                                                                           held
+
+ 09    BITCHES SCHEMING (LOX CHATTERBOX)               3:23        126.5         D minor        84         Audio
+                                                                                                           held
+
+ 10    READY OR NOT                                    2:00        128.7         G flat minor   33         Audio
+                                                                                                           held
+
+ 11    DESENSITIZE (FT. LOX CHATTERBOX & NAT           7:28        144.7         G flat minor   26         Audio
+       JAMES)                                                                                              held
+
+ 12    INSURRECTION (FT. NAT JAMES)                    7:12        129.5         F minor        92         Audio
+                                                                                                           held
+
+ 13    THE DUKE                                        7:35        166.4         E minor        58         Audio
+                                                                                                           held
+
+ 14    CLOUDY MIND (FT. NAT JAMES)                     9:19        129.8         E minor        33         Audio
+                                                                                                           held
+
+ 15    CONV3RGENCE                                     4:02        80.2          E flat minor   67         Audio
+                                                                                                           held
+
+ 16    IGNITE (FT. WAKA FLOCKA & NAT JAMES)            2:56        148.5         A major        37         Audio
+                                                                                                           held
+
+ 17    ROLL IN FEAR (FT. NAT JAMES)                    1:59        150.3         E minor        28         Audio
+                                                                                                           held
+
+ 18    MIND MY MIND (FT. NAT JAMES)                    5:58        80.4          F minor        21         Audio
+                                                                                                           held
+
+ 19    DO EPIC SHIT                                    5:16        129.5         G flat minor   45         Audio
+                                                                                                           held
+
+HORIZON, the opener, holds 237 Audius plays, which is about 1.9 times the 124 plays of EXODUS ONE, the next most
+played track. The median Audius play count across the album is about 33 plays.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                       4
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+The Audius track ledger: tracks 21 to 37, and track 20,
+THE CHAIN
+
+Track 20, THE CHAIN, sits between DO EPIC SHIT and KRYPTONITE in the album sequence. Its
+metadata survives and its audio does not, at least not through any route tried. The ledger therefore records
+it as a named absence rather than silently renumbering the album around the gap.
+
+                                                             BPM         Key            Audius
+ No.   Track title                                Duration                                       Status
+                                                             estimate    estimate       plays
+
+ 20    THE CHAIN                                  9:55       151         E flat minor   21       Missing
+                                                                                                 stream
+
+ 21    KRYPTONITE (FT. LOX CHATTERBOX)            7:24       136.7       G minor        32       Audio held
+
+ 22    COSMIC DIVINITY (FT. NAT JAMES)            7:20       142.9       E minor        46       Audio held
+
+ 23    BLESSED PREY (FT. NAT JAMES)               7:26       105         E minor        43       Audio held
+
+ 24    THE DIFFERENCE (FT. NAT JAMES)             6:08       139.9       G minor        26       Audio held
+
+ 25    DEATH (FT. LOX CHATTERBOX & BALEIGH)       2:03       129.7       E flat minor   30       Audio held
+
+ 26    NASTY WOAH                                 4:54       128.1       E minor        27       Audio held
+
+ 27    LIFE (FT. NAT JAMES)                       2:05       139.7       B minor        16       Audio held
+
+ 28    SELL YOUR SOUL (FT. LOX CHATTERBOX &       8:19       129.5       E minor        29       Audio held
+       BALEIGH)
+
+ 29    ADDICTED (FT. LOX CHATTERBOX)              4:44       136.4       G minor        39       Audio held
+
+ 30    SAVIOR                                     2:50       100         A flat minor   27       Audio held
+
+ 31    COUNTER THOTS(FT. NAT JAMES)               5:44       128.4       E minor        17       Audio held
+
+ 32    STREET BREAK                               7:13       150.8       B flat minor   38       Audio held
+
+ 33    LONG LIVE THE KING (FT. LOX CHATTERBOX)    3:50       129.7       D minor        29       Audio held
+
+ 34    IMMORTAL (FT. LOX CHATTERBOX,              10:00      151         G minor        21       Audio held
+       TERRAVITA, BARE & ARCHIE)
+
+ 35    PASSIONATE SLAYER                          7:15       150.3       A minor        28       Audio held
+
+ 36    LEGACY (FT. NAT JAMES & TECH N9NE)         2:57       139.3       D minor        10       Audio held
+
+ 37    PREMONITION                                5:02       140.2       B flat minor   71       Audio held
+
+
+
+   Track 20, THE CHAIN, in complete sentences. The track is listed at nine minutes and fifty-five
+   seconds. Its estimated tempo is 151 beats per minute and its estimated key is E flat minor. It carries
+   twenty-one Audius plays, which means the track was reachable at some point or was counted through
+   another route. Its stream and download endpoints returned a 404 error on every Audius host tried,
+   and the track does not appear on the dedicated SoundCloud channel. Nothing in this document
+   measures its audio, because no audio file for THE CHAIN is held.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                 5
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+The eight SoundCloud exclusives and the platform gap
+
+The dedicated SoundCloud channel holds twenty-six tracks. Eighteen of those tracks also appear on the
+Audius album, and eight do not. Those eight SoundCloud exclusives are part of the album's known catalog,
+and they are measured alongside the Audius tracks wherever audio exists.
+
+ Code      SoundCloud-exclusive track title                                                         Duration
+
+ SC01      BROKEN WORLD (FT. NAT JAMES & YOUNG THUG)                                                2:41
+
+ SC02      REVENGE (FT. NAT JAMES)                                                                  7:12
+
+ SC03      LOCKED AWAY (FT. LOX CHATTERBOX, TECH N9NE & HOLLYWOOD UNDEAD)                           9:31
+
+ SC04      MY STORY                                                                                 5:53
+
+ SC05      OMEN (FT. NAT JAMES)                                                                     11:41
+
+ SC06      PROJECT NUCLEAR (FT. LOX CHATTERBOX)                                                     5:55
+
+ SC07      VIRAL (FT. NAT JAMES)                                                                    8:47
+
+ SC08      TRAGIC (FT. LOX CHATTERBOX)                                                              4:44
+
+
+
+The platform gap is a proxy signal
+The gap between platforms is not treated here as incompleteness. It is treated as a proxy, meaning an
+indirect signal whose mechanism has to be stated before it can be read. The measured pattern is feature-
+shaped. Seventeen of the eighteen tracks present on both platforms carry named features, and seven of
+the eight SoundCloud-only tracks carry named features. Only six of the eighteen Audius-only tracks carry
+named features. The Audius-only set is where the solo and no-feature tracks concentrated.
+
+Play counts do not explain the pattern. The median Audius play count is about 32 for tracks on both
+platforms and about 36 for Audius-only tracks, which is close enough that popularity cannot carry the
+explanation. Duration differs more clearly. Tracks on both platforms have a median duration of five minutes
+and fifty-six seconds, Audius-only tracks have a median duration of four minutes and forty-nine seconds,
+and SoundCloud-only tracks have a median duration of six minutes and thirty-three seconds.
+
+Inference. The older SoundCloud layer favored long feature tracks, and the later Audius re-assembly
+added shorter solo cuts. Feature density is the strongest measured correlate of gap state, which is
+consistent with the gap tracking feature and clearance exposure rather than quality. Presence on a platform
+does not prove clearance, and absence does not prove infringement. This document makes no copyright
+verdict about any track.
+
+Track 20, THE CHAIN, breaks the feature pattern. It carries no named feature in its title, it runs nearly ten
+minutes, and it is the only track whose audio could not be retrieved at all. Its absence reads differently from
+the rest of the gap, and the honest statement is that the reason for its missing stream is not established.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                  6
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Sequence, tempo, key, and features
+
+Tempo across the Audius sequence
+                 166.4 BPM at track 13, THE DUKE
+
+
+
+
+                                                   80.2 and 80.4 BPM at tracks 15 and 18
+
+                 Track 1 HORIZON                                                           Track 37 PREMONITION
+
+The median estimated tempo is about 136 beats per minute. The range runs from 80.2 beats per minute on
+CONV3RGENCE and 80.4 on MIND MY MIND to 166.4 on THE DUKE. The two slow poles sit at tracks 15
+and 18, and the fastest track sits at track 13, so the middle of the album contains both its speed peak and
+its slowest ground.
+
+The median jump between consecutive tracks is 21.4 beats per minute. The roughest joins include the
+move from CONV3RGENCE to IGNITE, a jump of 68.3 beats per minute, and the move from ROLL IN
+FEAR to MIND MY MIND, a fall of 69.9 beats per minute. Inference. The sequencing is not blended like a
+DJ mix. It jumps like chapters, and each boundary asks the listener to rebuild a sense of pulse rather than
+carry one across.
+
+
+Smooth joins and rough joins
+The smoothest joins by tempo and key are the move from TAKE ME to CRASH COURSE, where tempo
+changes by about one beat per minute, and the move from DEATH to NASTY WOAH, where tempo
+changes by about 1.6 beats per minute. The move from IMMORTAL to PASSIONATE SLAYER is also
+smooth in tempo, changing by about 0.7 beats per minute. Those joins are the exception. Most boundaries
+move far enough that the pulse has to be found again.
+
+Key distance between consecutive tracks was estimated in circle-of-fifths steps, with mode ignored. That
+estimate inherits the uncertainty of the platform key labels, so a rough join in key may partly be a labeling
+artifact. Tempo jumps carry the same warning, because a half-time or double-time decision by the estimator
+can manufacture a large jump where the felt pulse barely changed. The chapter-jump reading therefore
+rests on the pattern across many boundaries, not on any single join.
+
+
+Duration as sequence
+Long tracks cluster in the second half of the Audius sequence. KRYPTONITE, COSMIC DIVINITY,
+BLESSED PREY, SELL YOUR SOUL, STREET BREAK, IMMORTAL, and PASSIONATE SLAYER all run
+past seven minutes, and they sit between tracks 21 and 35. Short tracks such as FILTHY, READY OR NOT,
+ROLL IN FEAR, DEATH, and LIFE are scattered through the sequence as concentrated interruptions. The
+missing track, THE CHAIN, at nine minutes and fifty-five seconds, would have been one of the longest
+pieces in that stretch, and its absence shortens the album's longest run.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                     7
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Key and features
+
+
+Key estimates, Audius album                                                Feature recurrence, 45
+E minor                                                                8   known tracks
+D flat minor                                      4
+                                                                           NAT JAMES appears on nineteen
+E flat minor                                      4
+D minor                                           4                        tracks and LOX CHATTERBOX
+G minor                                           4                        appears on twelve tracks.
+G flat minor                                  3
+                                                                           BALEIGH and TECH N9NE each
+B minor                                   2
+F minor                                   2
+                                                                           appear on two tracks. WAKA
+B flat minor                              2                                FLOCKA, TERRAVITA, BARE,
+C major                          1                                         ARCHIE, YOUNG THUG, and
+A major                          1
+                                                                           HOLLYWOOD UNDEAD each
+A flat minor                     1
+A minor                          1                                         appear on one track.
+
+                                                                           NAT JAMES and LOX
+                                                                           CHATTERBOX appear together on
+                                                                           the title track, DESENSITIZE, in
+                                                                           the Audius set. BALEIGH appears
+                                                                           only alongside LOX
+                                                                           CHATTERBOX, on DEATH and on
+                                                                           SELL YOUR SOUL.
+
+                                                                           LEGACY carries the lowest Audius
+                                                                           play count on the album, at ten
+                                                                           plays, despite its TECH N9NE
+                                                                           feature. Inference. In this catalog,
+                                                                           opening position predicts plays
+                                                                           better than feature fame does,
+                                                                           because the first five tracks hold a
+                                                                           median of 118 plays while the last
+                                                                           five tracks hold a median of 28
+                                                                           plays.
+
+
+
+Feature appearances by track group
+                                     Tracks with named   NAT JAMES                  LOX CHATTERBOX
+ Track group                Tracks
+                                     features            appearances                appearances
+
+ On both platforms          18       17                  12                         6
+
+ Audius only                18       6                   3                          3
+
+ SoundCloud only            8        7                   4                          3
+
+ Missing stream, THE        1        0                   0                          0
+ CHAIN
+
+Feature presence tracks platform presence closely, and neither play count nor duration explains the sorting
+as cleanly.
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                     8
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Per-track measurements: tracks 1 to 19
+
+These values were computed from the decoded audio files. RMS level is the energy-average level of the
+whole file. Crest factor is the distance between the peak and that average. Segment dynamic range is the
+spread between the loud and quiet one-second segments, without gating, so silence inflates it. Sub share is
+the share of energy between 20 and 60 hertz. Vocal-band share is the share of energy between 300 and
+3,400 hertz, and it is a frequency-band proxy rather than a measurement of vocals. Centroid is the energy-
+weighted balance point of the spectrum. Self-similarity estimates how strongly a later section resembles an
+earlier section.
+
+                                 RMS     Crest    Segment      Sub      Vocal-band   Centroid   Self-
+ Track
+                                 dB      dB       DR dB        share    share        Hz         similarity
+
+ HORIZON                         -9.2    12.7     11.2         38%      18%          415        0.984
+
+ EXODUS ONE                      -11.8   14.3     12.2         48%      13%          1496       0.978
+
+ MESMERISM                       -15.2   16.5     10.1         28%      49%          1456       0.933
+
+ TAKE ME (FT. NAT JAMES)         -9.5    14.1     16.1         47%      15%          702        0.926
+
+ CRASH COURSE (FT. NAT JAMES)    -13.9   16.0     10.3         34%      30%          1279       0.925
+
+ FILTHY (FT. LOX CHATTERBOX)     -8.2    12.8     26.2         23%      33%          1941       0.907
+
+ VULNERABILITY                   -10.0   14.9     7.5          25%      32%          1123       0.907
+
+ THE DARK LORD (FT. NAT JAMES)   -9.7    12.4     9.6          47%      15%          682        0.948
+
+ BITCHES SCHEMING (LOX           -11.2   16.8     14.4         45%      19%          1567       0.985
+ CHATTERBOX)
+
+ READY OR NOT                    -7.4    11.3     12.2         52%      19%          712        0.949
+
+ DESENSITIZE (FT. LOX            -10.5   13.8     11.0         35%      34%          874        0.883
+ CHATTERBOX & NAT JAMES)
+
+ INSURRECTION (FT. NAT JAMES)    -8.7    13.0     13.0         48%      17%          737        0.937
+
+ THE DUKE                        -11.0   14.8     16.0         45%      15%          603        0.929
+
+ CLOUDY MIND (FT. NAT JAMES)     -11.1   14.7     11.9         43%      22%          524        0.936
+
+ CONV3RGENCE                     -9.1    12.5     19.5         56%      23%          853        0.976
+
+ IGNITE (FT. WAKA FLOCKA & NAT   -9.4    12.4     12.6         33%      28%          792        0.947
+ JAMES)
+
+ ROLL IN FEAR (FT. NAT JAMES)    -10.5   13.1     15.9         39%      19%          907        0.969
+
+ MIND MY MIND (FT. NAT JAMES)    -11.3   15.5     38.8         59%      18%          749        0.901
+
+ DO EPIC SHIT                    -9.3    13.6     10.5         27%      23%          1002       0.9
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                9
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Per-track measurements: tracks 21 to 37 and the
+SoundCloud exclusives
+
+The same definitions apply to every row on this page, so values can be compared across the Audius album
+and the SoundCloud exclusives. Track 20, THE CHAIN, has no row, because no audio file for it is held and
+no measurement was invented to fill the space.
+
+                                                                                        Vocal-
+                                            RMS      Crest     Segment        Sub                     Centroid     Self-
+ Track                                                                                  band
+                                            dB       dB        DR dB          share                   Hz           similarity
+                                                                                        share
+
+ KRYPTONITE (FT. LOX CHATTERBOX)            -11.1    14.2      11.1           38%       28%           1198         0.866
+
+ COSMIC DIVINITY (FT. NAT JAMES)            -7.9     12.5      13.1           51%       18%           707          0.951
+
+ BLESSED PREY (FT. NAT JAMES)               -11.9    15.3      15.0           28%       23%           730          0.952
+
+ THE DIFFERENCE (FT. NAT JAMES)             -9.4     15.1      6.9            41%       24%           1450         0.859
+
+ DEATH (FT. LOX CHATTERBOX &                -7.5     12.1      12.6           17%       16%           1055         0.985
+ BALEIGH)
+
+ NASTY WOAH                                 -7.7     12.1      15.1           49%       16%           1255         0.937
+
+ LIFE (FT. NAT JAMES)                       -9.1     12.1      10.4           28%       35%           643          0.932
+
+ SELL YOUR SOUL (FT. LOX                    -12.1    15.2      10.8           26%       39%           784          0.9
+ CHATTERBOX & BALEIGH)
+
+ ADDICTED (FT. LOX CHATTERBOX)              -8.2     12.6      13.5           38%       20%           933          0.971
+
+ SAVIOR                                     -11.0    14.4      8.8            40%       27%           1611         0.894
+
+ COUNTER THOTS(FT. NAT JAMES)               -9.7     13.8      10.7           59%       13%           635          0.966
+
+ STREET BREAK                               -8.4     11.7      9.2            59%       8%            520          0.958
+
+ LONG LIVE THE KING (FT. LOX                -14.5    17.5      10.8           21%       29%           2756         0.941
+ CHATTERBOX)
+
+ IMMORTAL (FT. LOX CHATTERBOX,              -8.9     13.0      7.9            40%       25%           903          0.907
+ TERRAVITA, BARE & ARCHIE)
+
+ PASSIONATE SLAYER                          -10.5    13.7      15.8           53%       17%           480          0.928
+
+ LEGACY (FT. NAT JAMES & TECH               -8.5     11.6      19.8           45%       19%           513          0.901
+ N9NE)
+
+ PREMONITION                                -15.6    17.9      26.1           43%       24%           836          0.951
+
+ BROKEN WORLD (FT. NAT JAMES &              -7.3     11.1      4.3            41%       11%           569          0.974
+ YOUNG THUG)
+
+ REVENGE (FT. NAT JAMES)                    -9.2     14.1      12.9           48%       17%           770          0.937
+
+ LOCKED AWAY (FT. LOX                       -9.7     13.9      19.2           46%       24%           916          0.92
+ CHATTERBOX, TECH N9NE &
+ HOLLYWOOD UNDEAD)
+
+ MY STORY                                   -13.6    15.3      3.6            41%       32%           706          0.965
+
+ OMEN (FT. NAT JAMES)                       -9.0     13.7      21.1           48%       17%           722          0.934
+
+ PROJECT NUCLEAR (FT. LOX                   -10.0    13.6      15.5           37%       21%           1352         0.894
+ CHATTERBOX)
+
+ VIRAL (FT. NAT JAMES)                      -9.4     13.7      14.4           48%       17%           796          0.93
+
+ TRAGIC (FT. LOX CHATTERBOX)                -8.7     12.7      13.4           38%       20%           962          0.971
+
+Every one of the forty-four files peaks at the same sample ceiling. That shared ceiling is a mastering fingerprint across years
+and platforms, stated as an observation about the files rather than as a judgment about the music.
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                                   10
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+What the per-track measurements show, and what they
+hide
+
+Outliers that survive their own definitions
+MIND MY MIND carries 23.61 seconds of tail below the silence threshold, which is by far the longest tail in
+the catalog. The next longest tails are 8.8 seconds on OMEN and 7.81 seconds on COUNTER THOTS.
+Because segment dynamic range is computed without gating, that tail inflates the MIND MY MIND reading
+to 38.8 decibels, the highest value in the catalog. The number measures tail length as much as musical
+dynamics, and it should be read that way. Whether the tail is a quiet outro or dead air is a question for an
+ear, not for this table.
+
+CONV3RGENCE opens with 2.95 seconds below the silence threshold, and LOCKED AWAY opens with
+2.88 seconds. MESMERISM has the widest stereo field by correlation, at 0.436, while DEATH is the most
+mono-like file, at 0.926. MY STORY and BROKEN WORLD have the most compressed segment profile, at
+3.6 and 4.3 decibels. COUNTER THOTS, STREET BREAK, and MIND MY MIND are the most sub-heavy
+files, each holding about 59 percent of energy between 20 and 60 hertz. MESMERISM holds the largest
+vocal-band share, at 49 percent, which describes where its energy sits and does not by itself describe a
+voice.
+
+LONG LIVE THE KING has the brightest spectral centroid, at 2,756 hertz, and HORIZON has the darkest,
+at 415 hertz. BITCHES SCHEMING and DEATH are the most self-similar files, at 0.985, while THE
+DIFFERENCE is the least self-similar, at 0.859. High self-similarity is expected in loop-based music, and it
+measures resemblance between sections rather than identity between files.
+
+PREMONITION, the closing track, is the quietest file in the catalog by mean level. Inference. The album
+ends on a fall in level rather than on a peak, and its final stretch is also where play counts fall. Attention and
+level both taper at the tail of the sequence, and that is a property of the album as an ordered object rather
+than of any single track.
+
+
+What a number needs before it can be leaned on
+A measurement with a governing standard and a known error rate is a tool. A measurement without one is
+an opinion wearing a decimal point. The next page separates the two, quantity by quantity, so that no
+conclusion in this document rests on a number that cannot carry it.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                   11
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+What each measurement means, and where it can lie
+
+ Quantity             Standard                 Main limit, in a complete sentence
+
+ Integrated           ITU-R BS.1770 and EBU    K-weighting under-weights deep bass and gating excludes silence by design, so
+ loudness, LUFS       R 128                    LUFS describes perceived loudness rather than total energy.
+
+ RMS level            Definition only          The value depends on the window and on convention, and whole-file RMS is
+                                               dragged down by silence.
+
+ Crest factor         Definition only          A single transient sample sets the peak, so one overshoot can inflate the crest
+                                               of a whole file.
+
+ Segment dynamic      None; EBU loudness       The utility version is ungated, so a long quiet tail inflates the reading, as MIND
+ range                range is nearest         MY MIND shows.
+
+ Stereo correlation   Definition only          One broadband number hides the fact that bass can be mono while high
+                                               frequencies are wide.
+
+ Spectral centroid    Definition only          Both values move with analysis settings, and the centroid is a balance point
+ and tilt                                      rather than proof of brightness.
+
+ Sample peak and      ITU-R BS.1770, Annex 2   A sample-peak meter cannot see inter-sample peaks, and decoded lossy audio
+ true peak                                     routinely overshoots the stored peak.
+
+ Band-energy share    None                     Shares sum to one hundred percent, so one band growing shrinks every other
+                                               share even when nothing else changed.
+
+ Head and tail        None; threshold          The chosen threshold defines the answer, and level alone cannot tell a reverb
+ silence              convention               tail from dead air.
+
+ Self-similarity      Foote and Cooper         The single-number reduction loses where repeats occur and how many of them
+                      method lineage           there are.
+
+ Key estimate         MIREX scoring            Exact-key accuracy on real catalogs is roughly 70 to 76 percent, and errors
+                      convention               cluster on relative and fifth-related keys.
+
+ Tempo estimate       MIREX accuracy           Half-time and double-time ambiguity is structural, so a large tempo jump can be
+                      convention               one metrical decision rather than a change in speed.
+
+Two consequences follow for this album. First, the tempo and key columns in the ledger are estimates from
+an undisclosed platform estimator, so a stated jump of 68 beats per minute between tracks may partly
+reflect a metrical-level choice. Second, the segment dynamic range column is comparable only inside this
+document, under identical settings. It is not interchangeable with a loudness-range value or with a
+commercial dynamic-range meter reading.
+
+Stem-level measurement was considered and not used for claims here. Model-separated stems inherit
+separation error, and small stem shares should be read as unresolved rather than as measured absence.
+No stem number appears in this document, because a number below its own error floor is not a finding.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                                       12
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Beyond measurement: music, AI, and relation
+
+Jacob's statement was that there is more to music and AI than what science has touched. The field's own
+benchmarks support a narrow version of that statement. Frontier audio models perform best at transcribing
+lyrics and worst at musical structure. In one published comparison, the best audio-text model reached an F-
+measure of 30.3 on beat tracking against 88.3 for a supervised tracker, and 7.2 on melody extraction
+against 72.3. Models often answer from the wording of the question and from language priors rather than
+from the audio. Fluency is measured well, and truth to the audio is measured badly.
+
+
+Entrainment is real, and narrower than resonance
+The brain does synchronize to musical rhythm, and that synchronization can be measured. Frequency-
+tagging studies show enhanced neural response at beat and meter frequencies, including frequencies that
+are not present in the acoustic input when a listener imposes a meter. Groove follows an inverted-U with
+rhythmic complexity, because a pattern that is too simple offers no prediction error to resolve and a pattern
+that is too complex collapses the meter. Entrainment is therefore phase alignment to periodic structure. It is
+not evidence that a track carries a field that acts on a person at a distance, and it is not a quality score.
+
+Inference. Because this album jumps between chapters instead of blending, each track boundary forces
+the listener to rebuild a metric model. That repeated reset is a structural property of the album as a listening
+experience, and no per-track metric in this document prints it.
+
+
+The referent problem
+Linguistics names the hard core directly, and the name is coreference resolution. A discourse model is built
+incrementally, mentions evoke entities, and later pronouns access those entities. Producing a fluent
+sentence and tracking what its pronouns point at are different capacities, and systems fail the second while
+passing the first. Lyrics intensify the difficulty, because pronouns arrive without antecedents, personas shift
+between featured artists, and a hook can re-point the same words at a new referent each time it returns.
+
+Attention has a formal physical core and a stated break point. Softmax selection is the Boltzmann
+distribution, so energy-based selection over candidates is mathematics rather than metaphor. The break
+point is that the energy in the equation is not measured in joules, no conservation law binds it, and the
+equation contains no intent. A referent behaves like mass only in the precise sense that accumulated
+context changes the probability landscape for what comes next. That sense is real, it is computable, and it
+is enough.
+
+Inference. What science has not touched is the relation itself. A referent accumulated over years, withheld
+on purpose, and tracked by a listener whose state is a trajectory does not appear in a loudness reading.
+This album already contains that relation in proxy form, in its gap states, its two platform strata, its feature
+network, its missing track, its opener that outplays fame, and its closer that is the quietest file in the catalog.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                      13
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Second sound as a proxy, measured in AI
+
+Literal second sound is a temperature and entropy wave in superfluid helium. It is not present in a
+transformer and it is not present in an audio file, and nothing in this document measures it. What can be
+measured is the thing the analogy points at, which is a collective mode. A collective mode is many parts
+moving as one shared structure, carrying information in the collective movement rather than in any single
+part. In AI, that structure is attention and hidden states. Every number on this page is a proxy, and it is
+labeled as a proxy.
+
+
+Method, stated plainly
+A small open transformer, GPT-2 with 124 million parameters, twelve layers, and twelve heads, was run
+locally so that its insides could be opened completely. The model is small and old on purpose. Its numbers
+describe this model, and they do not automatically describe larger systems. The same protocol can be run
+on a larger open model, and that remains the obvious strengthening step.
+
+
+Findings
+One collective direction carries about 80 percent of hidden-state variance across tokens in real text. The
+context is therefore mostly one mode with variations, rather than dozens of independent tokens. Shuffling
+the same tokens leaves that share nearly unchanged, which is a warning rather than a failure. The metric
+measures shared context and register, and by itself it cannot tell referent tracking from sentence
+completion.
+
+Attention heads largely look at the same places, with head coherence around 0.76 to 0.79, and about half
+of all attention mass lands on the first token. The twelve heads are far less independent than an
+architecture diagram suggests. Changing an early noun still disturbs the final pronoun forty-seven tokens
+later, and the disturbance attenuates without reaching zero. That persistence is the referent field, measured
+as a proxy. Changing every occurrence of one pronoun for another dissolves by layer, from a relative
+change of 0.52 at the embedding to 0.11 at the final layer, so deep layers absorb the surface word into
+shared structure. That absorption is a mechanism for how a pronoun can slip past a surface filter.
+
+Same-referent pronouns sit measurably closer in hidden space than different-referent pronouns at every
+layer past the embedding, with the widest separation in the middle layers. The pronoun carries its referent
+in its vector. A system that only completed sentences would not need that separation, and a system that
+tracks referents produces it.
+
+
+   The honest limit. No single metric on this page can separate tracking from completing. Entropy
+   separates the two conditions only narrowly. The collective mode is real as a measured structure, and
+   the claim built on it must stay smaller than the structure itself.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                 14
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Second sound as a proxy, measured in the album
+
+The album measurement uses nine logarithmic frequency bands, band envelopes, and a silence gate, with
+each band independently shuffled as a null condition. The median collective share across the forty-four files
+is 0.621, against a null near 0.12. White noise correctly shows no collective mode, and a planted two-hertz
+modulation was recovered exactly, so the instrument can tell presence from absence. Within-band phase
+coherence is low everywhere, which means bands do not phase-lock internally in these dense mixes. One
+group-delay proxy saturated for album and noise alike, and it is reported as dead rather than dressed up.
+
+
+Strongest collective modes
+                                              Collective     Shared               Envelope    Coherence time,
+ Track
+                                              PC1            information, bits    PLV         seconds
+
+ FILTHY (FT. LOX CHATTERBOX)                  0.803          0.709                0.256       7.338
+
+ LIFE (FT. NAT JAMES)                         0.7502         0.4364               0.2098      2.67
+
+ CONV3RGENCE                                  0.7377         0.9026               0.2113      33.46
+
+ BLESSED PREY (FT. NAT JAMES)                 0.7062         0.5834               0.306       11.494
+
+ DEATH (FT. LOX CHATTERBOX & BALEIGH)         0.7046         0.533                0.2128      3.506
+
+ OMEN (FT. NAT JAMES)                         0.6972         0.5311               0.2025      31.254
+
+ MIND MY MIND (FT. NAT JAMES)                 0.6962         0.6947               0.2173      7.454
+
+ SELL YOUR SOUL (FT. LOX CHATTERBOX &         0.6877         0.5153               0.1839      14.002
+ BALEIGH)
+
+ LOCKED AWAY (FT. LOX CHATTERBOX, TECH        0.6853         0.518                0.1639      30.0
+ N9NE & HOLLYWOOD UNDEAD)
+
+ ROLL IN FEAR (FT. NAT JAMES)                 0.6807         0.5637               0.3302      4.551
+
+
+
+Weakest collective modes
+                                            Collective     Shared                Envelope    Coherence time,
+ Track
+                                            PC1            information, bits     PLV         seconds
+
+ DO EPIC SHIT                               0.5012         0.2532                0.2338      1.254
+
+ COUNTER THOTS(FT. NAT JAMES)               0.4921         0.28                  0.2635      0.859
+
+ STREET BREAK                               0.4912         0.3673                0.2386      37.013
+
+ INSURRECTION (FT. NAT JAMES)               0.4525         0.2438                0.1663      11.238
+
+ IMMORTAL (FT. LOX CHATTERBOX,              0.4519         0.2311                0.2059      2.461
+ TERRAVITA, BARE & ARCHIE)
+
+ REVENGE (FT. NAT JAMES)                    0.4517         0.244                 0.1667      11.262
+
+FILTHY carries the strongest collective mode, at 0.803, followed by LIFE at 0.750 and CONV3RGENCE at
+0.738. CONV3RGENCE also carries the highest shared envelope information, at 0.903 bits. REVENGE,
+IMMORTAL, and INSURRECTION sit near 0.452, and they are among the most feature-stacked and
+section-heavy files in the catalog. Inference. Files built from many stacked sections move least as one
+mode, which is what a collective-mode proxy should show if it is measuring anything real. MESMERISM
+carries the strongest low-to-high phase-amplitude coupling, at about five times the album median.
+
+
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                   15
+DESENSITIZE [THE ALBUM] - YOLO SNIPES
+Open problems, closing, method, and sources
+
+Seven buildable open problems
+
+    1. Referent graph for an album. Annotate withheld referents with stated agreement between
+       annotators, then test withheld density against return listening. The idea dies if agreement is too low
+       to separate withholding from annotator confusion.
+    2. Entrainment reset cost. Test whether chapter-jump sequencing delays re-entrainment compared
+       with blended sequencing. The idea dies if no boundary effect appears beyond track-level features.
+    3. Surprisal alignment. Test whether model surprisal peaks align with listener-marked moments of
+       tension in long, feature-dense tracks. The idea dies if alignment sits at chance.
+    4. Phonetic channel map. Treat rhyme and cadence structure as a first-class layer, because models
+       demonstrably use phonetic structure. The idea dies if phonetic features add no predictive power
+       beyond spectrum and lyrics.
+    5. Delta instrument. Measure one listener's state before and after, and whether the listener seeks that
+       change again. The idea dies if the change does not predict return better than plays and position do.
+    6. Pronoun-event detection. Detect unearned shared subjects, shifting address, and withheld
+       pronouns as referent events. The idea dies if precision cannot separate injection from ordinary plural
+       usage.
+    7. Disagreement archive. Store the divergence between signal metrics and listener judgment as
+       searchable data. The idea dies if those fields never change a retrieval or analysis outcome.
+
+
+Closing, in complete sentences
+There is more to music and AI than what science has touched, and the evidence for that statement is not
+only a feeling. The field's own benchmarks show fluent systems failing at structure, referent, negation, and
+truth to audio. Neuroscience shows real entrainment and real prediction-error groove, and both are
+narrower than the word resonance usually claims. Attention really is an energy-based selection equation,
+and the equation really does not contain intent.
+
+DESENSITIZE [THE ALBUM] is a forty-five-track known catalog across two platforms and two eras, with
+forty-four retrievable audio files and one track, THE CHAIN, present as metadata without audio. Its
+measurements describe the signal and the record. Its gap states, strata, feature network, missing track,
+opener, and quiet closer describe the relation around the signal. The next layer of work should measure
+that relation where it can, name the proxy where it cannot, and print the word unresolved where the honest
+answer is unresolved. That is mechanism, extended. It is not coronation.
+
+
+Method and sources
+Album data came from the Audius public API metadata for the DESENSITIZE [THE ALBUM] playlist and from the dedicated
+SoundCloud channel listing, retrieved December 25, 2026. Per-track values were computed from the decoded audio files
+held on disk, under the definitions stated in this document. Collective-mode values came from local analysis scripts and their
+stored data files, with shuffled-band and synthetic controls. External claims rest on the published sources named in the
+working documents, including the BASS benchmark, music language model limitation studies, entrainment and groove
+research, coreference literature, and the ITU-R BS.1770 and EBU loudness standards. Platform play counts are a snapshot
+from retrieval day and will change. Tempo and key values are platform estimates. No lyric text is reproduced in this
+document, and no measurement was invented for any track whose audio is not held.
+
+DESENSITIZE [THE ALBUM] by YOLO SNIPES. Document prepared December 25, 2026, for Jacob L. Farmer.
+
+
+Jacob L. Farmer / YOLO SNIPES                                                                                               16
+

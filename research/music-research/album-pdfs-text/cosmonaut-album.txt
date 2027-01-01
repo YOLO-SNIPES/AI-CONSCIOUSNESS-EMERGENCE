@@ -1,0 +1,883 @@
+YOLO SNIPES | ALBUM MEASUREMENT RECORD | 25 DECEMBER 2026
+
+
+
+COSMONAUT
+All ten parts re-run through the new capabilities, with the same treatment DESENSITIZE
+received. Every number in the tables was measured from the library M4A file named in the
+appendix. Readings that go beyond the numbers are labeled inference or speculation in
+complete sentences.
+
+
+ 10 / 10                      -11.10 LUFS                  0.430                             0.27 to 1.46
+ parts measured, 106.2        median integrated            median collective PC1             true peak in dBTP across
+ minutes in total             loudness                     share, against a shuffled         the album; every part
+                                                           null near 0.12                    overshoots full scale
+
+
+
+The short record
+The median true peak is 0.88 dBTP. The median stereo correlation is 0.91, which means the mixes are
+strongly centered. The collective mode is real in every file, because even the weakest part sits far above its
+shuffled null, and that mode is not an artifact of the instrument.
+
+The MP3 copies held elsewhere in the workspace are duplicates of the same ten parts, and they were not re-
+analyzed, because one canonical copy per track is the rule for duplicates. All ten file hashes are unique, so no
+duplicate audio was measured twice.
+
+Nothing in this document is a lyric transcription, and no lyric is quoted as authoritative here. No stems were
+separated, so nothing here attributes energy to individual instruments or voices.
+
+
+
+How this source is organized. Each part carries its own heading in the track-by-track record, every table is
+selectable text, and measured, estimate, inference, evidence, and speculation stay labeled throughout. The
+document is sized to sit as one source in a Gemini Notebook, far under the 500,000-word and 200-megabyte
+per-source limits.
+
+Parts measured
+
+01 COSMONAUT PART I - 13:34                                                        06 COSMONAUT PART VI - 6:29
+
+02 COSMONAUT PART II - 14:15                                                     07 COSMONAUT PART VII - 11:34
+
+03 COSMONAUT PART III - 12:28                                                     08 COSMONAUT PART VIII - 8:18
+
+04 COSMONAUT PART IV - 13:48                                                       09 COSMONAUT PART IX - 5:11
+
+05 COSMONAUT PART V - 13:52                                                            10 COSMONAUT PART X - 6:43
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                             1 / 16
+Contents and scope
+
+Per-file measurements: loudness, dynamics, spectrum, key, and tempo                                        3
+
+Collective mode and the second-sound proxy                                                                 4
+
+Comparison with DESENSITIZE                                                                                5
+
+What the rerun confirms, corrects, and leaves open                                                         6
+
+Band shares and spectrum                                                                                   7
+
+Track-by-track record: Parts I to IV                                                                       8
+
+Track-by-track record: Parts V to VII                                                                      9
+
+Track-by-track record: Parts VIII to X                                                                     10
+
+Measurements explained: loudness, dynamics, spectrum, harmony, and rhythm                                  11
+
+Measurements explained: stereo, silence, structure, and collective mode                                    12
+
+Beyond measurement: the referent problem and the ground that does not move                                 13
+
+Beyond measurement: entrainment, withholding, and the listener as trajectory                               14
+
+What generation does not touch, open problems, and honest limits                                           15
+
+Appendix: measured files, hashes, and method note                                                          16
+
+
+Scope of the rerun
+Jacob asked on 2026-12-25 to re-run INTERNALISM and COSMONAUT through the new capabilities. This
+document is the COSMONAUT half of that rerun. The INTERNALISM album has its own document, and the
+two albums are not merged here.
+
+Loudness, true peak, and loudness range come from the BS.1770 measurement in ffmpeg loudnorm. Key is a
+whole-track Krumhansl-Schmuckler chroma estimate, and it is the weakest number in the tables because
+relative major and minor share a pitch collection and because these tracks move their tonic inside one
+collection. Tempo is an onset-flux autocorrelation estimate, and half-time and double-time readings are
+structural ambiguity rather than error.
+
+The earlier album synthesis, which measured tempo and key in windows, remains the better source for those
+two quantities. Where this rerun disagrees with it, the disagreement itself is reported rather than smoothed
+over.
+
+Instruments at a glance
+BS.1770 loudness and true peak measure the masters. Nine band envelopes from 30 Hz to 11 kHz carry the
+collective-mode proxies, checked against a shuffled null. Chroma and onset-flux estimators produce the key
+and tempo labels, and both are reported as estimates with their failure modes named.
+
+
+   Reading rule. Loudness and true peak rest on a published standard and deserve the most trust. Key
+   and tempo are estimates with documented failure modes, and both failure modes fired on this material.
+   Collective-mode numbers are derived proxies, and their global form makes them lower bounds on local
+   coupling.
+
+
+COSMONAUT - YOLO SNIPES                                                                                 2 / 16
+Per-file measurements
+The measured set runs 106.2 minutes across ten files. The loudest master by integrated loudness is 05
+COSMONAUT PART V at -9.64 LUFS. The quietest master is 07 COSMONAUT PART VII at -14.25 LUFS.
+The highest true peak is 03 COSMONAUT PART III at 1.46 dBTP, which means the decoded audio
+overshoots full scale between samples and will clip on some playback chains and after lossy re-encoding.
+
+Table 1. Loudness and dynamics by part. LUFS-I, true peak, and LRA are BS.1770 measurements; RMS, crest,
+stereo correlation, and segment DR are derived.
+
+                                    LUFS-       True peak      LRA         RMS        Crest      Stereo    Segment DR
+Track                     Length
+                                        I           dBTP       (LU)       dBFS          dB         corr.           dB
+
+01 COSMONAUT PART I         13:34   -11.56           0.60       3.7      -12.91       13.43       0.939             6.56
+
+02 COSMONAUT PART II        14:15   -11.93           0.30       5.4      -13.77       13.99       0.807             7.26
+
+03 COSMONAUT PART III       12:28   -10.78           1.46       6.3      -12.29       13.32       0.913             9.41
+
+04 COSMONAUT PART
+                            13:48   -10.38           1.09       8.2      -11.51       12.62       0.926            10.31
+IV
+
+05 COSMONAUT PART V         13:52    -9.64           1.37       5.6      -10.87       12.20       0.867             8.69
+
+06 COSMONAUT PART
+                             6:29   -10.20           0.89       3.8      -11.46       12.37       0.857             6.40
+VI
+
+07 COSMONAUT PART
+                            11:34   -14.25           0.27       4.7      -15.60       15.92       0.906             8.20
+VII
+
+08 COSMONAUT PART
+                             8:18   -11.42           1.00       3.9      -12.60       13.29       0.940             6.35
+VIII
+
+09 COSMONAUT PART
+                             5:11   -12.33           0.44      10.0      -13.89       14.12       0.925            12.07
+IX
+
+10 COSMONAUT PART X          6:43   -10.33           0.87       3.6      -11.92       12.86       0.852             5.12
+
+
+Table 2. Spectrum, key estimate, tempo estimate, and silence by part. Key and tempo are estimates; silence uses
+a -50 dBFS threshold.
+
+Track                           Centroid Hz    Key estimate     Tempo estimate BPM        Head silence s   Tail silence s
+
+01 COSMONAUT PART I                    3628          A minor                       46.1             2.84            0.01
+
+02 COSMONAUT PART II                   3407          F major                      129.2             0.74            0.52
+
+03 COSMONAUT PART III                  3169          A minor                      184.6             0.42            0.07
+
+04 COSMONAUT PART IV                   3266          A minor                      184.6             1.52            0.97
+
+05 COSMONAUT PART V                    3185          F major                       49.7             0.00            0.01
+
+06 COSMONAUT PART VI                   3284          A minor                      143.6             0.36            0.00
+
+07 COSMONAUT PART VII                  3300          F major                      143.6             0.00            0.69
+
+08 COSMONAUT PART VIII                 3618          F major                      129.2             0.15            0.01
+
+09 COSMONAUT PART IX                   3410          A minor                      143.6             0.97            0.01
+
+10 COSMONAUT PART X                    3481          F major                      143.6             0.75            0.13
+
+
+Segment dynamic range is shaped like loudness range but computed without gating, as the distance between the 95th
+and 10th percentiles of three-second RMS values. It is useful for comparing tracks measured the same way, and it must
+not be quoted as standardized dynamic range.
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                             3 / 16
+Collective mode and the second-sound proxy
+Literal second sound is a temperature and entropy wave in superfluid helium, and it is not in these audio files.
+What was measured is the collective mode Jacob pointed at with that analogy, namely whether nine
+frequency bands from 30 Hz to 11 kHz move together as one shared envelope structure.
+
+The method is identical to the DESENSITIZE run, with the same bands, the same silence gate, and the same
+shuffled null, so the numbers are directly comparable across albums. Group-delay dispersion saturated on
+DESENSITIZE and on noise alike, so it is reported in the data file as a dead proxy and it is not interpreted
+here.
+
+
+
+
+Figure 1. Collective PC1 share by part against the shuffled null. The strongest collective mode is Part III at 0.482. The weakest
+is Part I at 0.369, and even the weakest file sits far above its null.
+
+Table 3. Collective-mode proxies by part. PC1 is the share of band-envelope variance carried by one component;
+excess is PC1 minus the shuffled null.
+
+                      Collective    Excess      Envelope      Envelope     PAC low          Flux       Modulation     Coherence
+ Track
+                            PC1    over null      MI bits          PLV      to high    coherence         peak Hz          time s
+
+ 01 COSMONAUT
+                           0.369       0.256         0.184        0.215     0.00071          0.356            0.33           0.49
+ PART I
+
+ 02 COSMONAUT
+                           0.470       0.356         0.254        0.221     0.00047          0.353            0.41           3.32
+ PART II
+
+ 03 COSMONAUT
+                           0.482       0.368         0.236        0.230     0.00045          0.399            6.53           2.88
+ PART III
+
+ 04 COSMONAUT
+                           0.449       0.335         0.231        0.243     0.00110          0.373            6.26           1.18
+ PART IV
+
+ 05 COSMONAUT
+                           0.406       0.291         0.205        0.205     0.00109          0.351            4.00           1.30
+ PART V
+
+ 06 COSMONAUT
+                           0.410       0.294         0.231        0.224     0.00073          0.393            5.01           0.30
+ PART VI
+
+ 07 COSMONAUT
+                           0.411       0.297         0.237        0.236     0.00072          0.374            0.32           0.74
+ PART VII
+
+ 08 COSMONAUT
+                           0.411       0.295         0.214        0.221     0.00115          0.371            4.34           0.74
+ PART VIII
+
+ 09 COSMONAUT
+                           0.456       0.341         0.268        0.209     0.00117          0.387            4.65           1.81
+ PART IX
+
+ 10 COSMONAUT
+                           0.476       0.362         0.206        0.209     0.00050          0.375            0.30           1.62
+ PART X
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                                      4 / 16
+Comparison with DESENSITIZE
+
+
+
+
+Figure 2. Integrated loudness and true peak by part. Every part measures above 0 dBTP, and none meets the common -1 dBTP
+delivery ceiling.
+
+
+[Measured] The DESENSITIZE median collective PC1 share was 0.621 across 44 files. The COSMONAUT
+median is 0.430. The DESENSITIZE median shared envelope information was 0.4022 bits. The
+COSMONAUT median is 0.231 bits. The DESENSITIZE median collective coherence time was 7.593
+seconds. The COSMONAUT median is 1.24 seconds. The DESENSITIZE median flux coherence was
+0.3074. The COSMONAUT median is 0.374, which is higher.
+
+[Inference] The lower global PC1 and the much shorter coherence time do not mean these tracks move
+together less. They mean the collective mode is being measured across five to fourteen minutes of sectional
+long-form music instead of across a three to six minute song, so sections that each move as one mode
+average against each other in a single global number. The higher flux coherence supports that reading,
+because the bands still attack together even when their long envelopes diverge.
+
+Table 4. Median collective-mode quantities, DESENSITIZE against COSMONAUT. The instruments and null are
+identical; the track lengths are not.
+
+Quantity                                         DESENSITIZE median (44 files)          COSMONAUT median (10 parts)
+
+Collective PC1 share                                                      0.621                                   0.430
+
+Envelope mutual information (bits)                                      0.4022                                    0.231
+
+Collective coherence time (s)                                             7.593                                    1.24
+
+Flux coherence                                                          0.3074                                    0.374
+
+
+A windowed collective-mode measurement, computed in thirty-second windows and then summarized, is the
+honest next instrument for long-form work. The global number should be read as a lower bound until that
+instrument exists.
+
+Why the flux number matters
+Flux coherence asks a narrower question than PC1. It states whether the bands attack together, moment by
+moment, regardless of whether their long envelopes share one shape across a whole part. COSMONAUT
+scoring higher there than DESENSITIZE, while scoring lower on the global envelope measures, is the
+combination sectional construction predicts. The attacks agree. The long envelopes take turns.
+
+Coherence time carries the same signature from the other side. A median of 1.24 seconds means the
+collective envelope forgets itself quickly, which is what section changes resetting the envelope would produce.
+It should not be read as the music failing to cohere, and the windowed measurement is what would separate
+a deliberate reset from a merely different next section.
+COSMONAUT - YOLO SNIPES                                                                                            5 / 16
+What the rerun confirms, corrects, and leaves open
+[Measured] Every COSMONAUT part has a true peak above full scale, from 0.27 dBTP to 1.46 dBTP. No
+part leaves true-peak headroom. That is a mastering-ceiling habit measured across the whole album rather
+than a single-track accident, and streaming normalization will turn these masters down without restoring the
+overshoot.
+
+[Measured] The whole-track key estimator split the album evenly between A minor and F major, while the
+earlier windowed analysis read every part as F minor. A minor and F major share a collection with F minor's
+relative major, so the estimator is naming the collection and missing the tonic. The earlier reading, that the
+ground does not move while the story does, is not overturned by this rerun.
+
+[Measured] Part III again measured at 184.6 BPM, the fastest reading on the album, and it also carries the
+strongest collective mode at 0.482 and the highest true peak at 1.46 dBTP. The earlier synthesis placed the
+album's energy peak in Parts III to V, and the new measurements support that placement with independent
+quantities.
+
+[Inference] Part I has the weakest collective mode at 0.369 and a short coherence time, and the earlier
+synthesis described it as rapid-fire delivery that accelerates until machine transcription breaks apart. Dense,
+fast, sectional material dilutes a global envelope mode in the same way long sections do, so the weak global
+number should not be read as the bands failing to move together locally.
+
+
+   Disagreement kept as data. The key estimator named the collection and missed the tonic, and the
+   tempo estimator reported related pulses on the long parts. Neither disagreement is smoothed over in
+   this record, because the pattern of disagreement is itself evidence about static-ground, sectional music.
+
+
+Left open
+Whether local collective coupling inside sections matches the DESENSITIZE level stays open until the
+windowed instrument exists. Whether the true-peak overshoot is a deliberate ceiling choice or an export habit
+cannot be settled from the audio alone, and this document does not claim either.
+
+Album extremes, measured
+The loudest master is Part V at -9.64 LUFS and the quietest is Part VII at -14.25 LUFS, a span of 4.61 LU
+across the album. The strongest collective mode is Part III at 0.482 and the weakest is Part I at 0.369. The
+highest true peak is Part III at 1.46 dBTP and the lowest is Part VII at 0.27 dBTP, so the quietest master also
+leaves the most headroom, and it still leaves none above full scale. The widest loudness range is Part IX at
+10.0 LU. The longest part is Part II at 14:15 and the shortest is Part IX at 5:11.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                     6 / 16
+Band shares and spectrum
+Table 5. Band shares, spectral tilt, and self-similarity by part. Shares are fractions of total spectral power and
+sum with the unlisted bands to one.
+
+                        Sub 20-60 Hz    Bass 60-120 Hz    Vocal-band 500-4000 Hz    Spectral tilt dB per   Self-similarity
+Track
+                               share             share             share (proxy)                  octave              p95
+
+01 COSMONAUT
+                                0.569            0.134                      0.134                 -3.65             0.957
+PART I
+
+02 COSMONAUT
+                                0.499            0.196                      0.146                 -4.14             0.925
+PART II
+
+03 COSMONAUT
+                                0.499            0.183                      0.151                 -4.40             0.955
+PART III
+
+04 COSMONAUT
+                                0.558            0.166                      0.137                 -4.25             0.957
+PART IV
+
+05 COSMONAUT
+                                0.587            0.154                      0.112                 -4.45             0.952
+PART V
+
+06 COSMONAUT
+                                0.617            0.115                      0.125                 -4.12             0.954
+PART VI
+
+07 COSMONAUT
+                                0.537            0.177                      0.131                 -4.15             0.932
+PART VII
+
+08 COSMONAUT
+                                0.585            0.142                      0.130                 -3.78             0.932
+PART VIII
+
+09 COSMONAUT
+                                0.540            0.174                      0.162                 -4.22             0.944
+PART IX
+
+10 COSMONAUT
+                                0.564            0.144                      0.165                 -4.00             0.960
+PART X
+
+
+Band shares are pie arithmetic. They state where the energy sits, and they do not state what produced the
+energy. The vocal-band share is not a vocal measurement, because synths, bass harmonics, and noise
+occupy the same frequencies.
+
+Self-similarity here compares thirty-second band-energy vectors, so a high value means sections share a
+spectral balance. It does not prove that any audio was copied or repeated, and it cannot locate a repeated
+passage.
+
+Reading the spectrum
+Sub-bass between 20 and 60 Hz carries roughly half or more of the spectral power in every part, from 0.499
+in Parts II and III to 0.617 in Part VI. Spectral tilt stays in a narrow band from -3.65 to -4.45 decibels per
+octave, so the overall balance from low to high is consistent across the album even as loudness and duration
+move.
+
+Spectral centroid sits between 3169 and 3628 Hz in every part. A single whole-track centroid hides the
+movement that matters in long-form music, and the earlier windowed centroid readings remain more
+informative than these whole-track values.
+
+
+   Limit. Two very different mixes can share one tilt value, and one band share cannot identify a source.
+   These numbers describe balance, not instrumentation.
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                              7 / 16
+Track-by-track record: Parts I to IV
+Each part is stated under its own heading so the record can be cited part by part. All values are measured or
+derived as labeled in the tables, except key and tempo, which are estimates.
+
+01 COSMONAUT PART I
+Length 13:34. Integrated loudness -11.56 LUFS, true peak 0.60 dBTP, loudness range 3.7 LU, RMS -12.91
+dBFS, crest factor 13.43 dB, stereo correlation 0.939, and segment dynamic range 6.56 dB.
+Collective PC1 share 0.369, which is 0.256 above its shuffled null of 0.114. Envelope mutual information
+0.184 bits, envelope phase locking 0.215, flux coherence 0.356, modulation peak 0.33 Hz, and collective
+coherence time 0.49 seconds.
+Sub-bass share 0.569, bass share 0.134, vocal-band proxy share 0.134, spectral centroid 3628 Hz, spectral
+tilt -3.65 dB per octave, and self-similarity p95 0.957. Key estimate A minor and tempo estimate 46.1 BPM are
+estimates, not measurements. Head silence 2.84 seconds and tail silence 0.01 seconds at the -50 dBFS
+threshold.
+
+02 COSMONAUT PART II
+Length 14:15. Integrated loudness -11.93 LUFS, true peak 0.30 dBTP, loudness range 5.4 LU, RMS -13.77
+dBFS, crest factor 13.99 dB, stereo correlation 0.807, and segment dynamic range 7.26 dB.
+Collective PC1 share 0.470, which is 0.356 above its shuffled null of 0.114. Envelope mutual information
+0.254 bits, envelope phase locking 0.221, flux coherence 0.353, modulation peak 0.41 Hz, and collective
+coherence time 3.32 seconds.
+Sub-bass share 0.499, bass share 0.196, vocal-band proxy share 0.146, spectral centroid 3407 Hz, spectral
+tilt -4.14 dB per octave, and self-similarity p95 0.925. Key estimate F major and tempo estimate 129.2 BPM
+are estimates, not measurements. Head silence 0.74 seconds and tail silence 0.52 seconds at the -50 dBFS
+threshold.
+
+03 COSMONAUT PART III
+Length 12:28. Integrated loudness -10.78 LUFS, true peak 1.46 dBTP, loudness range 6.3 LU, RMS -12.29
+dBFS, crest factor 13.32 dB, stereo correlation 0.913, and segment dynamic range 9.41 dB.
+Collective PC1 share 0.482, which is 0.368 above its shuffled null of 0.115. Envelope mutual information
+0.236 bits, envelope phase locking 0.230, flux coherence 0.399, modulation peak 6.53 Hz, and collective
+coherence time 2.88 seconds.
+Sub-bass share 0.499, bass share 0.183, vocal-band proxy share 0.151, spectral centroid 3169 Hz, spectral
+tilt -4.40 dB per octave, and self-similarity p95 0.955. Key estimate A minor and tempo estimate 184.6 BPM
+are estimates, not measurements. Head silence 0.42 seconds and tail silence 0.07 seconds at the -50 dBFS
+threshold.
+
+04 COSMONAUT PART IV
+Length 13:48. Integrated loudness -10.38 LUFS, true peak 1.09 dBTP, loudness range 8.2 LU, RMS -11.51
+dBFS, crest factor 12.62 dB, stereo correlation 0.926, and segment dynamic range 10.31 dB.
+Collective PC1 share 0.449, which is 0.335 above its shuffled null of 0.114. Envelope mutual information
+0.231 bits, envelope phase locking 0.243, flux coherence 0.373, modulation peak 6.26 Hz, and collective
+coherence time 1.18 seconds.
+Sub-bass share 0.558, bass share 0.166, vocal-band proxy share 0.137, spectral centroid 3266 Hz, spectral
+tilt -4.25 dB per octave, and self-similarity p95 0.957. Key estimate A minor and tempo estimate 184.6 BPM
+are estimates, not measurements. Head silence 1.52 seconds and tail silence 0.97 seconds at the -50 dBFS
+threshold.
+
+
+COSMONAUT - YOLO SNIPES                                                                                    8 / 16
+Track-by-track record: Parts V to VII
+The record continues in album order. The collective-mode values are global across each whole part and read
+as lower bounds on local coupling.
+
+05 COSMONAUT PART V
+Length 13:52. Integrated loudness -9.64 LUFS, true peak 1.37 dBTP, loudness range 5.6 LU, RMS -10.87
+dBFS, crest factor 12.20 dB, stereo correlation 0.867, and segment dynamic range 8.69 dB.
+Collective PC1 share 0.406, which is 0.291 above its shuffled null of 0.115. Envelope mutual information
+0.205 bits, envelope phase locking 0.205, flux coherence 0.351, modulation peak 4.00 Hz, and collective
+coherence time 1.30 seconds.
+Sub-bass share 0.587, bass share 0.154, vocal-band proxy share 0.112, spectral centroid 3185 Hz, spectral
+tilt -4.45 dB per octave, and self-similarity p95 0.952. Key estimate F major and tempo estimate 49.7 BPM are
+estimates, not measurements. Head silence 0.00 seconds and tail silence 0.01 seconds at the -50 dBFS
+threshold.
+
+06 COSMONAUT PART VI
+Length 6:29. Integrated loudness -10.20 LUFS, true peak 0.89 dBTP, loudness range 3.8 LU, RMS -11.46
+dBFS, crest factor 12.37 dB, stereo correlation 0.857, and segment dynamic range 6.40 dB.
+Collective PC1 share 0.410, which is 0.294 above its shuffled null of 0.116. Envelope mutual information
+0.231 bits, envelope phase locking 0.224, flux coherence 0.393, modulation peak 5.01 Hz, and collective
+coherence time 0.30 seconds.
+Sub-bass share 0.617, bass share 0.115, vocal-band proxy share 0.125, spectral centroid 3284 Hz, spectral
+tilt -4.12 dB per octave, and self-similarity p95 0.954. Key estimate A minor and tempo estimate 143.6 BPM
+are estimates, not measurements. Head silence 0.36 seconds and tail silence 0.00 seconds at the -50 dBFS
+threshold.
+
+07 COSMONAUT PART VII
+Length 11:34. Integrated loudness -14.25 LUFS, true peak 0.27 dBTP, loudness range 4.7 LU, RMS -15.60
+dBFS, crest factor 15.92 dB, stereo correlation 0.906, and segment dynamic range 8.20 dB.
+Collective PC1 share 0.411, which is 0.297 above its shuffled null of 0.114. Envelope mutual information
+0.237 bits, envelope phase locking 0.236, flux coherence 0.374, modulation peak 0.32 Hz, and collective
+coherence time 0.74 seconds.
+Sub-bass share 0.537, bass share 0.177, vocal-band proxy share 0.131, spectral centroid 3300 Hz, spectral
+tilt -4.15 dB per octave, and self-similarity p95 0.932. Key estimate F major and tempo estimate 143.6 BPM
+are estimates, not measurements. Head silence 0.00 seconds and tail silence 0.69 seconds at the -50 dBFS
+threshold.
+
+Reading Parts V to VII
+Part V is the loudest master on the album at -9.64 LUFS, and Part VII is the quietest at -14.25 LUFS, so the
+album's full loudness span sits inside these three parts. Part VI carries the highest sub-bass share on the
+album at 0.617 and the shortest collective coherence time at 0.30 seconds. Those are measured facts about
+the masters, and they do not by themselves state why the span is there.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                    9 / 16
+Track-by-track record: Parts VIII to X
+The record closes in album order, with the same labels and the same limits as the earlier parts.
+
+08 COSMONAUT PART VIII
+Length 8:18. Integrated loudness -11.42 LUFS, true peak 1.00 dBTP, loudness range 3.9 LU, RMS -12.60
+dBFS, crest factor 13.29 dB, stereo correlation 0.940, and segment dynamic range 6.35 dB.
+Collective PC1 share 0.411, which is 0.295 above its shuffled null of 0.116. Envelope mutual information
+0.214 bits, envelope phase locking 0.221, flux coherence 0.371, modulation peak 4.34 Hz, and collective
+coherence time 0.74 seconds.
+Sub-bass share 0.585, bass share 0.142, vocal-band proxy share 0.130, spectral centroid 3618 Hz, spectral
+tilt -3.78 dB per octave, and self-similarity p95 0.932. Key estimate F major and tempo estimate 129.2 BPM
+are estimates, not measurements. Head silence 0.15 seconds and tail silence 0.01 seconds at the -50 dBFS
+threshold.
+
+09 COSMONAUT PART IX
+Length 5:11. Integrated loudness -12.33 LUFS, true peak 0.44 dBTP, loudness range 10.0 LU, RMS -13.89
+dBFS, crest factor 14.12 dB, stereo correlation 0.925, and segment dynamic range 12.07 dB.
+Collective PC1 share 0.456, which is 0.341 above its shuffled null of 0.115. Envelope mutual information
+0.268 bits, envelope phase locking 0.209, flux coherence 0.387, modulation peak 4.65 Hz, and collective
+coherence time 1.81 seconds.
+Sub-bass share 0.540, bass share 0.174, vocal-band proxy share 0.162, spectral centroid 3410 Hz, spectral
+tilt -4.22 dB per octave, and self-similarity p95 0.944. Key estimate A minor and tempo estimate 143.6 BPM
+are estimates, not measurements. Head silence 0.97 seconds and tail silence 0.01 seconds at the -50 dBFS
+threshold.
+
+10 COSMONAUT PART X
+Length 6:43. Integrated loudness -10.33 LUFS, true peak 0.87 dBTP, loudness range 3.6 LU, RMS -11.92
+dBFS, crest factor 12.86 dB, stereo correlation 0.852, and segment dynamic range 5.12 dB.
+Collective PC1 share 0.476, which is 0.362 above its shuffled null of 0.115. Envelope mutual information
+0.206 bits, envelope phase locking 0.209, flux coherence 0.375, modulation peak 0.30 Hz, and collective
+coherence time 1.62 seconds.
+Sub-bass share 0.564, bass share 0.144, vocal-band proxy share 0.165, spectral centroid 3481 Hz, spectral
+tilt -4.00 dB per octave, and self-similarity p95 0.960. Key estimate F major and tempo estimate 143.6 BPM
+are estimates, not measurements. Head silence 0.75 seconds and tail silence 0.13 seconds at the -50 dBFS
+threshold.
+
+Reading Parts VIII to X
+Part IX carries the widest loudness range on the album at 10.0 LU and the widest segment dynamic range at
+12.07 dB. Part X carries the second-strongest collective mode at 0.476, behind only Part III. The closing parts
+are shorter than the opening parts, and their global collective numbers rise as the sections shorten, which is
+consistent with the dilution reading and does not prove it.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                   10 / 16
+Measurements explained: loudness, spectrum, harmony, and rhythm
+Quantities are tagged as measured, estimate, or derived, because those three kinds of number deserve three
+different levels of trust. The same explanations govern the DESENSITIZE measurements, because the
+instruments are the same instruments.
+
+Loudness and dynamics
+Integrated loudness in LUFS is a measured quantity governed by ITU-R BS.1770 and EBU R128. It applies
+K-weighting, which models the ear's sensitivity across frequency, and then it gates out silence and near-
+silence before averaging. It is not raw energy, and a raw RMS value is not a LUFS value. The rerun measured
+it with the loudnorm filter in ffmpeg, which implements the standard.
+
+True peak in dBTP is a measured quantity that estimates the highest point of the reconstructed waveform
+between samples, using oversampling. A sample peak of 0.0 dBFS can hide a true peak above full scale, and
+decoded lossy audio overshoots further. Every COSMONAUT part measured above 0 dBTP, and that means
+some playback chains will clip material that looks legal in a sample-peak meter. The common delivery norm is
+a ceiling of -1 dBTP, and these masters do not meet it. That is a fact about headroom, and it is not a judgment
+about whether the masters sound good.
+
+Loudness range in LU is a measured quantity from EBU Tech 3342. It is the distance between the 10th and
+95th percentiles of short-term loudness after gating. It describes how much the loudness travels inside a
+track, and it says nothing about whether that travel is musical.
+
+RMS level in dBFS is a derived quantity with no governing standard for music. Crest factor is the distance
+between peak and RMS, and it is derived from both. A low crest factor usually means heavy limiting, and a
+high crest factor usually means transient material survives. Neither reading is a quality score. Segment
+dynamic range is derived without gating, silence inflates it, and it must not be quoted as standardized
+dynamic range.
+
+Spectrum and timbre
+Spectral centroid in hertz is a derived quantity that states the energy-weighted center of the spectrum. A
+higher centroid usually reads as brighter. It is window-dependent and mix-dependent, and a single whole-
+track centroid hides the movement that matters in long-form music.
+
+Spectral tilt in decibels per octave is a derived quantity fitted across 100 Hz to 8 kHz. A steeper negative tilt
+means energy falls faster toward the top. Band shares are derived pie arithmetic, and a band share does not
+identify a source, so the vocal-band share is labeled a proxy every time it appears.
+
+Harmony and rhythm
+Key estimation here is an estimate produced by correlating whole-track chroma against Krumhansl-
+Schmuckler major and minor profiles. Published accuracy on expert-labeled catalogs runs near 70 to 76
+percent exact, and the common errors are relative major against relative minor and fifth relations. Both error
+modes are expected on COSMONAUT, because the music toggles thirds and drifts tonics inside one pitch
+collection.
+
+Tempo estimation here is an estimate produced by autocorrelating onset flux. Octave ambiguity is structural,
+which means half-time and double-time readings are not mistakes in the arithmetic. They are the estimator
+reporting a related pulse, and the earlier grid-verified tempos are the ones to trust.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                     11 / 16
+Measurements explained: stereo, silence, structure, and collective
+mode
+
+Stereo and silence
+Stereo correlation is a derived quantity between -1 and 1. Values near 1 mean the channels carry nearly the
+same signal. The COSMONAUT median of 0.91 means the album is strongly centered, with width reserved
+for texture rather than for the main body of the mix. Side energy share states the same fact from the other
+direction.
+
+Head and tail silence are derived quantities measured against a -50 dBFS threshold on ten-millisecond RMS
+frames. No standard governs that threshold, so the threshold partly defines the answer. A quiet intro above
+-50 dBFS reads as no silence, and a fade below it reads as silence. The values are comparable across tracks
+measured identically, and they are not absolute statements about where the music starts.
+
+Structure and collective mode
+Self-similarity in this rerun compares thirty-second band-energy vectors and reports the 95th percentile of
+pairwise cosine similarity. A high value means some sections share a spectral balance. It cannot locate a
+repeated passage, and it cannot prove that audio was copied.
+
+Collective PC1 share is a derived quantity that states how much of the variance across nine band envelopes
+is carried by one principal component. The shuffled null, computed by independently shuffling each band, sits
+near 0.12. Every COSMONAUT part measured far above its null, so the collective mode is present in every
+file. The global form of this measurement dilutes local coupling across long sectional tracks, so it is a lower
+bound rather than a full account.
+
+Envelope mutual information in bits is a derived quantity that states how much knowing one band envelope
+reduces uncertainty about another, averaged across band pairs. It is computed from discretized ranks with the
+same bin count for every track, so comparisons are fair and absolute values carry a known upward bias.
+
+Envelope phase locking value is a derived quantity between 0 and 1 that states how consistently band
+envelopes keep a phase relationship. Phase-amplitude coupling, reported as a modulation index, states
+whether low-frequency phase organizes high-frequency amplitude. Both measured low on this album and on
+DESENSITIZE, which means the coupling in this music is carried by shared envelope shape and shared
+attacks rather than by phase locking.
+
+Flux coherence is a derived quantity that correlates the positive spectral change across bands. It states
+whether the bands attack together. It measured higher on COSMONAUT than on DESENSITIZE, even while
+global PC1 measured lower, and that combination is the signature of sectional long-form construction.
+
+Modulation peak frequency states where the collective envelope oscillates most strongly. Coherence time
+states how long the collective mode remembers itself, measured as the lag where its autocorrelation falls to
+1/e. Short coherence times on long-form tracks reflect section changes resetting the envelope, and they
+should not be read as the music failing to cohere.
+
+What was not measured
+No stems were separated in this rerun, so no stem balance, stem density, or stem groove number exists for
+this album yet. The twelve-stem analysis layer remains pending because its checkpoint is gated and no run
+has been authorized. No transcription was run, so no lyric claim appears in this document. No listener was
+measured, so nothing here states what this album does to a person over time. Those absences are stated
+plainly because an unstated absence reads like a negative result, and it is not one.
+
+COSMONAUT - YOLO SNIPES                                                                                   12 / 16
+Beyond measurement: the referent problem
+Jacob said on 2026-12-25 that he feels there is more to music and AI than what science has touched. This
+section applies that question to COSMONAUT specifically. Every claim is tagged as evidence, inference, or
+speculation, and speculation carries a kill condition, which means each speculative claim states what
+observation would end it.
+
+The referent problem is the album's actual subject
+[Evidence] Coreference is a named hard problem in language understanding, and the collective-mode
+measurement run on a small open transformer on 2026-12-25 showed that a pronoun carries its referent in its
+vector, with same-referent instances measurably closer than different-referent instances at every layer past
+embedding. That result belongs to the AI measurement, and it is cited here because this album is about
+exactly that relation.
+
+[Inference] COSMONAUT is a ten-part record of a referent being tracked and then lost. The earlier synthesis,
+built from machine-transcript reads that are not authoritative lyrics, describes a cosmonaut, a machine, a click
+that ends the connection in Part IV, and the same click returning as the last sound of Part X. A captioning
+model can describe each part in fluent sentences and still miss that the click in Part X points back across six
+parts to the click in Part IV. That pointing is the album. No current music metric measures it, because no
+current music metric tracks what a sound refers to across an hour of audio.
+
+[Speculation] A referent graph for an album is buildable. Nodes would be recurring sonic and verbal events,
+and edges would state recurrence with transformation, including transposition, filtering, tempo change, and
+voice change. The build is a similarity search over short windows with transformation-tolerant features,
+followed by human confirmation of candidate edges. The kill condition is plain. If confirmed edges turn out to
+be no denser within an album than across unrelated albums by the same artist, then the referent graph is
+measuring style rather than reference, and the claim dies.
+
+The ground that does not move
+[Evidence] The earlier windowed analysis read every COSMONAUT part in F minor. The rerun's whole-track
+estimator named collections instead of tonics and split the album between A minor and F major. Both readings
+are in the record, and the disagreement is documented rather than smoothed over.
+
+[Inference] A static harmonic ground under a moving story is a compositional decision that current key
+estimation actively punishes. The estimator wants a label, the music offers a collection, and the label it returns
+is wrong in a way that looks confident. That is the audio form of sentence completion without referent tracking.
+The system completes the form, which is a key name, without tracking the thing, which is the tonic the music
+actually rests on.
+
+[Speculation] A tonic-stability measurement would serve this music better than a key label. It would report
+how long one pitch class functions as the resting point, how often the third above it toggles, and how far the
+resting point drifts inside one collection. The kill condition is that tonic stability fails to separate INTERNALISM
+from COSMONAUT, because the whole claim rests on one album migrating and the other holding still.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                       13 / 16
+Beyond measurement: entrainment and trajectory
+
+Entrainment reset across long form
+[Evidence] Neural entrainment to musical rhythm is measurable, groove follows an inverted-U relation to
+prediction error, and familiarity independently predicts groove. Those findings come from the DESENSITIZE
+beyond-measurement research and they are not repeated here as new claims.
+
+[Inference] Long-form sectional music resets entrainment on purpose. The rerun's short collective coherence
+times, a median of 1.24 seconds on COSMONAUT against 7.593 seconds on DESENSITIZE, are consistent
+with envelopes that keep resetting. Consistency is not proof, and the global measurement cannot separate a
+reset from a section change that simply has a different envelope.
+
+[Speculation] An entrainment reset cost is measurable in principle. It would state how long a listener's phase
+alignment takes to recover after a structural interruption, and whether the recovery overshoots. The build
+needs listeners, EEG or movement data, and the actual interruption passages. The kill condition is that
+recovery time after structural valleys matches recovery time after matched non-valley interruptions, because
+then the valley is doing nothing special to the listener's clock.
+
+Withholding as data
+[Evidence] On DESENSITIZE, a track with metadata and no stream was preserved rather than renumbered,
+and the platform gap turned out to carry information about feature exposure and platform sorting.
+COSMONAUT has no missing part. All ten parts were present and measured.
+
+[Inference] The same discipline applies to what this album withholds inside the music. Resolution is held
+back across ten parts and 106.2 minutes, and the absence of resolution is a structural fact about the record
+rather than damage to it. Any reading of why it is withheld, beyond what the measurements and the earlier
+synthesis support, would be invention.
+
+The listener as trajectory
+[Evidence] The earlier COSMONAUT synthesis measured voice density falling by more than half across the
+tracklist, from the high seventies of words per minute in the opening parts to the high twenties at the close,
+using machine transcripts whose limits are documented. The rerun measured no voices, and that earlier
+quantity is cited as a prior measurement with its method attached.
+
+[Inference] An album that thins its voice across an hour is composing the listener's state, not only the
+listener's playlist. Preference prediction cannot see that, because preference is measured at a point and
+trajectory is measured across a duration. A delta instrument that measures state change rather than arousal
+labels applies to this album with more force than to song-form work, because the duration is long enough for a
+state to actually move.
+
+[Speculation] The buildable version is modest. A listener marks state at fixed intervals during one full album
+pass, and the marks are aligned against measured quantities such as loudness, centroid, collective PC1 in
+windows, and voice density where transcripts exist. The kill condition is that state marks correlate no better
+with the album's measured arc than with a shuffled arc, because then the trajectory claim is a story told over
+noise.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                     14 / 16
+What generation does not touch, open problems, and honest limits
+
+What generation does not touch here
+[Inference] A generative system can imitate the surface of this album, including long durations, flat-side minor
+collections, sub-bass pressure, and hard-stop endings. The rerun numbers describe that surface well enough
+to copy it. What the numbers do not describe is the referent continuity across parts, the decision to hold one
+ground for ten parts, the withholding of resolution, and the cost of making a listener stay inside a structure that
+refuses to resolve. Generation optimizes distribution. This album is trajectory. That sentence is an inference
+about the difference, and it is labeled as one.
+
+Open problems
+The first open problem is the windowed collective mode. The global measurement dilutes local coupling
+across long sections, and a thirty-second windowed version would state where each track moves as one
+mode and where it deliberately does not. The kill condition is that windowed PC1 shows no structure at
+section boundaries, because then the dilution reading is wrong.
+
+The second open problem is the referent graph across COSMONAUT, with the click, the ghost, and the mirror
+line as seed events taken from the earlier synthesis and confirmed by ear before any edge is claimed. Its kill
+condition is stated in the referent section.
+
+The third open problem is tonic stability and third-toggle rate, measured in windows across both albums. Its
+kill condition is stated in the ground section.
+
+The fourth open problem is the delta instrument for one full pass of the album. Its kill condition is stated in the
+trajectory section.
+
+The fifth open problem is the disagreement archive. The rerun disagreed with the earlier synthesis on key
+labels and on tempo octaves, and both disagreements were informative. A standing archive of instrument
+disagreements, kept beside the measurements, would turn future errors into data instead of embarrassment.
+The kill condition is that disagreements turn out to be random rather than systematic, because a random
+disagreement archive teaches nothing.
+
+Honest limits of this rerun
+No stems were separated, so nothing here attributes energy to individual instruments or voices. No
+transcription was run, so nothing here claims what the lyrics say. Key and tempo are estimates with
+documented failure modes, and both failure modes fired on this material. The collective-mode numbers are
+global across whole long-form tracks, so they are lower bounds on local coupling rather than measures of it.
+Literal second sound was not measured, because it is a superfluid phenomenon, and the collective-mode
+numbers are labeled proxies throughout.
+
+The rerun measured what the new instruments can measure. The album also contains relations that no
+instrument in the utility currently measures, and this document has named those relations without pretending
+to have measured them. The next honest step is the windowed collective mode, because it is buildable now
+and it would either confirm or kill the dilution reading that the global numbers suggested. Everything beyond
+that step is labeled, and the labels are the point.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                       15 / 16
+Appendix: measured files, hashes, and method note
+All ten parts were measured from the library M4A files listed here. The MP3 copies are duplicates of the same
+ten parts and were not re-analyzed. All ten hashes are unique, so no duplicate audio was measured twice,
+and any number in this document can be checked against the file it came from.
+
+Appendix Table A1. Measured files and SHA-256 hashes. All ten hashes are unique; the MP3 duplicates were not
+re-analyzed.
+
+Track                                      Measured file                                                     SHA-256
+
+                                                           23899e0b08262dd6adc38664fa02f3fcb601d5336370b51611571
+01 COSMONAUT PART I        01_COSMONAUT_PART_I.m4a
+                                                                                                     03717503843
+
+02 COSMONAUT PART                                          81683e002a0dc7fa3fa4c5ca53ad5a7c793461e867f1c0a2b1f7a
+                           02_COSMONAUT_PART_II.m4a
+II                                                                                                       a6c33a6a664
+
+03 COSMONAUT PART                                          bb4535e92f5d39795b81821be332f7f44d3d4616ea1579db21f7e
+                          03_COSMONAUT_PART_III.m4a
+III                                                                                                  93a9779e7c4
+
+04 COSMONAUT PART                                          94e203d2dca11eefff460a55a2fd1497b61e3707432dd473c3af9
+                          04_COSMONAUT_PART_IV.m4a
+IV                                                                                                       3f24ff7b592
+
+05 COSMONAUT PART                                          0fb4a1bbe910921418aca85247fcff408f661e94f2954cd1fb6ff
+                           05_COSMONAUT_PART_V.m4a
+V                                                                                                        233ec27ab6c
+
+06 COSMONAUT PART                                          cf974c898d040d5c2094a0c01c27e9959037d8a479577960b079f
+                          06_COSMONAUT_PART_VI.m4a
+VI                                                                                                   c585c7602df
+
+07 COSMONAUT PART                                          a7f5bf96b4e827f54206d6fe502f46cfba57195ae63b023b45e78
+                          07_COSMONAUT_PART_VII.m4a
+VII                                                                                                      e1630f96bc6
+
+08 COSMONAUT PART                                          b7be1c7cf786d777c7e03b7ec5cf3e5ea4c9f4e52c5ce1bd42d8b
+                         08_COSMONAUT_PART_VIII.m4a
+VIII                                                                                                 0fcd1c711f5
+
+09 COSMONAUT PART                                          3a718c3392f6b8168af974b63bc5c0ba7fe2a182e6243915215aa
+                          09_COSMONAUT_PART_IX.m4a
+IX                                                                                                   163a3040671
+
+10 COSMONAUT PART                                          99ef4c97960f9ed4eb88a693c48dad04af43fb23a6a731ab32423
+                           10_COSMONAUT_PART_X.m4a
+X                                                                                                        cf3b523a592
+
+
+Method note from the data file: measured per file on 2026-12-25 at a 22050 Hz analysis rate. LUFS, true peak, and LRA
+come from ffmpeg loudnorm under BS.1770. Key is a Krumhansl-Schmuckler chroma estimate. Tempo is an onset-flux
+autocorrelation estimate with octave ambiguity. Collective-mode proxies use the same instrument as the DESENSITIZE
+run.
+
+Album medians, for citation
+Median integrated loudness -11.10 LUFS. Median true peak 0.88 dBTP. Median stereo correlation 0.91.
+Median collective PC1 share 0.430 against a shuffled null near 0.12. Median envelope mutual information
+0.231 bits. Median flux coherence 0.374. Median collective coherence time 1.24 seconds. Total measured
+length 106.2 minutes across ten parts, with all ten parts present and measured.
+
+
+
+
+COSMONAUT - YOLO SNIPES                                                                                         16 / 16
+
